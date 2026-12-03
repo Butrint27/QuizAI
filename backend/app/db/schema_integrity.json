@@ -1,0 +1,251 @@
+{
+  "checks": {
+    "academic_years": [
+      {
+        "name": "ck_academic_years_date_range",
+        "sqltext": "ends_on > starts_on",
+        "comment": null
+      }
+    ],
+    "subjects": [],
+    "users": [
+      {
+        "name": "ck_users_names",
+        "sqltext": "length(btrim(first_name::text)) > 0 AND length(btrim(last_name::text)) > 0",
+        "comment": null
+      },
+      {
+        "name": "ck_users_normalized_email",
+        "sqltext": "email::text = lower(btrim(email::text)) AND POSITION(('@'::text) IN (email)) > 1",
+        "comment": null
+      },
+      {
+        "name": "ck_users_role",
+        "sqltext": "role::text = ANY (ARRAY['teacher'::character varying, 'student'::character varying]::text[])",
+        "comment": null
+      }
+    ],
+    "audit_logs": [],
+    "auth_sessions": [],
+    "chapters": [
+      {
+        "name": "ck_chapters_position",
+        "sqltext": "\"position\" >= 0",
+        "comment": null
+      }
+    ],
+    "classes": [
+      {
+        "name": "ck_classes_grade_level",
+        "sqltext": "grade_level >= 9 AND grade_level <= 12",
+        "comment": null
+      }
+    ],
+    "semesters": [
+      {
+        "name": "ck_semesters_date_range",
+        "sqltext": "ends_on > starts_on",
+        "comment": null
+      }
+    ],
+    "enrollments": [
+      {
+        "name": "ck_enrollments_approval",
+        "sqltext": "status::text <> 'approved'::text OR approved_by_id IS NOT NULL AND approved_at IS NOT NULL",
+        "comment": null
+      },
+      {
+        "name": "ck_enrollments_end_date",
+        "sqltext": "ended_at IS NULL OR ended_at >= created_at",
+        "comment": null
+      },
+      {
+        "name": "ck_enrollments_status",
+        "sqltext": "status::text = ANY (ARRAY['pending'::character varying, 'approved'::character varying, 'rejected'::character varying, 'transferred'::character varying, 'withdrawn'::character varying]::text[])",
+        "comment": null
+      }
+    ],
+    "learning_topics": [
+      {
+        "name": "ck_learning_topics_position",
+        "sqltext": "\"position\" >= 0",
+        "comment": null
+      }
+    ],
+    "teaching_assignments": [],
+    "curriculum_progress": [
+      {
+        "name": "ck_curriculum_progress_completion",
+        "sqltext": "is_completed AND completed_at IS NOT NULL OR NOT is_completed AND completed_at IS NULL",
+        "comment": null
+      }
+    ],
+    "quizzes": [
+      {
+        "name": "ck_quizzes_cancellation",
+        "sqltext": "status::text <> 'cancelled'::text OR cancelled_at IS NOT NULL",
+        "comment": null
+      },
+      {
+        "name": "ck_quizzes_difficulty",
+        "sqltext": "difficulty::text = ANY (ARRAY['easy'::character varying, 'medium'::character varying, 'hard'::character varying, 'mixed'::character varying]::text[])",
+        "comment": null
+      },
+      {
+        "name": "ck_quizzes_draft_revision",
+        "sqltext": "draft_revision >= 0",
+        "comment": null
+      },
+      {
+        "name": "ck_quizzes_language",
+        "sqltext": "language::text = ANY (ARRAY['en'::character varying, 'sq'::character varying]::text[])",
+        "comment": null
+      },
+      {
+        "name": "ck_quizzes_max_points",
+        "sqltext": "max_points > 0::numeric AND max_points <= 10000::numeric",
+        "comment": null
+      },
+      {
+        "name": "ck_quizzes_published_schedule",
+        "sqltext": "(status::text <> ALL (ARRAY['scheduled'::character varying, 'active'::character varying, 'finalizing'::character varying, 'closed'::character varying]::text[])) OR published_at IS NOT NULL AND opens_at IS NOT NULL AND closes_at IS NOT NULL",
+        "comment": null
+      },
+      {
+        "name": "ck_quizzes_question_count",
+        "sqltext": "question_count >= 1 AND question_count <= 30",
+        "comment": null
+      },
+      {
+        "name": "ck_quizzes_schedule",
+        "sqltext": "opens_at IS NULL AND closes_at IS NULL OR opens_at IS NOT NULL AND closes_at IS NOT NULL AND closes_at > opens_at",
+        "comment": null
+      },
+      {
+        "name": "ck_quizzes_status",
+        "sqltext": "status::text = ANY (ARRAY['draft'::character varying, 'generating'::character varying, 'under_review'::character varying, 'scheduled'::character varying, 'active'::character varying, 'finalizing'::character varying, 'closed'::character varying, 'cancelled'::character varying]::text[])",
+        "comment": null
+      }
+    ],
+    "ai_generation_jobs": [
+      {
+        "name": "ck_ai_generation_jobs_lease",
+        "sqltext": "status::text <> 'running'::text OR worker_id IS NOT NULL AND lease_expires_at IS NOT NULL AND started_at IS NOT NULL",
+        "comment": null
+      },
+      {
+        "name": "ck_ai_generation_jobs_retry_revision",
+        "sqltext": "retry_count >= 0 AND retry_count <= 3 AND draft_revision >= 0",
+        "comment": null
+      },
+      {
+        "name": "ck_ai_generation_jobs_status",
+        "sqltext": "status::text = ANY (ARRAY['pending'::character varying, 'running'::character varying, 'completed'::character varying, 'failed'::character varying, 'cancelled'::character varying]::text[])",
+        "comment": null
+      }
+    ],
+    "attempts": [
+      {
+        "name": "ck_attempts_deadline",
+        "sqltext": "deadline_at > started_at",
+        "comment": null
+      },
+      {
+        "name": "ck_attempts_finalization",
+        "sqltext": "status::text <> 'finalized'::text OR finalized_at IS NOT NULL",
+        "comment": null
+      },
+      {
+        "name": "ck_attempts_status",
+        "sqltext": "status::text = ANY (ARRAY['in_progress'::character varying, 'submitted'::character varying, 'finalized'::character varying]::text[])",
+        "comment": null
+      },
+      {
+        "name": "ck_attempts_submission",
+        "sqltext": "status::text = 'in_progress'::text OR submitted_at IS NOT NULL",
+        "comment": null
+      },
+      {
+        "name": "ck_attempts_submission_time",
+        "sqltext": "submitted_at IS NULL OR submitted_at >= started_at",
+        "comment": null
+      }
+    ],
+    "questions": [
+      {
+        "name": "ck_questions_content",
+        "sqltext": "length(btrim(text)) > 0 AND length(btrim(explanation)) > 0",
+        "comment": null
+      },
+      {
+        "name": "ck_questions_difficulty",
+        "sqltext": "difficulty::text = ANY (ARRAY['easy'::character varying, 'medium'::character varying, 'hard'::character varying]::text[])",
+        "comment": null
+      },
+      {
+        "name": "ck_questions_position",
+        "sqltext": "\"position\" >= 0",
+        "comment": null
+      }
+    ],
+    "quiz_topics": [],
+    "question_options": [
+      {
+        "name": "ck_question_options_content",
+        "sqltext": "length(btrim(text)) > 0",
+        "comment": null
+      },
+      {
+        "name": "ck_question_options_position",
+        "sqltext": "\"position\" >= 0 AND \"position\" <= 3",
+        "comment": null
+      }
+    ],
+    "results": [
+      {
+        "name": "ck_results_accuracy",
+        "sqltext": "accuracy >= 0::numeric AND accuracy <= 100::numeric",
+        "comment": null
+      },
+      {
+        "name": "ck_results_count_total",
+        "sqltext": "(correct_count + incorrect_count + unanswered_count) = total_questions",
+        "comment": null
+      },
+      {
+        "name": "ck_results_counts",
+        "sqltext": "total_questions > 0 AND correct_count >= 0 AND incorrect_count >= 0 AND unanswered_count >= 0",
+        "comment": null
+      },
+      {
+        "name": "ck_results_points",
+        "sqltext": "max_points > 0::numeric AND earned_points >= 0::numeric AND earned_points <= max_points",
+        "comment": null
+      },
+      {
+        "name": "ck_results_release_time",
+        "sqltext": "released_at IS NULL OR released_at >= calculated_at",
+        "comment": null
+      }
+    ],
+    "student_answers": [
+      {
+        "name": "ck_student_answers_revision",
+        "sqltext": "revision >= 1",
+        "comment": null
+      }
+    ]
+  },
+  "functions": {
+    "quizai_guard_answer": "b337d6f539fc3017889bd4d7d03b92a432a562b2cd3566bcc6d18ab6337a0fd5",
+    "quizai_guard_content": "af111ce6a1e57dca2f0c4a941078b09f711c437f562a9de7ca5265586f74babd",
+    "quizai_guard_publication": "09383e84b2dcabaf9ac40ac51c3bc548621a6c2d90d612e555816da1514a1d6c"
+  },
+  "triggers": {
+    "guard_quiz_publication": "CREATE TRIGGER guard_quiz_publication BEFORE INSERT OR DELETE OR UPDATE ON public.quizzes FOR EACH ROW EXECUTE FUNCTION quizai_guard_publication()",
+    "guard_questions": "CREATE TRIGGER guard_questions BEFORE INSERT OR DELETE OR UPDATE ON public.questions FOR EACH ROW EXECUTE FUNCTION quizai_guard_content()",
+    "guard_options": "CREATE TRIGGER guard_options BEFORE INSERT OR DELETE OR UPDATE ON public.question_options FOR EACH ROW EXECUTE FUNCTION quizai_guard_content()",
+    "guard_topics": "CREATE TRIGGER guard_topics BEFORE INSERT OR DELETE OR UPDATE ON public.quiz_topics FOR EACH ROW EXECUTE FUNCTION quizai_guard_content()",
+    "guard_student_answers": "CREATE TRIGGER guard_student_answers BEFORE INSERT OR DELETE OR UPDATE ON public.student_answers FOR EACH ROW EXECUTE FUNCTION quizai_guard_answer()"
+  }
+}

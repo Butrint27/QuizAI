@@ -1,0 +1,28 @@
+{
+  "checks": {
+    "venv_active": true,
+    "database_config": true,
+    "jwt_valid": true,
+    "ollama_origin": true,
+    "default_model_preserved": true,
+    "backend_port": true,
+    "frontend_origin": true,
+    "inference_config": true,
+    "model_tables_20": true,
+    "migration_head": true,
+    "migration_initial": true,
+    "backend_pinned_dependencies": true,
+    "npm_manifest_lock_consistent": true,
+    "npm_dependencies_installed": true,
+    "frontend_api_origin": true,
+    "private_env_unchanged": true,
+    "relative_typescript_imports_resolve": true,
+    "python_source_parses": true
+  },
+  "imported_app_modules": 50,
+  "application_tables": 20,
+  "foreign_keys": 33,
+  "migration_head": "1f65f78845a9",
+  "failed_checks": [],
+  "live_services_contacted": false
+}

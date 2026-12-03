@@ -1,0 +1,29 @@
+{
+  "run_id": "4983af69",
+  "fictional_records": true,
+  "quiz_id": "95806c25-ee62-4168-8362-304520fd61dc",
+  "source_quiz_id": "eafce170-721a-4866-8071-d3d5eb4a9374",
+  "new_inference_for_corrected_copy": false,
+  "passed": [
+    "Controlled fictional teacher creation",
+    "A1, History and scoped teaching assignment",
+    "Two fictional students registered against the real class",
+    "Teacher enrollment approval",
+    "World War I/II chapters, topics and class-specific completion",
+    "Curriculum-specific assessment draft created",
+    "Teacher-only access and unpublished quiz privacy",
+    "Generation failure safely reported; no fake questions substituted",
+    "Real Ollama job completed and validated questions persisted",
+    "Question validity, teacher editing and explicit approval",
+    "Individual regeneration preserves other questions",
+    "Teacher factual review corrected Entente chronology and ambiguous July-Crisis wording",
+    "Teacher review removed duplicated inline answer labels and clarified the WWII strategy question",
+    "Publication and pre-opening access rejection",
+    "Identical questions/options, correctness redaction and answer autosave",
+    "Refresh/reauthentication recovery, one attempt, early submission and private locked results",
+    "Deadline rejection, automatic saved-answer finalization, idempotency and Decimal scoring",
+    "Released teacher/student history, filters/rankings/points, CSV and cross-student privacy",
+    "Draft teacher correction verified WWI/WWII question mappings; original closed assessment preserved"
+  ],
+  "stage": "complete"
+}

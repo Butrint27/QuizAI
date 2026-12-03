@@ -1,0 +1,25 @@
+{
+  "model": "qwen3.5:2b",
+  "language": "sq",
+  "database_writes": false,
+  "status": "failed_manual_language_review",
+  "question": {
+    "text": "Which event directly triggered the German invasion of Poland in September 1939?",
+    "explanation": "The Molotov-Ribbentrop Pact was a non-aggression treaty signed in September 1939 between Nazi Germany and the Soviet Union, which included secret protocols dividing Eastern Europe into spheres of influence. This agreement directly facilitated the German invasion of Poland.",
+    "difficulty": "easy",
+    "options": [
+      "The Munich Agreement",
+      "The signing of the Molotov-Ribbentrop Pact",
+      "The outbreak of the Spanish Civil War",
+      "The fall of Rome"
+    ],
+    "correct_answer_index": 1,
+    "is_approved": false,
+    "language": "sq",
+    "chapter_id": "bdeeeb25-a024-4adc-8f73-79968e4a989e",
+    "topic_id": "2e49f9a5-52d8-4a64-903c-e87c347c5c3e"
+  },
+  "wall_seconds": 143.439,
+  "structural_validation_passed": true,
+  "language_review": "The question, options and explanation are English despite language=sq. The date in the explanation also requires correction. No question was published or stored in quizai."
+}

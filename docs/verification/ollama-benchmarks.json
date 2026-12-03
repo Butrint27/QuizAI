@@ -1,0 +1,27 @@
+[
+  {
+    "case": "plain_cold",
+    "model": "qwen3.5:2b",
+    "context": 1024,
+    "output_limit": 16,
+    "timeout_seconds": 90,
+    "memory_before": {
+      "available_bytes": 3007893504,
+      "swap_used_bytes": 4169621504,
+      "ollama_cgroup_bytes": 1101062144,
+      "ollama_swap_bytes": 3366912
+    },
+    "failure": "ReadTimeout",
+    "wall_seconds": 90.09,
+    "memory_after": {
+      "available_bytes": 1581182976,
+      "swap_used_bytes": 4758134784,
+      "ollama_cgroup_bytes": 2479640576,
+      "ollama_swap_bytes": 303681536
+    },
+    "peak_ollama_cgroup_bytes": 2505793536,
+    "minimum_available_bytes": 1468014592,
+    "peak_swap_used_bytes": 4798767104,
+    "loaded_models": []
+  }
+]

@@ -1,0 +1,332 @@
+[
+  {
+    "case": "preload",
+    "model": "qwen3.5:2b",
+    "context": 2048,
+    "output_limit": 1,
+    "timeout_seconds": 180,
+    "memory_before": {
+      "available_bytes": 4171083776,
+      "swap_used_bytes": 5192564736,
+      "ollama_cgroup_bytes": 1099599872,
+      "ollama_swap_bytes": 3108864
+    },
+    "http_status": 200,
+    "done": true,
+    "done_reason": "load",
+    "load_duration": null,
+    "prompt_eval_count": null,
+    "prompt_eval_duration": null,
+    "eval_count": null,
+    "eval_duration": null,
+    "total_duration": null,
+    "tokens_per_second": null,
+    "text": "",
+    "wall_seconds": 92.794,
+    "memory_after": {
+      "available_bytes": 1661009920,
+      "swap_used_bytes": 5407723520,
+      "ollama_cgroup_bytes": 3921027072,
+      "ollama_swap_bytes": 3457024
+    },
+    "peak_ollama_cgroup_bytes": 4035481600,
+    "minimum_available_bytes": 1697837056,
+    "peak_swap_used_bytes": 5422919680,
+    "loaded_models": [
+      {
+        "name": "qwen3.5:2b",
+        "size": 2342403438,
+        "size_vram": 0,
+        "context_length": 2048
+      }
+    ]
+  },
+  {
+    "case": "plain_warm_after_load",
+    "model": "qwen3.5:2b",
+    "context": 2048,
+    "output_limit": 16,
+    "timeout_seconds": 90,
+    "memory_before": {
+      "available_bytes": 1657118720,
+      "swap_used_bytes": 5407723520,
+      "ollama_cgroup_bytes": 3921031168,
+      "ollama_swap_bytes": 3457024
+    },
+    "http_status": 200,
+    "done": true,
+    "done_reason": "stop",
+    "load_duration": 23621735,
+    "prompt_eval_count": 17,
+    "prompt_eval_duration": 1513473000,
+    "eval_count": 3,
+    "eval_duration": 509735000,
+    "total_duration": 2076593996,
+    "tokens_per_second": 5.885,
+    "text": "Ready.",
+    "wall_seconds": 2.085,
+    "memory_after": {
+      "available_bytes": 1642360832,
+      "swap_used_bytes": 5394092032,
+      "ollama_cgroup_bytes": 3734425600,
+      "ollama_swap_bytes": 3440640
+    },
+    "peak_ollama_cgroup_bytes": 3921022976,
+    "minimum_available_bytes": 1426210816,
+    "peak_swap_used_bytes": 5407723520,
+    "loaded_models": [
+      {
+        "name": "qwen3.5:2b",
+        "size": 2342403438,
+        "size_vram": 0,
+        "context_length": 2048
+      }
+    ]
+  },
+  {
+    "case": "plain_warm",
+    "model": "qwen3.5:2b",
+    "context": 2048,
+    "output_limit": 16,
+    "timeout_seconds": 90,
+    "memory_before": {
+      "available_bytes": 1642360832,
+      "swap_used_bytes": 5394092032,
+      "ollama_cgroup_bytes": 3734425600,
+      "ollama_swap_bytes": 3440640
+    },
+    "http_status": 200,
+    "done": true,
+    "done_reason": "stop",
+    "load_duration": 2415779,
+    "prompt_eval_count": 17,
+    "prompt_eval_duration": 442932000,
+    "eval_count": 3,
+    "eval_duration": 422904000,
+    "total_duration": 882329596,
+    "tokens_per_second": 7.094,
+    "text": "Ready.",
+    "wall_seconds": 0.885,
+    "memory_after": {
+      "available_bytes": 1678102528,
+      "swap_used_bytes": 5390417920,
+      "ollama_cgroup_bytes": 3725086720,
+      "ollama_swap_bytes": 3440640
+    },
+    "peak_ollama_cgroup_bytes": 3734515712,
+    "minimum_available_bytes": 1627824128,
+    "peak_swap_used_bytes": 5394092032,
+    "loaded_models": [
+      {
+        "name": "qwen3.5:2b",
+        "size": 2342403438,
+        "size_vram": 0,
+        "context_length": 2048
+      }
+    ]
+  },
+  {
+    "case": "educational",
+    "model": "qwen3.5:2b",
+    "context": 2048,
+    "output_limit": 64,
+    "timeout_seconds": 90,
+    "memory_before": {
+      "available_bytes": 1673875456,
+      "swap_used_bytes": 5390417920,
+      "ollama_cgroup_bytes": 3725082624,
+      "ollama_swap_bytes": 3440640
+    },
+    "http_status": 200,
+    "done": true,
+    "done_reason": "stop",
+    "load_duration": 786664,
+    "prompt_eval_count": 28,
+    "prompt_eval_duration": 1913655000,
+    "eval_count": 22,
+    "eval_duration": 5597786000,
+    "total_duration": 7536991151,
+    "tokens_per_second": 3.93,
+    "text": "In which year did the Treaty of Versailles officially come into force, marking the end of World War I?",
+    "wall_seconds": 7.542,
+    "memory_after": {
+      "available_bytes": 1510780928,
+      "swap_used_bytes": 5406711808,
+      "ollama_cgroup_bytes": 3541872640,
+      "ollama_swap_bytes": 3440640
+    },
+    "peak_ollama_cgroup_bytes": 3746058240,
+    "minimum_available_bytes": 1355227136,
+    "peak_swap_used_bytes": 5396578304,
+    "loaded_models": [
+      {
+        "name": "qwen3.5:2b",
+        "size": 2342403438,
+        "size_vram": 0,
+        "context_length": 2048
+      }
+    ]
+  },
+  {
+    "case": "multiple_choice",
+    "model": "qwen3.5:2b",
+    "context": 2048,
+    "output_limit": 160,
+    "timeout_seconds": 90,
+    "memory_before": {
+      "available_bytes": 1510404096,
+      "swap_used_bytes": 5406711808,
+      "ollama_cgroup_bytes": 3538452480,
+      "ollama_swap_bytes": 3440640
+    },
+    "http_status": 200,
+    "done": true,
+    "done_reason": "stop",
+    "load_duration": 1386698,
+    "prompt_eval_count": 38,
+    "prompt_eval_duration": 2375718000,
+    "eval_count": 94,
+    "eval_duration": 18039629000,
+    "total_duration": 20436836088,
+    "tokens_per_second": 5.211,
+    "text": "A) The United States entered World War II in 1941 after Japan attacked Pearl Harbor.\nB) Germany invaded Poland on September 1, 1939, which prompted Britain and France to declare war.\nC) The Soviet Union declared war on the United States following the attack on Pearl Harbor.\nD) The Battle of Stalingrad was the first major battle fought in World War II.\n\n**Correct Option: B**",
+    "wall_seconds": 20.441,
+    "memory_after": {
+      "available_bytes": 1412431872,
+      "swap_used_bytes": 5150830592,
+      "ollama_cgroup_bytes": 3486367744,
+      "ollama_swap_bytes": 3440640
+    },
+    "peak_ollama_cgroup_bytes": 3541544960,
+    "minimum_available_bytes": 1390510080,
+    "peak_swap_used_bytes": 5413769216,
+    "loaded_models": [
+      {
+        "name": "qwen3.5:2b",
+        "size": 2342403438,
+        "size_vram": 0,
+        "context_length": 2048
+      }
+    ]
+  },
+  {
+    "case": "json_1",
+    "model": "qwen3.5:2b",
+    "context": 2048,
+    "output_limit": 304,
+    "timeout_seconds": 90,
+    "memory_before": {
+      "available_bytes": 1412431872,
+      "swap_used_bytes": 5150830592,
+      "ollama_cgroup_bytes": 3486367744,
+      "ollama_swap_bytes": 3440640
+    },
+    "http_status": 200,
+    "done": true,
+    "done_reason": "stop",
+    "load_duration": 989740,
+    "prompt_eval_count": 49,
+    "prompt_eval_duration": 1882813000,
+    "eval_count": 166,
+    "eval_duration": 30654265000,
+    "total_duration": 32563014582,
+    "tokens_per_second": 5.415,
+    "text": "{\n  \"questions\": [\n    {\n      \"question\": \"Which of the following events directly led to the formation of the League of Nations in 1920?\",\n      \"options\": [\n        \"The signing of the Treaty of Versailles\",\n        \"The failure of the Congress of the Ten Powers to agree on a permanent peace settlement\",\n        \"The outbreak of World War II in Europe\",\n        \"The establishment of the United Nations Security Council\"\n      ],\n      \"correct_answer_index\": 1,\n      \"explanation\": \"The League of Nations was established in 1920 following the failure of the Congress of the Ten Powers to reach a consensus on terms for a lasting peace after World War I.\"\n    }\n  ]\n}",
+    "wall_seconds": 32.57,
+    "memory_after": {
+      "available_bytes": 1362538496,
+      "swap_used_bytes": 5130489856,
+      "ollama_cgroup_bytes": 3567816704,
+      "ollama_swap_bytes": 3428352
+    },
+    "peak_ollama_cgroup_bytes": 3568013312,
+    "minimum_available_bytes": 1340108800,
+    "peak_swap_used_bytes": 5150830592,
+    "loaded_models": [
+      {
+        "name": "qwen3.5:2b",
+        "size": 2342403438,
+        "size_vram": 0,
+        "context_length": 2048
+      }
+    ],
+    "json_valid": true,
+    "valid_questions": 1
+  },
+  {
+    "case": "json_3",
+    "model": "qwen3.5:2b",
+    "context": 2048,
+    "output_limit": 784,
+    "timeout_seconds": 90,
+    "memory_before": {
+      "available_bytes": 1362538496,
+      "swap_used_bytes": 5130489856,
+      "ollama_cgroup_bytes": 3567812608,
+      "ollama_swap_bytes": 3428352
+    },
+    "http_status": 200,
+    "done": true,
+    "done_reason": "stop",
+    "load_duration": 947612,
+    "prompt_eval_count": 49,
+    "prompt_eval_duration": 1858619000,
+    "eval_count": 380,
+    "eval_duration": 72821749000,
+    "total_duration": 74698045780,
+    "tokens_per_second": 5.218,
+    "text": "{\n  \"questions\": [\n    {\n      \"question\": \"Which of the following events marked the beginning of the Great War in Europe?\",\n      \"options\": [\"The signing of the Treaty of Versailles\", \"The assassination of Archduke Franz Ferdinand\", \"The outbreak of the Spanish Civil War\", \"The declaration of war by Germany on France\"],\n      \"correct_answer_index\": 1,\n      \"explanation\": \"The assassination of Archduke Franz Ferdinand on June 28, 1914, in Sarajevo was the immediate catalyst that triggered the alliance systems leading to the outbreak of World War I.\"\n    },\n    {\n      \"question\": \"What was the primary reason for the United States entering World War II?\",\n      \"options\": [\"The invasion of Poland by Germany\", \"The attack on Pearl Harbor by Japan\", \"The German invasion of the Dutch East Indies\", \"The Japanese bombing of the USS Missouri\"],\n      \"correct_answer_index\": 1,\n      \"explanation\": \"Following the surprise attack on the US naval base at Pearl Harbor on December 7, 1941, President Franklin D. Roosevelt declared war on Japan, bringing the United States into World War II.\"\n    },\n    {\n      \"question\": \"Which alliance system did Germany break during World War I?\",\n      \"options\": [\"The Triple Entente\", \"The Central Powers\", \"The Grand Alliance\", \"The League of Nations\"],\n      \"correct_answer_index\": 0,\n      \"explanation\": \"Germany was part of the Central Powers (led by Austria-Hungary and Germany). During World War I, it broke away from this alliance to join the Triple Entente, led by Britain, France, and Russia.\"\n    }\n  ]\n}",
+    "wall_seconds": 74.705,
+    "memory_after": {
+      "available_bytes": 1013108736,
+      "swap_used_bytes": 4837310464,
+      "ollama_cgroup_bytes": 3398115328,
+      "ollama_swap_bytes": 3428352
+    },
+    "peak_ollama_cgroup_bytes": 3611258880,
+    "minimum_available_bytes": 1002979328,
+    "peak_swap_used_bytes": 5130489856,
+    "loaded_models": [
+      {
+        "name": "qwen3.5:2b",
+        "size": 2342403438,
+        "size_vram": 0,
+        "context_length": 2048
+      }
+    ],
+    "json_valid": true,
+    "valid_questions": 3
+  },
+  {
+    "case": "json_5",
+    "model": "qwen3.5:2b",
+    "context": 2048,
+    "output_limit": 1264,
+    "timeout_seconds": 90,
+    "memory_before": {
+      "available_bytes": 1013108736,
+      "swap_used_bytes": 4837048320,
+      "ollama_cgroup_bytes": 3397902336,
+      "ollama_swap_bytes": 3428352
+    },
+    "failure": "ReadTimeout",
+    "wall_seconds": 90.09,
+    "memory_after": {
+      "available_bytes": 872677376,
+      "swap_used_bytes": 4549419008,
+      "ollama_cgroup_bytes": 3119243264,
+      "ollama_swap_bytes": 34746368
+    },
+    "peak_ollama_cgroup_bytes": 3415486464,
+    "minimum_available_bytes": 691015680,
+    "peak_swap_used_bytes": 4837048320,
+    "loaded_models": [
+      {
+        "name": "qwen3.5:2b",
+        "size": 2342403438,
+        "size_vram": 0,
+        "context_length": 2048
+      }
+    ]
+  }
+]

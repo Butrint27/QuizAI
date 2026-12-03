@@ -1,0 +1,25 @@
+{
+  "model": "qwen3.5:2b",
+  "language": "sq",
+  "database_writes": false,
+  "status": "failed_educational_quality_review",
+  "question": {
+    "text": "Cili ndjeshëm i mbështetë armatimin gjatë Luftës së Parë Botërore ka shpërgjatitur në të gjitha pushtimet europiane?",
+    "explanation": "Përforcimi rus është ndjeshmi i mbështetë i armatimit gjatë Luftës së Parë Botërore. Ai ka shpërgjatitur në të gjitha pushtimet europiane dhe u bë një pjesë e rëndësishme e sistemit militar britanik.",
+    "difficulty": "easy",
+    "options": [
+      "Ushtritarët britanikë",
+      "Përforcimi rus",
+      "Komandantët francezë",
+      "Armata e Oseros"
+    ],
+    "correct_answer_index": 1,
+    "is_approved": false,
+    "language": "sq",
+    "chapter_id": "bdeeeb25-a024-4adc-8f73-79968e4a989e",
+    "topic_id": "2e49f9a5-52d8-4a64-903c-e87c347c5c3e"
+  },
+  "wall_seconds": 191.737,
+  "structural_validation_passed": true,
+  "manual_review": "The response uses Albanian-like wording but is incoherent and factually unusable. No question was persisted or published. Native-speaker educational acceptance is not established."
+}

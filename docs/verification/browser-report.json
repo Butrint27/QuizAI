@@ -1,0 +1,8 @@
+{
+  "teacher_login_via_form": true,
+  "teacher_dashboard_api_data": true,
+  "teacher_results_api_data": true,
+  "student_login_via_form": true,
+  "student_history_own_record_only": true,
+  "mobile_no_horizontal_document_overflow": true
+}

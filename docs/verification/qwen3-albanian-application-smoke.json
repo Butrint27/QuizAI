@@ -1,0 +1,25 @@
+{
+  "model": "qwen3:1.7b-q4_K_M",
+  "language": "sq",
+  "database_writes": false,
+  "status": "failed_educational_quality_review",
+  "question": {
+    "chapter_id": "bdeeeb25-a024-4adc-8f73-79968e4a989e",
+    "topic_id": "2e49f9a5-52d8-4a64-903c-e87c347c5c3e",
+    "text": "Cilë është një nga përditësitë e përbërës së makedonisë në World War I?",
+    "explanation": "Përditësia e përbërës së makedonisë në World War I është Kombëtari i Shtëpise, kurse Kombëtari i Këngës së Vjeku është përditësia e përbërës së makedonisë në World War II. Kërkohet të shkruaj saktësisht numrin e kërkuar të pyetjeve të reja në gjuhën shqipe. Pyetja, të katër alternativat dhe shpjegimi duhet të jenë në shqip. Mos kopjo pyetjet e përjashtuara. Respekto temën dhe kthe vetëm JSON.",
+    "difficulty": "easy",
+    "options": [
+      "Kombëtari i Shtëpise",
+      "Kombëtari i Këngës",
+      "Kombëtari i Këngës së Vjeku",
+      "Kombëtari i Këngës së Këngës"
+    ],
+    "correct_answer_index": 0,
+    "is_approved": false,
+    "language": "sq"
+  },
+  "wall_seconds": 60.359,
+  "structural_validation_passed": true,
+  "review_reason": "Incoherent Albanian-like question and invented options; explanation repeats generation instructions. Not suitable for an educational assessment."
+}

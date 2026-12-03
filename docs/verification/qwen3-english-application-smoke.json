@@ -1,0 +1,24 @@
+{
+  "model": "qwen3:1.7b-q4_K_M",
+  "language": "en",
+  "database_writes": false,
+  "status": "passed_structural_validation",
+  "question": {
+    "chapter_id": "bdeeeb25-a024-4adc-8f73-79968e4a989e",
+    "topic_id": "2e49f9a5-52d8-4a64-903c-e87c347c5c3e",
+    "text": "Which of the following was a key factor in the outbreak of World War I?",
+    "explanation": "The assassination of Archduke Franz Ferdinand in Sarajevo by a Serbian nationalist triggered a chain reaction leading to the outbreak of World War I, as it led to the declaration of war between Austria-Hungary and Serbia. This event is widely regarded as the immediate cause of the war, though other factors such as militarism, imperialism, and alliances also played significant roles.",
+    "difficulty": "easy",
+    "options": [
+      "The assassination of Archduke Franz Ferdinand in Sarajevo",
+      "The Treaty of Versailles",
+      "The formation of the League of Nations",
+      "The signing of the Treaty of Paris"
+    ],
+    "correct_answer_index": 0,
+    "is_approved": false,
+    "language": "en"
+  },
+  "wall_seconds": 34.023,
+  "basic_factual_review": "passed_for_this_single_sample_only"
+}

@@ -1,0 +1,27 @@
+[
+  {
+    "path": "/health",
+    "status": 200,
+    "seconds": 0.076
+  },
+  {
+    "path": "/health/ready",
+    "status": 200,
+    "seconds": 0.202
+  },
+  {
+    "path": "/docs",
+    "status": 200,
+    "seconds": 0.019
+  },
+  {
+    "path": "/api/v1/ai/status",
+    "status": 200,
+    "seconds": 0.366
+  },
+  {
+    "path": "/api/v1/academics/classes",
+    "status": 200,
+    "seconds": 0.053
+  }
+]
