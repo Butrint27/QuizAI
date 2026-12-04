@@ -1,0 +1,27 @@
+{
+  "verified_at": "2026-12-04T17:03:58.222736+00:00",
+  "ports": {
+    "8000": {
+      "free": true
+    },
+    "5173": {
+      "free": true
+    }
+  },
+  "verification_api_stopped": true,
+  "verified_frontend_stopped": true,
+  "temporary_ollama_override_process_stopped": true,
+  "background_service_created": false,
+  "original_workers": [
+    {
+      "pid": 300619,
+      "worker": "app.workers.generation",
+      "still_running": true
+    },
+    {
+      "pid": 300894,
+      "worker": "app.workers.finalization",
+      "still_running": true
+    }
+  ]
+}

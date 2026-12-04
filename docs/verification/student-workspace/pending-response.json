@@ -1,0 +1,28 @@
+{
+  "server_now": "2026-12-04T13:35:17.709855Z",
+  "timezone": "Europe/Belgrade",
+  "enrollments": [
+    {
+      "id": "fc8162ac-b4b2-41cf-8f67-1f7a2aea751d",
+      "class_id": "588b113f-583d-4acd-b255-6b0b9a88a348",
+      "class_name": "A1",
+      "grade_level": 10,
+      "academic_year_id": "fcb29078-b4ca-46ec-bdd4-539538db08a2",
+      "academic_year_name": "QuizAI Development 4983af69",
+      "status": "pending",
+      "teachers": [
+        "QuizAI Dev Teacher 4983af69"
+      ]
+    }
+  ],
+  "subjects": [],
+  "assessments": [],
+  "recent_results": [],
+  "counts": {
+    "classes": 1,
+    "subjects": 0,
+    "active_assessments": 0
+  },
+  "has_more_assessments": false,
+  "offset": 0
+}

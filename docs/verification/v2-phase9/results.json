@@ -1,0 +1,10 @@
+{
+  "teacher_private_gradebook": "PASS",
+  "student_and_subject_filters": "PASS",
+  "filtered_real_CSV_download": "PASS",
+  "pending_transfer_keeps_old_membership": "PASS",
+  "non_owner_transfer_approval_rejected": "PASS",
+  "owner_approval_atomically_transfers": "PASS",
+  "historical_grades_and_GPA_preserved": "PASS",
+  "authorized_return_transfer_preserves_history": "PASS"
+}

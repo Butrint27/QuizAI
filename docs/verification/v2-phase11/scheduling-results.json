@@ -1,0 +1,8 @@
+{
+  "reschedule_future_to_authoritative_immediate": "PASS",
+  "late_entry_shared_deadline": "PASS",
+  "concurrent_stale_revision_rejected": "PASS",
+  "controlled_extension_updates_all_unfinished_attempts": "PASS",
+  "early_closure_blocks_answers_and_finalizes_saved_work": "PASS",
+  "excusal_and_restore_append_history_without_zero": "PASS"
+}

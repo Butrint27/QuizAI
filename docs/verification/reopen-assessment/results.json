@@ -1,0 +1,442 @@
+{
+  "checks": {
+    "closed World War 2 development assessment offers reopening": "PASS",
+    "pending test student has no subject or assessment eligibility": "PASS",
+    "teacher enrollment link discovers and approves test request; History syncs automatically": "PASS",
+    "immediate 20-minute reopening navigates to independent assessment": "PASS",
+    "backend authoritative opening and automatic closing": "PASS",
+    "network retry returns same new assessment": "PASS",
+    "invalid retry, student actor and active-source reopening rejected": "PASS",
+    "approved questions, options, answers, explanation and curriculum copied exactly": "PASS",
+    "original participant discovers reopened assessment without refresh or logout": "PASS",
+    "original participant receives independent attempt with all questions": "PASS",
+    "reopened assessment answers saved and submitted": "PASS",
+    "new results remain locked until new shared deadline": "PASS",
+    "newly approved student discovers reopened History assessment automatically": "PASS",
+    "teacher monitor shows independent submitted attempt and eligible students": "PASS",
+    "source questions, schedule and report unchanged": "PASS",
+    "previous participant result unchanged": "PASS",
+    "future publication with independent one-minute deadline": "PASS",
+    "future retry idempotent": "PASS",
+    "past scheduled opening rejected by live backend": "PASS",
+    "no AI generation calls": "PASS",
+    "no browser page exceptions": "PASS"
+  },
+  "network": [
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/auth/me",
+      "status": 401
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/auth/me",
+      "status": 401
+    },
+    {
+      "actor": "teacher",
+      "method": "POST",
+      "path": "/auth/login",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/academics/classes",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/quizzes",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/academics/context",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/academics/subjects",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/academics/management",
+      "status": 200
+    },
+    {
+      "actor": "student",
+      "method": "GET",
+      "path": "/auth/me",
+      "status": 401
+    },
+    {
+      "actor": "student",
+      "method": "GET",
+      "path": "/auth/me",
+      "status": 401
+    },
+    {
+      "actor": "student",
+      "method": "POST",
+      "path": "/auth/login",
+      "status": 200
+    },
+    {
+      "actor": "student",
+      "method": "GET",
+      "path": "/student/workspace?offset=0&limit=100",
+      "status": 200
+    },
+    {
+      "actor": "outsider",
+      "method": "GET",
+      "path": "/auth/me",
+      "status": 401
+    },
+    {
+      "actor": "outsider",
+      "method": "GET",
+      "path": "/auth/me",
+      "status": 401
+    },
+    {
+      "actor": "outsider",
+      "method": "POST",
+      "path": "/auth/login",
+      "status": 200
+    },
+    {
+      "actor": "outsider",
+      "method": "GET",
+      "path": "/student/workspace?offset=0&limit=100",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/auth/me",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/auth/me",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/ai/quizzes/a468fb11-fa0f-40c3-9363-741e807276ca/jobs",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/quizzes/a468fb11-fa0f-40c3-9363-741e807276ca",
+      "status": 200
+    },
+    {
+      "actor": "student",
+      "method": "GET",
+      "path": "/student/workspace?offset=0&limit=100",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/quizzes/a468fb11-fa0f-40c3-9363-741e807276ca/monitor",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/quizzes/a468fb11-fa0f-40c3-9363-741e807276ca/report",
+      "status": 200
+    },
+    {
+      "actor": "outsider",
+      "method": "GET",
+      "path": "/student/workspace?offset=0&limit=100",
+      "status": 200
+    },
+    {
+      "actor": "pending",
+      "method": "GET",
+      "path": "/auth/me",
+      "status": 401
+    },
+    {
+      "actor": "pending",
+      "method": "GET",
+      "path": "/auth/me",
+      "status": 401
+    },
+    {
+      "actor": "pending",
+      "method": "GET",
+      "path": "/auth/classes",
+      "status": 200
+    },
+    {
+      "actor": "pending",
+      "method": "GET",
+      "path": "/auth/classes",
+      "status": 200
+    },
+    {
+      "actor": "student",
+      "method": "GET",
+      "path": "/student/workspace?offset=0&limit=100",
+      "status": 200
+    },
+    {
+      "actor": "pending",
+      "method": "POST",
+      "path": "/auth/register",
+      "status": 201
+    },
+    {
+      "actor": "pending",
+      "method": "GET",
+      "path": "/auth/me",
+      "status": 401
+    },
+    {
+      "actor": "pending",
+      "method": "GET",
+      "path": "/auth/me",
+      "status": 401
+    },
+    {
+      "actor": "pending",
+      "method": "POST",
+      "path": "/auth/login",
+      "status": 200
+    },
+    {
+      "actor": "pending",
+      "method": "GET",
+      "path": "/student/workspace?offset=0&limit=100",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/academics/management",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/academics/classes",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/academics/context",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/academics/subjects",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/academics/students?offset=0&q=&class_id=f8de9d3f-31d9-49bb-8e8f-bc3b53f17568",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "POST",
+      "path": "/academics/enrollments/3373b137-381d-454d-a6b8-39b680904924/decision",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/academics/students?offset=0&q=&class_id=f8de9d3f-31d9-49bb-8e8f-bc3b53f17568",
+      "status": 200
+    },
+    {
+      "actor": "outsider",
+      "method": "GET",
+      "path": "/student/workspace?offset=0&limit=100",
+      "status": 200
+    },
+    {
+      "actor": "student",
+      "method": "GET",
+      "path": "/student/workspace?offset=0&limit=100",
+      "status": 200
+    },
+    {
+      "actor": "pending",
+      "method": "GET",
+      "path": "/student/workspace?offset=0&limit=100",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/auth/me",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/auth/me",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/quizzes/a468fb11-fa0f-40c3-9363-741e807276ca",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/ai/quizzes/a468fb11-fa0f-40c3-9363-741e807276ca/jobs",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/quizzes/a468fb11-fa0f-40c3-9363-741e807276ca/monitor",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/quizzes/a468fb11-fa0f-40c3-9363-741e807276ca/report",
+      "status": 200
+    },
+    {
+      "actor": "outsider",
+      "method": "GET",
+      "path": "/student/workspace?offset=0&limit=100",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "POST",
+      "path": "/quizzes/a468fb11-fa0f-40c3-9363-741e807276ca/reopen",
+      "status": 201
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/quizzes/e3a526e9-ec4f-44cc-90b2-77934a48d11f",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/ai/quizzes/e3a526e9-ec4f-44cc-90b2-77934a48d11f/jobs",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/quizzes/e3a526e9-ec4f-44cc-90b2-77934a48d11f/monitor",
+      "status": 200
+    },
+    {
+      "actor": "student",
+      "method": "GET",
+      "path": "/student/workspace?offset=0&limit=100",
+      "status": 200
+    },
+    {
+      "actor": "student",
+      "method": "POST",
+      "path": "/quizzes/e3a526e9-ec4f-44cc-90b2-77934a48d11f/attempts",
+      "status": 200
+    },
+    {
+      "actor": "student",
+      "method": "GET",
+      "path": "/attempts/90fa5c73-1f2b-44f0-aa88-767672bf4b56",
+      "status": 200
+    },
+    {
+      "actor": "student",
+      "method": "GET",
+      "path": "/attempts/90fa5c73-1f2b-44f0-aa88-767672bf4b56/result",
+      "status": 200
+    },
+    {
+      "actor": "student",
+      "method": "PUT",
+      "path": "/attempts/90fa5c73-1f2b-44f0-aa88-767672bf4b56/answers/b1cd23f4-4d2e-460b-aa0f-9fe72c5024cd",
+      "status": 200
+    },
+    {
+      "actor": "student",
+      "method": "POST",
+      "path": "/attempts/90fa5c73-1f2b-44f0-aa88-767672bf4b56/submit",
+      "status": 200
+    },
+    {
+      "actor": "student",
+      "method": "GET",
+      "path": "/attempts/90fa5c73-1f2b-44f0-aa88-767672bf4b56",
+      "status": 200
+    },
+    {
+      "actor": "student",
+      "method": "GET",
+      "path": "/attempts/90fa5c73-1f2b-44f0-aa88-767672bf4b56/result",
+      "status": 200
+    },
+    {
+      "actor": "pending",
+      "method": "GET",
+      "path": "/student/workspace?offset=0&limit=100",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/auth/me",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/auth/me",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/quizzes/e3a526e9-ec4f-44cc-90b2-77934a48d11f",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/ai/quizzes/e3a526e9-ec4f-44cc-90b2-77934a48d11f/jobs",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/quizzes/e3a526e9-ec4f-44cc-90b2-77934a48d11f/monitor",
+      "status": 200
+    }
+  ],
+  "page_errors": []
+}

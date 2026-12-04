@@ -1,0 +1,29 @@
+{
+  "checks": {
+    "no_duplicate_attempts": "PASS",
+    "no_duplicate_answers": "PASS",
+    "one_approved_class_per_student_year": "PASS",
+    "shared_class_identity_unique": "PASS",
+    "two_semesters_per_year": "PASS",
+    "released_results_complete": "PASS",
+    "missing_does_not_invent_attempt": "PASS",
+    "answers_share_attempt_question_scope": "PASS",
+    "no_stuck_generation_jobs": "PASS"
+  },
+  "counts": {
+    "users": 7,
+    "classrooms": 3,
+    "teaching_assignments": 2,
+    "enrollments": 8,
+    "quizzes": 2,
+    "questions": 4,
+    "quiz_sessions": 4,
+    "session_participants": 8,
+    "attempts": 6,
+    "answers": 9,
+    "grade_corrections": 5,
+    "ai_generation_jobs": 3
+  },
+  "public_tables_including_alembic": 22,
+  "revision": "v20000000004"
+}

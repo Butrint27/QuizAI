@@ -1,0 +1,46 @@
+[
+  {
+    "path": "/auth/me",
+    "status": 401
+  },
+  {
+    "path": "/auth/me",
+    "status": 401
+  },
+  {
+    "path": "/auth/login",
+    "status": 200
+  },
+  {
+    "path": "/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "path": "/auth/me",
+    "status": 200
+  },
+  {
+    "path": "/auth/me",
+    "status": 200
+  },
+  {
+    "path": "/academics/classes",
+    "status": 200
+  },
+  {
+    "path": "/academics/subjects",
+    "status": 200
+  },
+  {
+    "path": "/academics/context",
+    "status": 200
+  },
+  {
+    "path": "/results/summary?",
+    "status": 200
+  },
+  {
+    "path": "/results?&sort=date&offset=0&limit=100",
+    "status": 200
+  }
+]

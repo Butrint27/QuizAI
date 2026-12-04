@@ -1,0 +1,58 @@
+[
+  {
+    "phase": "classroom-results-firefox-readonly",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/me",
+    "status": 401,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "classroom-results-firefox-readonly",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/me",
+    "status": 401,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "classroom-results-firefox-readonly",
+    "method": "OPTIONS",
+    "url": "http://localhost:8000/api/v1/auth/login",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "classroom-results-firefox-readonly",
+    "method": "POST",
+    "url": "http://localhost:8000/api/v1/auth/login",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "classroom-results-firefox-readonly",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "classroom-results-firefox-readonly",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/me",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "classroom-results-firefox-readonly",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/me",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "classroom-results-firefox-readonly",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/attempts/1d8ecd50-7ef7-460b-93a8-e9cacc2455b2/result",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  }
+]

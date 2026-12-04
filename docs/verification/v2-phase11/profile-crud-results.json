@@ -1,0 +1,10 @@
+{
+  "profile_update_website": "PASS",
+  "owner_withdraws_membership_preserving_history": "PASS",
+  "student_cancels_own_pending_request": "PASS",
+  "password_change_revokes_session_and_new_login_works": "PASS",
+  "account_deactivation_blocks_login": "PASS",
+  "non_manager_shared_subject_archive_denied": "PASS",
+  "published_question_edit_denied": "PASS",
+  "missing_CSRF_denied": "PASS"
+}

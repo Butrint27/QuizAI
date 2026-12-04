@@ -1,0 +1,9 @@
+PASS: actual API reports Ollama unreachable
+PASS: authenticated different teacher receives 404
+PASS: simultaneous authenticated retries create exactly one session while Ollama unreachable
+PASS: pending student cannot discover or enter reopened session
+PASS: independent attempt answers and submits with results locked
+PASS: ordinary finalization worker closes the copy and releases independent results
+PASS: released practice repeat is distinguishable and adds no academic points
+PASS: original closed assessment and released result remain identical
+PASS: new session created no generation job

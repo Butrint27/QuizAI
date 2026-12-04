@@ -1,0 +1,5 @@
+{
+  "covered_chapter_and_topic_frontend_crud": "PASS",
+  "archive_and_restore_preserves_curriculum": "PASS",
+  "other_teacher_cannot_manage_history_curriculum": "PASS"
+}

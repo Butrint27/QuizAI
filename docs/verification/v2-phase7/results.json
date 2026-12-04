@@ -1,0 +1,8 @@
+{
+  "early_close_finalizes_unfinished_without_changing_submitted_score": "PASS",
+  "append_only_teacher_correction_website": "PASS",
+  "student_effective_grade_and_preserved_original": "PASS",
+  "subject_total_and_GPA_from_PostgreSQL": "PASS",
+  "custom_policy_created_published_snapshot_unchanged": "PASS",
+  "independent_retake_practice_by_default": "PASS"
+}

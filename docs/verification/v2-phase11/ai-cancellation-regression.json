@@ -1,0 +1,58 @@
+{
+  "cancelled_run": {
+    "id": "f7bc4f51-2d61-491e-b812-553c5cf7798a",
+    "quiz_id": "fc8bda74-80eb-4440-b531-3d5cd72dae6a",
+    "question_id": "e4abae18-20f5-400a-b36e-366abc2a0b0a",
+    "status": "cancelled",
+    "attempts": 1,
+    "completed_count": 0,
+    "target_count": 1,
+    "failure_code": null,
+    "created_at": "2026-12-04T22:45:22.669919+00:00",
+    "updated_at": "2026-12-04T22:45:22.914022+00:00"
+  },
+  "retry_acknowledgement": {
+    "id": "f7bc4f51-2d61-491e-b812-553c5cf7798a",
+    "quiz_id": "fc8bda74-80eb-4440-b531-3d5cd72dae6a",
+    "question_id": "e4abae18-20f5-400a-b36e-366abc2a0b0a",
+    "status": "queued",
+    "attempts": 1,
+    "completed_count": 0,
+    "target_count": 1,
+    "failure_code": null,
+    "created_at": "2026-12-04T22:45:22.669919+00:00",
+    "updated_at": "2026-12-04T22:45:23.093160+00:00"
+  },
+  "final_job": {
+    "id": "f7bc4f51-2d61-491e-b812-553c5cf7798a",
+    "quiz_id": "fc8bda74-80eb-4440-b531-3d5cd72dae6a",
+    "question_id": "e4abae18-20f5-400a-b36e-366abc2a0b0a",
+    "status": "completed",
+    "attempts": 2,
+    "completed_count": 1,
+    "target_count": 1,
+    "failure_code": null,
+    "created_at": "2026-12-04T22:45:22.669919+00:00",
+    "updated_at": "2026-12-04T22:47:08.828596+00:00"
+  },
+  "observed_states": [
+    {
+      "status": "queued",
+      "attempts": 1
+    },
+    {
+      "status": "loading",
+      "attempts": 2
+    },
+    {
+      "status": "generating",
+      "attempts": 2
+    },
+    {
+      "status": "completed",
+      "attempts": 2
+    }
+  ],
+  "elapsed_seconds": 105.65,
+  "original_question_preserved_until_retry": "PASS"
+}

@@ -1,0 +1,78 @@
+ M README.md
+ M backend/app/modules/academics/models.py
+ M backend/app/modules/academics/router.py
+ M backend/app/modules/academics/service.py
+ M backend/app/modules/attempts/router.py
+ M backend/app/modules/attempts/service.py
+ M backend/app/modules/auth/dependencies.py
+ M backend/app/modules/auth/router.py
+ M backend/app/modules/auth/service.py
+ M backend/app/modules/quizzes/models.py
+ M backend/app/modules/quizzes/router.py
+ M backend/app/modules/quizzes/schemas.py
+ M backend/app/modules/quizzes/service.py
+ M backend/app/modules/results/export.py
+ M backend/app/modules/results/router.py
+ M backend/app/modules/results/service.py
+ M backend/app/workers/finalization.py
+ M backend/tests/unit/test_result_privacy.py
+ M docs/api.md
+ M docs/openapi.json
+ M frontend/src/App.tsx
+ M frontend/src/components/shared/Workspace.test.tsx
+ M frontend/src/features/academics/StudentsPage.tsx
+ M frontend/src/features/academics/types.ts
+ M frontend/src/features/attempts/AttemptPage.tsx
+ M frontend/src/features/dashboard/DashboardPage.tsx
+ M frontend/src/features/quizzes/CreateQuizPage.tsx
+ M frontend/src/features/quizzes/ReviewQuizPage.tsx
+ M frontend/src/features/quizzes/ScheduleForm.tsx
+ M frontend/src/features/quizzes/types.ts
+ M frontend/src/features/results/ResultsPage.tsx
+ M frontend/src/index.css
+ M frontend/src/lib/dates.ts
+?? archive/
+?? backend/alembic/versions/8c12b7e940af_reopened_assessments.py
+?? backend/alembic/versions/9d34ac7102be_classroom_release_policy.py
+?? backend/app/modules/academics/student_enrollment.py
+?? backend/app/modules/attempts/workspace.py
+?? backend/app/modules/attempts/workspace_schemas.py
+?? backend/app/modules/quizzes/eligibility.py
+?? backend/app/modules/results/policy.py
+?? backend/app/modules/results/scoring.py
+?? backend/tests/unit/test_classroom_results.py
+?? backend/tests/unit/test_reopening.py
+?? backend/tests/unit/test_student_workspace.py
+?? docs/classroom-and-results-repair.md
+?? docs/product-audit.md
+?? docs/reopen-assessment.md
+?? docs/student-workspace-repair.md
+?? docs/verification/classroom-results/
+?? docs/verification/reopen-assessment/
+?? docs/verification/student-workspace/
+?? docs/verification/v2-phase0/
+?? frontend/src/features/attempts/AttemptPage.test.tsx
+?? frontend/src/features/dashboard/StudentDashboard.test.tsx
+?? frontend/src/features/dashboard/StudentDashboard.tsx
+?? frontend/src/features/dashboard/student.ts
+?? frontend/src/features/quizzes/ReopenAssessment.test.tsx
+?? frontend/src/features/quizzes/ReopenAssessment.tsx
+?? frontend/src/features/results/AssessmentResultPage.test.tsx
+?? frontend/src/features/results/AssessmentResultPage.tsx
+?? frontend/src/features/results/StudentHistory.tsx
+?? frontend/src/features/results/contracts.ts
+?? frontend/src/test-fixtures/
+?? frontend/tests/browser/classroom_results_acceptance.py
+?? frontend/tests/browser/classroom_results_cache_check.py
+?? frontend/tests/browser/classroom_results_final_api.py
+?? frontend/tests/browser/classroom_results_followup.py
+?? frontend/tests/browser/classroom_results_preservation.py
+?? frontend/tests/browser/prepare_classroom_questions.py
+?? frontend/tests/browser/prepare_student_repair.py
+?? frontend/tests/browser/reopen_acceptance.py
+?? frontend/tests/browser/reopen_api_verification.py
+?? frontend/tests/browser/reopen_followup.py
+?? frontend/tests/browser/reopen_preservation.py
+?? frontend/tests/browser/student_workspace_acceptance.py
+?? frontend/tests/browser/student_workspace_api.py
+?? frontend/tests/browser/student_workspace_smoke.py

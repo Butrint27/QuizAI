@@ -1,0 +1,7 @@
+{
+  "chromium_offline_error_state": "PASS",
+  "reconnect_without_reload": "PASS",
+  "final_attempt_closed_and_locked": "PASS",
+  "chromium_page_exceptions": 0,
+  "firefox_dashboard_and_history": "PASS"
+}

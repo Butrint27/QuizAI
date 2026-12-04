@@ -1,0 +1,37 @@
+{
+  "immediate": {
+    "id": "e3a526e9-ec4f-44cc-90b2-77934a48d11f",
+    "title": "QuizAI Student Repair Dev 9697a317 \u2014 World War 2 (verification 3)",
+    "class_id": "f8de9d3f-31d9-49bb-8e8f-bc3b53f17568",
+    "subject_id": "ad616735-7a8d-4f66-9866-77e654cafa2c",
+    "status": "scheduled",
+    "question_count": 1,
+    "max_points": "10.00",
+    "opens_at": "2026-12-04T15:58:46.637602+00:00",
+    "closes_at": "2026-12-04T16:18:46.637602+00:00",
+    "published_at": "2026-12-04T15:58:46.637602+00:00",
+    "difficulty": "easy",
+    "language": "en",
+    "draft_revision": 0,
+    "source_quiz_id": "a468fb11-fa0f-40c3-9363-741e807276ca",
+    "counts_for_credit": false
+  },
+  "future": {
+    "id": "669b20f1-6410-4a0e-813c-f1c305fe6efc",
+    "title": "QuizAI Student Repair Dev 9697a317 \u2014 World War 2 (verification 3)",
+    "class_id": "f8de9d3f-31d9-49bb-8e8f-bc3b53f17568",
+    "subject_id": "ad616735-7a8d-4f66-9866-77e654cafa2c",
+    "status": "scheduled",
+    "question_count": 1,
+    "max_points": "10.00",
+    "opens_at": "2026-12-04T15:59:05.380101+00:00",
+    "closes_at": "2026-12-04T16:00:05.380101+00:00",
+    "published_at": "2026-12-04T15:58:50.420450+00:00",
+    "difficulty": "easy",
+    "language": "en",
+    "draft_revision": 0,
+    "source_quiz_id": "a468fb11-fa0f-40c3-9363-741e807276ca",
+    "counts_for_credit": false
+  },
+  "attempt_id": "90fa5c73-1f2b-44f0-aa88-767672bf4b56"
+}

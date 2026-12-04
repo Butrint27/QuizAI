@@ -1,0 +1,29 @@
+{
+  "cancel_state": {
+    "id": "5ad5fe7b-1ddd-470f-9d57-4892a53423c0",
+    "quiz_id": "fc8bda74-80eb-4440-b531-3d5cd72dae6a",
+    "question_id": "e4abae18-20f5-400a-b36e-366abc2a0b0a",
+    "status": "cancelled",
+    "attempts": 2,
+    "completed_count": 0,
+    "target_count": 1,
+    "failure_code": null,
+    "created_at": "2026-12-04T22:11:48.982438+00:00",
+    "updated_at": "2026-12-04T22:12:48.478672+00:00"
+  },
+  "retry_state": {
+    "id": "5ad5fe7b-1ddd-470f-9d57-4892a53423c0",
+    "quiz_id": "fc8bda74-80eb-4440-b531-3d5cd72dae6a",
+    "question_id": "e4abae18-20f5-400a-b36e-366abc2a0b0a",
+    "status": "completed",
+    "attempts": 2,
+    "completed_count": 1,
+    "target_count": 1,
+    "failure_code": null,
+    "created_at": "2026-12-04T22:11:48.982438+00:00",
+    "updated_at": "2026-12-04T22:13:46.787986+00:00"
+  },
+  "elapsed_seconds": 220.37,
+  "assessment": "FAIL in initial cancellation/retry fencing: completed job retained the cancelled run number. The original evidence is preserved; do not treat its script success message as proof of a fresh retry claim.",
+  "resolved_by": "../v2-phase11/ai-cancellation-regression.json records queued(run 1) -> loading/generating/completed(run 2), plus the unit run-token regression."
+}

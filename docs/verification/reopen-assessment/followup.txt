@@ -1,0 +1,6 @@
+{
+  "newly approved test student enters all questions, answers and submits": "PASS",
+  "final teacher UI shows participating, submitted, finalized counts and school timezone": "PASS",
+  "released repeat labelled practice in actual academic history": "PASS",
+  "Firefox real native reopening dialog opens with scheduling controls": "PASS"
+}

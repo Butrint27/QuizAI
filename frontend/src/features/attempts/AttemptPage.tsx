@@ -1,258 +1,247 @@
-import { ConfirmDialog } from "../../components/ui/ConfirmDialog";
-import { formatDate } from "../../lib/dates";
 import { useState } from "react";
-import { Link, useParams } from "react-router-dom";
+import { Link, Navigate, useNavigate, useParams } from "react-router-dom";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
-import { Check, Clock } from "lucide-react";
-import { ErrorMessage, Loading, PageTitle } from "../../components/ui/Feedback";
-import { request } from "../../lib/client";
-import { useCountdown } from "../../hooks/useCountdown";
-import type { Question } from "../quizzes/types";
-type Answer = {
-  question_id: string;
-  selected_option_id: string | null;
-  revision: number;
-};
-type Attempt = {
-  id: string;
-  quiz_id: string;
-  title: string;
-  status: string;
-  server_now: string;
-  deadline_at: string;
-  release_at: string;
-  questions: Question[];
-  answers: Answer[];
-};
-type Released = {
-  status: "released" | "pending" | "locked";
-  earned_points?: string;
-  max_points?: string;
-  accuracy?: string;
-  correct_count?: number;
-  total_questions?: number;
-};
+import { api } from "../../api/client";
+import { useAuth } from "../auth/context";
+import { useCountdown } from "../../hooks/useServerClock";
+import {
+  Button,
+  Card,
+  Dialog,
+  ErrorState,
+  Loading,
+  PageHeader,
+} from "../../components/ui";
+import type { Attempt, SavedAnswer, Result } from "../assessments/studentTypes";
 export function AttemptPage() {
-  const { id } = useParams(),
-    cache = useQueryClient(),
-    [current, setCurrent] = useState(0),
-    [confirming, setConfirming] = useState(false);
-  const attempt = useQuery({
-    queryKey: ["attempt", id],
-    queryFn: () => request<Attempt>(`/attempts/${id}`),
+  const { id } = useParams();
+  const { user } = useAuth();
+  const cache = useQueryClient();
+  const navigate = useNavigate();
+  const [current, setCurrent] = useState(0);
+  const [confirm, setConfirm] = useState(false);
+  const [local, setLocal] = useState<Record<string, string | null>>({});
+  const key = ["attempt", user?.id, id];
+  const query = useQuery({
+    queryKey: key,
+    queryFn: () => api<Attempt>(`/attempts/${id}`),
     refetchInterval: (q) =>
-      q.state.data?.status === "in_progress" ? 15000 : false,
+      q.state.data?.status === "in_progress" ? 5000 : false,
+    refetchIntervalInBackground: false,
   });
   const remaining = useCountdown(
-    attempt.data?.deadline_at,
-    attempt.data?.server_now,
+    query.data?.deadline_at,
+    query.data?.server_now,
   );
-  const writable =
-    attempt.data?.status === "in_progress" &&
-    remaining !== null &&
-    remaining > 0;
-  const result = useQuery({
-    queryKey: ["attempt-result", id],
-    queryFn: () => request<Released>(`/attempts/${id}/result`),
-    enabled: !!attempt.data && !writable,
-    refetchInterval: (q) =>
-      q.state.data?.status === "released" ? false : 5000,
-  });
   const save = useMutation({
     mutationFn: ({
-      questionId,
-      option,
+      question,
+      choice,
       revision,
     }: {
-      questionId: string;
-      option: string;
+      question: string;
+      choice: SavedAnswer["option_id"];
       revision: number;
     }) =>
-      request<Answer>(`/attempts/${id}/answers/${questionId}`, "PUT", {
-        selected_option_id: option,
+      api<SavedAnswer>(`/attempts/${id}/answers/${question}`, "PUT", {
+        option_id: choice,
         expected_revision: revision,
       }),
-    onSuccess: (a) =>
-      cache.setQueryData<Attempt>(["attempt", id], (old) =>
+    onMutate: () => cache.cancelQueries({ queryKey: key }),
+    onSuccess: (answer) =>
+      cache.setQueryData<Attempt>(key, (old) =>
         old
           ? {
               ...old,
               answers: [
-                ...old.answers.filter((x) => x.question_id !== a.question_id),
-                a,
+                ...old.answers.filter(
+                  (a) => a.question_id !== answer.question_id,
+                ),
+                answer,
               ],
             }
           : old,
       ),
-    onError: () => cache.invalidateQueries({ queryKey: ["attempt", id] }),
+    onError: () => {
+      cache.invalidateQueries({ queryKey: key });
+    },
+    onSettled: (_result, _error, input) =>
+      setLocal((old) => {
+        const copy = { ...old };
+        delete copy[input.question];
+        return copy;
+      }),
   });
   const submit = useMutation({
-    mutationFn: () => request(`/attempts/${id}/submit`, "POST"),
-    onSuccess: () => {
-      setConfirming(false);
-      cache.invalidateQueries({ queryKey: ["attempt", id] });
-      cache.invalidateQueries({ queryKey: ["attempt-result", id] });
+    mutationFn: () =>
+      api<{ attempt_id: string; result: Result }>(
+        `/attempts/${id}/submit`,
+        "POST",
+      ),
+    onSuccess: (response) => {
+      cache.setQueryData(["result", user?.id, id], response.result);
+      cache.invalidateQueries({ queryKey: ["student-workspace"] });
+      cache.invalidateQueries({ queryKey: ["student-sessions"] });
+      cache.invalidateQueries({ queryKey: ["student-history"] });
+      navigate(`/attempts/${id}/results`, { replace: true });
     },
   });
-  if (attempt.isLoading) return <Loading />;
-  if (!attempt.data) return <ErrorMessage error={attempt.error} />;
-  const a = attempt.data,
-    q = a.questions[Math.min(current, a.questions.length - 1)],
-    answer = a.answers.find((x) => x.question_id === q?.id),
-    answered = a.answers.filter((x) => x.selected_option_id).length;
-  if (!writable && remaining !== null)
+  if (query.isLoading) return <Loading />;
+  if (!query.data)
+    return <ErrorState error={query.error} retry={() => query.refetch()} />;
+  const a = query.data;
+  const q = a.questions[Math.min(current, a.questions.length - 1)];
+  const answered = a.answers.filter((v) => v.option_id !== null).length;
+  const writable =
+    a.can_answer &&
+    a.status === "in_progress" &&
+    remaining !== null &&
+    remaining > 0;
+  if (a.status !== "in_progress" || (remaining !== null && remaining <= 0))
+    return <Navigate to={`/attempts/${id}/results`} replace />;
+  if (!a.can_answer)
     return (
-      <div className="submission panel">
-        <div className="success-mark">
-          <Check size={38} />
-        </div>
-        <h1>
-          {result.data?.status === "released"
-            ? "Your assessment results"
-            : a.status === "in_progress"
-              ? "Assessment time has ended"
-              : "Quiz submitted!"}
-        </h1>
+      <Card>
+        <h1>Attempt access changed</h1>
         <p>
-          {a.status === "in_progress"
-            ? "Your saved answers will be finalized automatically."
-            : "Your answers have been recorded."}
+          Your saved answers remain preserved, but your current classroom
+          membership or assessment state does not permit more changes.
         </p>
-        <p className="notice">
-          {result.data?.status === "released"
-            ? `${result.data.earned_points} / ${result.data.max_points} points · ${result.data.accuracy}% accuracy`
-            : `Results become available after ${formatDate(a.release_at)} and successful finalization.`}
-        </p>
-        <ErrorMessage error={attempt.error || result.error} />
-        <Link className="primary" to="/dashboard">
-          Return to dashboard
-        </Link>
-      </div>
+        <Link to={`/attempts/${id}/results`}>View submission status</Link>
+      </Card>
     );
+  const answer = a.answers.find((v) => v.question_id === q?.id);
+  const selected =
+    q && Object.prototype.hasOwnProperty.call(local, q.id)
+      ? local[q.id]
+      : answer?.option_id;
+  const choose = (choice: SavedAnswer["option_id"]) => {
+    setLocal((old) => ({ ...old, [q.id]: choice }));
+    save.mutate({ question: q.id, choice, revision: answer?.revision ?? 0 });
+  };
   return (
     <>
-      <div className="assessment-timer-bar">
-        <div className="timer" role="timer" aria-label="Time remaining">
-          <Clock size={18} />
-          {remaining === null
-            ? "Synchronizing…"
-            : `${Math.floor(remaining / 60)}:${String(remaining % 60).padStart(2, "0")}`}
-        </div>
-      </div>
-      <PageTitle
-        title={a.title}
-        description="Choose one answer per question. Each choice is saved to the server."
+      <PageHeader
+        title={a.session.title}
+        description={`${a.session.classroom_name} · ${a.session.subject_name}`}
+        action={
+          <strong role="timer" aria-label="Time remaining">
+            {remaining === null
+              ? "Synchronizing…"
+              : `${Math.floor(remaining / 60)}:${String(remaining % 60).padStart(2, "0")}`}
+          </strong>
+        }
       />
-      <ErrorMessage error={attempt.error || save.error || submit.error} />
-      <div className="assessment-progress">
-        <progress value={answered} max={a.questions.length} />
-        <span>
-          {answered} of {a.questions.length} answered
-        </span>
-        <span role="status">
-          {save.isPending
-            ? "Saving answer…"
-            : "Saved answers restored from server"}
-        </span>
-      </div>
-      <nav className="question-nav" aria-label="Questions">
-        {a.questions.map((question, index) => (
-          <button
-            key={question.id}
-            className={index === current ? "selected" : ""}
+      <ErrorState error={query.error || save.error || submit.error} />
+      <p role="status">
+        {save.isPending
+          ? "Saving answer…"
+          : save.isError
+            ? "Your last choice was not saved. Only server-saved answers count."
+            : `${answered} of ${a.questions.length} answers saved`}
+      </p>
+      <nav
+        className="actions"
+        aria-label="Question navigation"
+        style={{ marginBottom: 20 }}
+      >
+        {a.questions.map((q, index) => (
+          <Button
+            key={q.id}
+            variant={index === current ? "primary" : ""}
             onClick={() => setCurrent(index)}
-            aria-label={`Question ${index + 1}${a.answers.some((x) => x.question_id === question.id && x.selected_option_id) ? ", answered" : ""}`}
+            aria-label={`Question ${index + 1}${a.answers.some((v) => v.question_id === q.id && v.option_id) ? ", answered" : ""}`}
           >
             {index + 1}
-            {a.answers.some(
-              (x) => x.question_id === question.id && x.selected_option_id,
-            ) && <span>•</span>}
-          </button>
+          </Button>
         ))}
       </nav>
       {q && (
-        <article className="panel assessment-question">
-          <p className="eyebrow">
-            QUESTION {current + 1} OF {a.questions.length}
-          </p>
-          <h2>{q.text}</h2>
-          <fieldset disabled={!writable || save.isPending || submit.isPending}>
-            <legend className="sr-only">Select your answer</legend>
-            {q.options.map((o, index) => (
+        <Card>
+          <h2>
+            Question {current + 1} of {a.questions.length}
+          </h2>
+          <h3>{q.text}</h3>
+          <fieldset
+            disabled={!writable || save.isPending || submit.isPending}
+            className="stack"
+          >
+            <legend>Choose one answer</legend>
+            {q.options.map((o) => (
               <label
-                className={`answer-option ${answer?.selected_option_id === o.id ? "chosen" : ""}`}
+                className={`answer ${selected === o.id ? "selected" : ""}`}
                 key={o.id}
               >
                 <input
                   type="radio"
                   name={q.id}
-                  checked={answer?.selected_option_id === o.id}
-                  onChange={() =>
-                    save.mutate({
-                      questionId: q.id,
-                      option: o.id,
-                      revision: answer?.revision ?? 0,
-                    })
-                  }
+                  checked={selected === o.id}
+                  onChange={() => choose(o.id)}
                 />
-                <span>{String.fromCharCode(65 + index)}</span>
-                {o.text}
+                <span>
+                  <strong>{o.id}.</strong> {o.text}
+                </span>
               </label>
             ))}
+            <Button
+              type="button"
+              disabled={!selected || save.isPending}
+              onClick={() => choose(null)}
+            >
+              Clear answer
+            </Button>
           </fieldset>
-        </article>
+        </Card>
       )}
-      <div className="actions spread">
-        <button
+      <div className="actions between" style={{ marginTop: 24 }}>
+        <Button
           disabled={current === 0}
           onClick={() => setCurrent(current - 1)}
         >
           Previous question
-        </button>
+        </Button>
         {current < a.questions.length - 1 ? (
-          <button className="primary" onClick={() => setCurrent(current + 1)}>
+          <Button variant="primary" onClick={() => setCurrent(current + 1)}>
             Next question
-          </button>
+          </Button>
         ) : (
-          <button
-            className="primary"
-            disabled={save.isPending || submit.isPending || !writable}
-            onClick={() => setConfirming(true)}
+          <Button
+            variant="primary"
+            disabled={!writable || save.isPending || submit.isPending}
+            onClick={() => setConfirm(true)}
           >
             Submit assessment
-          </button>
+          </Button>
         )}
       </div>
-      {confirming && (
-        <ConfirmDialog
+      {confirm && (
+        <Dialog
           title="Submit your assessment?"
           onClose={() => {
-            if (!submit.isPending) setConfirming(false);
+            if (!submit.isPending) setConfirm(false);
           }}
         >
           <p>
-            You answered {answered} of {a.questions.length} questions.
-            Submission locks your answers. Scores stay hidden until the common
-            deadline.
+            {answered} of {a.questions.length} questions answered. Submission
+            locks your answers and immediately calculates your individual grade.
           </p>
-          <ErrorMessage error={submit.error} />
+          <ErrorState error={submit.error} />
           <div className="actions">
-            <button
-              autoFocus
+            <Button
               disabled={submit.isPending}
-              onClick={() => setConfirming(false)}
+              onClick={() => setConfirm(false)}
             >
               Keep reviewing
-            </button>
-            <button
-              className="primary"
-              disabled={submit.isPending || save.isPending}
+            </Button>
+            <Button
+              variant="primary"
+              disabled={save.isPending || submit.isPending}
               onClick={() => submit.mutate()}
             >
-              {submit.isPending ? "Submitting…" : "Confirm submission"}
-            </button>
+              Confirm submission
+            </Button>
           </div>
-        </ConfirmDialog>
+        </Dialog>
       )}
     </>
   );

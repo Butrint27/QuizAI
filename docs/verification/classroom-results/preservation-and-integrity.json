@@ -1,0 +1,58 @@
+{
+  "read_only": true,
+  "preexisting_released_results_preserved": 15,
+  "preexisting_assessment_schedules_preserved": 17,
+  "historical_release_mode_preserved": true,
+  "preexisting_enrollments_preserved": 10,
+  "new_enrollments": 4,
+  "duplicate_primary_memberships": 0,
+  "duplicate_attempts": 0,
+  "duplicate_results": 0,
+  "revision": "9d34ac7102be",
+  "development_sessions": [
+    {
+      "id": "30eee87b-3e9d-4bb2-8bd1-57b15f9df044",
+      "class_id": "588b113f-583d-4acd-b255-6b0b9a88a348",
+      "subject_id": "84e475cf-e501-4597-9fd6-515b2ed71092",
+      "release_mode": "immediate",
+      "source_quiz_id": null,
+      "status": "closed",
+      "attempts": 3,
+      "results": 3,
+      "generation_jobs": 0
+    },
+    {
+      "id": "a26d7705-b374-486c-85af-96b9335651a5",
+      "class_id": "588b113f-583d-4acd-b255-6b0b9a88a348",
+      "subject_id": "84e475cf-e501-4597-9fd6-515b2ed71092",
+      "release_mode": "after_close",
+      "source_quiz_id": null,
+      "status": "closed",
+      "attempts": 1,
+      "results": 1,
+      "generation_jobs": 0
+    },
+    {
+      "id": "256c7daa-2f89-45a2-a64f-180e5b0447c0",
+      "class_id": "588b113f-583d-4acd-b255-6b0b9a88a348",
+      "subject_id": "84e475cf-e501-4597-9fd6-515b2ed71092",
+      "release_mode": "after_close",
+      "source_quiz_id": "a26d7705-b374-486c-85af-96b9335651a5",
+      "status": "closed",
+      "attempts": 1,
+      "results": 1,
+      "generation_jobs": 0
+    },
+    {
+      "id": "98d7e1d6-40d2-473f-b0f9-7a6540510595",
+      "class_id": "588b113f-583d-4acd-b255-6b0b9a88a348",
+      "subject_id": "84e475cf-e501-4597-9fd6-515b2ed71092",
+      "release_mode": "immediate",
+      "source_quiz_id": "30eee87b-3e9d-4bb2-8bd1-57b15f9df044",
+      "status": "closed",
+      "attempts": 2,
+      "results": 2,
+      "generation_jobs": 0
+    }
+  ]
+}

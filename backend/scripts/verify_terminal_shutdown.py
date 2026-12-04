@@ -1,7 +1,7 @@
 """Verify actual terminal Ctrl+C/restart behavior; leave both server ports free.
 
 Run from any directory: backend/.venv/bin/python backend/scripts/verify_terminal_shutdown.py
-Requires existing app dependencies/configuration. Does not start workers or alter data.
+Requires existing app dependencies/configuration. Starts normal API lifespan tasks; does not create academic records. Due sessions finalize normally.
 """
 
 import errno

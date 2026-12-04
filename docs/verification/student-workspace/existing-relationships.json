@@ -1,0 +1,31 @@
+{
+  "read_only": true,
+  "assessment": [
+    {
+      "quiz_id": "f9e5d8cb-d1fb-4305-becc-61aacde66bcf",
+      "title": "World War 2",
+      "status": "closed",
+      "teacher_id": "4a72c0d3-789f-4f75-ad5f-65555fbdf73b",
+      "class_id": "1e738601-bdd4-4b03-88b3-790b7d78ab23",
+      "class_name": "A1",
+      "academic_year_id": "1f58a85c-a5f2-41a9-b222-3a822ed87cbe",
+      "semester_id": "87409b6b-46a8-4db0-b163-baae56a89ec7",
+      "subject_id": "2cd85100-c7d0-4301-a1fe-0eb5265e7bb6",
+      "subject_name": "History",
+      "assignment_id": "983ccb4f-bbba-4ac4-b069-ce74a356d833",
+      "assignment_active": true,
+      "opens_at": "2026-12-04 09:55:29.234290+00:00",
+      "closes_at": "2026-12-04 10:15:29.234290+00:00",
+      "approved_enrollments": 0,
+      "attempts": 0
+    }
+  ],
+  "existing_pending": [
+    {
+      "id": "60990dd7-7884-4f15-be2b-bd75314deb97",
+      "student_id": "ee6dc02e-be66-4efc-8749-2ad11dfe1462",
+      "class_id": "588b113f-583d-4acd-b255-6b0b9a88a348",
+      "status": "pending"
+    }
+  ]
+}

@@ -1,0 +1,235 @@
+{
+  "server_now": "2026-12-04T13:43:42.329367Z",
+  "timezone": "Europe/Belgrade",
+  "enrollments": [
+    {
+      "id": "566cee30-1b21-42d3-8ebe-680a0d048c5b",
+      "class_id": "f8de9d3f-31d9-49bb-8e8f-bc3b53f17568",
+      "class_name": "A1",
+      "grade_level": 11,
+      "academic_year_id": "1f0166ec-fb48-4a50-bb5d-f771762f53bc",
+      "academic_year_name": "QuizAI UI Dev 34aa2ca2 2026-27",
+      "status": "approved",
+      "teachers": [
+        "QuizAI UI Dev Teacher 34aa2ca2"
+      ]
+    },
+    {
+      "id": "5c5a07f8-b693-4189-acb2-8c5024bd04f1",
+      "class_id": "f8de9d3f-31d9-49bb-8e8f-bc3b53f17568",
+      "class_name": "A1",
+      "grade_level": 11,
+      "academic_year_id": "1f0166ec-fb48-4a50-bb5d-f771762f53bc",
+      "academic_year_name": "QuizAI UI Dev 34aa2ca2 2026-27",
+      "status": "rejected",
+      "teachers": [
+        "QuizAI UI Dev Teacher 34aa2ca2"
+      ]
+    },
+    {
+      "id": "fc8162ac-b4b2-41cf-8f67-1f7a2aea751d",
+      "class_id": "588b113f-583d-4acd-b255-6b0b9a88a348",
+      "class_name": "A1",
+      "grade_level": 10,
+      "academic_year_id": "fcb29078-b4ca-46ec-bdd4-539538db08a2",
+      "academic_year_name": "QuizAI Development 4983af69",
+      "status": "withdrawn",
+      "teachers": [
+        "QuizAI Dev Teacher 4983af69"
+      ]
+    }
+  ],
+  "subjects": [
+    {
+      "id": "ad616735-7a8d-4f66-9866-77e654cafa2c",
+      "name": "History",
+      "class_id": "f8de9d3f-31d9-49bb-8e8f-bc3b53f17568",
+      "class_name": "A1"
+    }
+  ],
+  "assessments": [
+    {
+      "id": "a468fb11-fa0f-40c3-9363-741e807276ca",
+      "title": "QuizAI Student Repair Dev 9697a317 \u2014 World War 2 (verification 3)",
+      "class_id": "f8de9d3f-31d9-49bb-8e8f-bc3b53f17568",
+      "class_name": "A1",
+      "subject_id": "ad616735-7a8d-4f66-9866-77e654cafa2c",
+      "subject_name": "History",
+      "question_count": 1,
+      "duration_minutes": 2.0,
+      "opens_at": "2026-12-04T13:45:00Z",
+      "closes_at": "2026-12-04T13:47:00Z",
+      "status": "scheduled",
+      "display_status": "upcoming",
+      "attempt_id": null,
+      "attempt_status": null,
+      "can_enter": false,
+      "can_resume": false,
+      "access_reason": "The assessment has not opened yet."
+    },
+    {
+      "id": "bb59e734-60fb-4db9-8e1e-8cbf32a1296e",
+      "title": "QuizAI Student Repair Dev 9697a317 \u2014 World War 2 (verification 2)",
+      "class_id": "f8de9d3f-31d9-49bb-8e8f-bc3b53f17568",
+      "class_name": "A1",
+      "subject_id": "ad616735-7a8d-4f66-9866-77e654cafa2c",
+      "subject_name": "History",
+      "question_count": 1,
+      "duration_minutes": 1.0,
+      "opens_at": "2026-12-04T13:41:00Z",
+      "closes_at": "2026-12-04T13:42:00Z",
+      "status": "closed",
+      "display_status": "closed",
+      "attempt_id": "26ede542-83d9-4a38-9ff6-558a63b9243e",
+      "attempt_status": "finalized",
+      "can_enter": false,
+      "can_resume": false,
+      "access_reason": "Your attempt has been submitted."
+    },
+    {
+      "id": "0801466e-d71e-4f13-b670-7a1db4a9b0c2",
+      "title": "QuizAI Student Repair Dev 9697a317 \u2014 World War 2",
+      "class_id": "f8de9d3f-31d9-49bb-8e8f-bc3b53f17568",
+      "class_name": "A1",
+      "subject_id": "ad616735-7a8d-4f66-9866-77e654cafa2c",
+      "subject_name": "History",
+      "question_count": 1,
+      "duration_minutes": 1.0,
+      "opens_at": "2026-12-04T13:37:00Z",
+      "closes_at": "2026-12-04T13:38:00Z",
+      "status": "closed",
+      "display_status": "closed",
+      "attempt_id": "efd785c7-dbaf-4844-bfcb-ad168f11ed43",
+      "attempt_status": "finalized",
+      "can_enter": false,
+      "can_resume": false,
+      "access_reason": "Your attempt has been submitted."
+    },
+    {
+      "id": "6a62cd71-a623-4d9e-b4db-9f6a3f00fab2",
+      "title": "QuizAI Scheduling Dev 08a431a8 firefox scheduled",
+      "class_id": "f8de9d3f-31d9-49bb-8e8f-bc3b53f17568",
+      "class_name": "A1",
+      "subject_id": "ad616735-7a8d-4f66-9866-77e654cafa2c",
+      "subject_name": "History",
+      "question_count": 1,
+      "duration_minutes": 1.0,
+      "opens_at": "2026-12-04T09:39:00Z",
+      "closes_at": "2026-12-04T09:40:00Z",
+      "status": "closed",
+      "display_status": "closed",
+      "attempt_id": null,
+      "attempt_status": null,
+      "can_enter": false,
+      "can_resume": false,
+      "access_reason": "The common assessment deadline has passed."
+    },
+    {
+      "id": "f1e70512-eabc-4a08-a513-535936daea19",
+      "title": "QuizAI Scheduling Dev 08a431a8 chromium scheduled",
+      "class_id": "f8de9d3f-31d9-49bb-8e8f-bc3b53f17568",
+      "class_name": "A1",
+      "subject_id": "ad616735-7a8d-4f66-9866-77e654cafa2c",
+      "subject_name": "History",
+      "question_count": 1,
+      "duration_minutes": 1.0,
+      "opens_at": "2026-12-04T09:39:00Z",
+      "closes_at": "2026-12-04T09:40:00Z",
+      "status": "closed",
+      "display_status": "closed",
+      "attempt_id": null,
+      "attempt_status": null,
+      "can_enter": false,
+      "can_resume": false,
+      "access_reason": "The common assessment deadline has passed."
+    },
+    {
+      "id": "ab134a15-a0d3-46ab-9f25-ca48b4037ace",
+      "title": "QuizAI Scheduling Dev 08a431a8 chromium immediate",
+      "class_id": "f8de9d3f-31d9-49bb-8e8f-bc3b53f17568",
+      "class_name": "A1",
+      "subject_id": "ad616735-7a8d-4f66-9866-77e654cafa2c",
+      "subject_name": "History",
+      "question_count": 1,
+      "duration_minutes": 1.0,
+      "opens_at": "2026-12-04T09:38:30.701209Z",
+      "closes_at": "2026-12-04T09:39:30.701209Z",
+      "status": "closed",
+      "display_status": "closed",
+      "attempt_id": null,
+      "attempt_status": null,
+      "can_enter": false,
+      "can_resume": false,
+      "access_reason": "The common assessment deadline has passed."
+    },
+    {
+      "id": "6f3cbe39-6345-4be1-88e7-8088448fb594",
+      "title": "QuizAI Scheduling Dev 08a431a8 firefox immediate",
+      "class_id": "f8de9d3f-31d9-49bb-8e8f-bc3b53f17568",
+      "class_name": "A1",
+      "subject_id": "ad616735-7a8d-4f66-9866-77e654cafa2c",
+      "subject_name": "History",
+      "question_count": 1,
+      "duration_minutes": 1.0,
+      "opens_at": "2026-12-04T09:38:16.243743Z",
+      "closes_at": "2026-12-04T09:39:16.243743Z",
+      "status": "closed",
+      "display_status": "closed",
+      "attempt_id": null,
+      "attempt_status": null,
+      "can_enter": false,
+      "can_resume": false,
+      "access_reason": "The common assessment deadline has passed."
+    },
+    {
+      "id": "217ca895-6d97-4e87-949f-5855b1c9b3a9",
+      "title": "QuizAI UI Acceptance 34aa2ca2 \u2014 World War II",
+      "class_id": "f8de9d3f-31d9-49bb-8e8f-bc3b53f17568",
+      "class_name": "A1",
+      "subject_id": "ad616735-7a8d-4f66-9866-77e654cafa2c",
+      "subject_name": "History",
+      "question_count": 1,
+      "duration_minutes": 1.0,
+      "opens_at": "2026-12-03T22:47:57Z",
+      "closes_at": "2026-12-03T22:48:57Z",
+      "status": "closed",
+      "display_status": "closed",
+      "attempt_id": null,
+      "attempt_status": null,
+      "can_enter": false,
+      "can_resume": false,
+      "access_reason": "The common assessment deadline has passed."
+    }
+  ],
+  "recent_results": [
+    {
+      "id": "85f5f5f5-143f-4267-958d-80c54c57273f",
+      "attempt_id": "26ede542-83d9-4a38-9ff6-558a63b9243e",
+      "quiz_id": "bb59e734-60fb-4db9-8e1e-8cbf32a1296e",
+      "title": "QuizAI Student Repair Dev 9697a317 \u2014 World War 2 (verification 2)",
+      "subject_name": "History",
+      "submission_status": "finalized",
+      "earned_points": "10.00",
+      "max_points": "10.00",
+      "accuracy": "100.00"
+    },
+    {
+      "id": "0698ea45-924d-42c4-99be-53fe37577810",
+      "attempt_id": "efd785c7-dbaf-4844-bfcb-ad168f11ed43",
+      "quiz_id": "0801466e-d71e-4f13-b670-7a1db4a9b0c2",
+      "title": "QuizAI Student Repair Dev 9697a317 \u2014 World War 2",
+      "subject_name": "History",
+      "submission_status": "finalized",
+      "earned_points": "10.00",
+      "max_points": "10.00",
+      "accuracy": "100.00"
+    }
+  ],
+  "counts": {
+    "classes": 1,
+    "subjects": 1,
+    "active_assessments": 0
+  },
+  "has_more_assessments": false,
+  "offset": 0
+}

@@ -1,0 +1,7 @@
+{
+  "teacher immediate report refreshes automatically before closure": "PASS",
+  "all-unanswered submission scores zero and immediately releases complete review": "PASS",
+  "two simultaneous deadline submissions coexist with ordinary finalization": "PASS",
+  "worker preserves earlier immediate result exactly": "PASS",
+  "Firefox released review opens and shows authoritative score": "PASS"
+}

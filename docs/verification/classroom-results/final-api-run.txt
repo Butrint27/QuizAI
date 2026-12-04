@@ -1,0 +1,8 @@
+{
+  "idempotent submissions preserve released grades and describe availability correctly": "PASS",
+  "unrelated teacher cannot read results or create assessments for another classroom": "PASS",
+  "repeated same-classroom enrollment requests preserve canonical membership": "PASS",
+  "final running API still works with Ollama unreachable": "PASS",
+  "running API contract includes history and preserved reopening": "PASS",
+  "three fresh logins immediately observe committed sessions without delay": "PASS"
+}

@@ -1,0 +1,1467 @@
+{
+  "checks": {
+    "A: four students registered; A1/A1/B1 approved, one A1 pending; each has one membership": "PASS",
+    "A: registration retry and normalized duplicate classroom rejected": "PASS",
+    "A: adding a second subject preserves one canonical membership and authorized subject counts": "PASS",
+    "Results scenarios run with actual API configured to unreachable Ollama": "PASS",
+    "B: GUI creates classroom assessment without student/assignment identifiers; both A1 students discover it; B1 and pending excluded": "PASS",
+    "B: late-approved A1 student automatically discovers assessment and receives only the shared remaining time": "PASS",
+    "C: immediate 1/3 points, 33.33%, complete correct/incorrect/unanswered review and stored explanations": "PASS",
+    "B/C: identical published questions; immutable submitted answers; repeat submission/entry preserve one result/attempt": "PASS",
+    "C: result survives refresh and sign out/in without recomputation": "PASS",
+    "D: delayed submission navigates to waiting page; API/history disclose no score, answers or explanations": "PASS",
+    "D: unchanged common deadline passes; ordinary finalization releases result and browser updates automatically": "PASS",
+    "E: classroom receives reopened session; independent attempt, release policy, practice credit and previous results preserved; no membership created": "PASS",
+    "E/results: reopened result finalizes independently; student history, teacher report/individual review and CSV use the same score record": "PASS",
+    "No browser page exceptions": "PASS"
+  },
+  "network": [
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/auth/me",
+      "status": 401
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/auth/me",
+      "status": 401
+    },
+    {
+      "actor": "teacher",
+      "method": "POST",
+      "path": "/auth/login",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/academics/subjects",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/academics/classes",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/academics/context",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/quizzes",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/academics/management",
+      "status": 200
+    },
+    {
+      "actor": "a1",
+      "method": "GET",
+      "path": "/auth/me",
+      "status": 401
+    },
+    {
+      "actor": "a1",
+      "method": "GET",
+      "path": "/auth/me",
+      "status": 401
+    },
+    {
+      "actor": "a1",
+      "method": "POST",
+      "path": "/auth/login",
+      "status": 200
+    },
+    {
+      "actor": "a1",
+      "method": "GET",
+      "path": "/student/workspace?offset=0&limit=100",
+      "status": 200
+    },
+    {
+      "actor": "a2",
+      "method": "GET",
+      "path": "/auth/me",
+      "status": 401
+    },
+    {
+      "actor": "a2",
+      "method": "GET",
+      "path": "/auth/me",
+      "status": 401
+    },
+    {
+      "actor": "a2",
+      "method": "POST",
+      "path": "/auth/login",
+      "status": 200
+    },
+    {
+      "actor": "a2",
+      "method": "GET",
+      "path": "/student/workspace?offset=0&limit=100",
+      "status": 200
+    },
+    {
+      "actor": "b1",
+      "method": "GET",
+      "path": "/auth/me",
+      "status": 401
+    },
+    {
+      "actor": "b1",
+      "method": "GET",
+      "path": "/auth/me",
+      "status": 401
+    },
+    {
+      "actor": "b1",
+      "method": "POST",
+      "path": "/auth/login",
+      "status": 200
+    },
+    {
+      "actor": "b1",
+      "method": "GET",
+      "path": "/student/workspace?offset=0&limit=100",
+      "status": 200
+    },
+    {
+      "actor": "pending",
+      "method": "GET",
+      "path": "/auth/me",
+      "status": 401
+    },
+    {
+      "actor": "pending",
+      "method": "GET",
+      "path": "/auth/me",
+      "status": 401
+    },
+    {
+      "actor": "pending",
+      "method": "POST",
+      "path": "/auth/login",
+      "status": 200
+    },
+    {
+      "actor": "pending",
+      "method": "GET",
+      "path": "/student/workspace?offset=0&limit=100",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/auth/me",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/auth/me",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/academics/subjects",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/academics/classes",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/academics/context",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/curriculum?subject_id=84e475cf-e501-4597-9fd6-515b2ed71092&class_id=7d5ae56d-8470-4fd2-aaad-e9f5b0b31980",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/curriculum?subject_id=84e475cf-e501-4597-9fd6-515b2ed71092&class_id=588b113f-583d-4acd-b255-6b0b9a88a348",
+      "status": 200
+    },
+    {
+      "actor": "a1",
+      "method": "GET",
+      "path": "/student/workspace?offset=0&limit=100",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "POST",
+      "path": "/quizzes",
+      "status": 201
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/ai/quizzes/30eee87b-3e9d-4bb2-8bd1-57b15f9df044/jobs",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/quizzes/30eee87b-3e9d-4bb2-8bd1-57b15f9df044",
+      "status": 200
+    },
+    {
+      "actor": "a2",
+      "method": "GET",
+      "path": "/student/workspace?offset=0&limit=100",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/auth/me",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/auth/me",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/ai/quizzes/30eee87b-3e9d-4bb2-8bd1-57b15f9df044/jobs",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/quizzes/30eee87b-3e9d-4bb2-8bd1-57b15f9df044",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "PUT",
+      "path": "/quizzes/30eee87b-3e9d-4bb2-8bd1-57b15f9df044/questions/72445dc6-b8c6-4ad0-bc5f-fbaf6c740e9e",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "PUT",
+      "path": "/quizzes/30eee87b-3e9d-4bb2-8bd1-57b15f9df044/questions/4c5f00d6-b24d-4f11-a3ed-e6fda847ce44",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "PUT",
+      "path": "/quizzes/30eee87b-3e9d-4bb2-8bd1-57b15f9df044/questions/3f4e7fd2-43da-4735-8639-aba59a39d33d",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/quizzes/30eee87b-3e9d-4bb2-8bd1-57b15f9df044",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "POST",
+      "path": "/quizzes/30eee87b-3e9d-4bb2-8bd1-57b15f9df044/publish",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/quizzes/30eee87b-3e9d-4bb2-8bd1-57b15f9df044",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/ai/quizzes/30eee87b-3e9d-4bb2-8bd1-57b15f9df044/jobs",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/quizzes/30eee87b-3e9d-4bb2-8bd1-57b15f9df044/monitor",
+      "status": 200
+    },
+    {
+      "actor": "b1",
+      "method": "GET",
+      "path": "/student/workspace?offset=0&limit=100",
+      "status": 200
+    },
+    {
+      "actor": "pending",
+      "method": "GET",
+      "path": "/student/workspace?offset=0&limit=100",
+      "status": 200
+    },
+    {
+      "actor": "a1",
+      "method": "GET",
+      "path": "/student/workspace?offset=0&limit=100",
+      "status": 200
+    },
+    {
+      "actor": "a2",
+      "method": "GET",
+      "path": "/student/workspace?offset=0&limit=100",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/auth/me",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/auth/me",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/academics/management",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/academics/subjects",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/academics/classes",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/academics/context",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/academics/students?offset=0&q=&class_id=588b113f-583d-4acd-b255-6b0b9a88a348",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "POST",
+      "path": "/academics/enrollments/f53d18ce-470c-403a-9cb7-0ab71b8fa4ae/decision",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/academics/students?offset=0&q=&class_id=588b113f-583d-4acd-b255-6b0b9a88a348",
+      "status": 200
+    },
+    {
+      "actor": "b1",
+      "method": "GET",
+      "path": "/student/workspace?offset=0&limit=100",
+      "status": 200
+    },
+    {
+      "actor": "pending",
+      "method": "GET",
+      "path": "/student/workspace?offset=0&limit=100",
+      "status": 200
+    },
+    {
+      "actor": "pending",
+      "method": "POST",
+      "path": "/quizzes/30eee87b-3e9d-4bb2-8bd1-57b15f9df044/attempts",
+      "status": 200
+    },
+    {
+      "actor": "pending",
+      "method": "GET",
+      "path": "/attempts/78cc5fb4-8e18-421c-8182-66f63e7a2893",
+      "status": 200
+    },
+    {
+      "actor": "a1",
+      "method": "POST",
+      "path": "/quizzes/30eee87b-3e9d-4bb2-8bd1-57b15f9df044/attempts",
+      "status": 200
+    },
+    {
+      "actor": "a1",
+      "method": "GET",
+      "path": "/attempts/1d8ecd50-7ef7-460b-93a8-e9cacc2455b2",
+      "status": 200
+    },
+    {
+      "actor": "a1",
+      "method": "PUT",
+      "path": "/attempts/1d8ecd50-7ef7-460b-93a8-e9cacc2455b2/answers/72445dc6-b8c6-4ad0-bc5f-fbaf6c740e9e",
+      "status": 200
+    },
+    {
+      "actor": "a1",
+      "method": "PUT",
+      "path": "/attempts/1d8ecd50-7ef7-460b-93a8-e9cacc2455b2/answers/4c5f00d6-b24d-4f11-a3ed-e6fda847ce44",
+      "status": 200
+    },
+    {
+      "actor": "a1",
+      "method": "POST",
+      "path": "/attempts/1d8ecd50-7ef7-460b-93a8-e9cacc2455b2/submit",
+      "status": 200
+    },
+    {
+      "actor": "a1",
+      "method": "GET",
+      "path": "/attempts/1d8ecd50-7ef7-460b-93a8-e9cacc2455b2",
+      "status": 200
+    },
+    {
+      "actor": "a1",
+      "method": "GET",
+      "path": "/attempts/1d8ecd50-7ef7-460b-93a8-e9cacc2455b2/result",
+      "status": 200
+    },
+    {
+      "actor": "a2",
+      "method": "POST",
+      "path": "/quizzes/30eee87b-3e9d-4bb2-8bd1-57b15f9df044/attempts",
+      "status": 200
+    },
+    {
+      "actor": "a2",
+      "method": "GET",
+      "path": "/attempts/7fac1e97-89d2-4d77-af17-7c550eb52230",
+      "status": 200
+    },
+    {
+      "actor": "a1",
+      "method": "GET",
+      "path": "/auth/me",
+      "status": 200
+    },
+    {
+      "actor": "a1",
+      "method": "GET",
+      "path": "/auth/me",
+      "status": 200
+    },
+    {
+      "actor": "a1",
+      "method": "GET",
+      "path": "/attempts/1d8ecd50-7ef7-460b-93a8-e9cacc2455b2/result",
+      "status": 200
+    },
+    {
+      "actor": "a1",
+      "method": "GET",
+      "path": "/auth/me",
+      "status": 401
+    },
+    {
+      "actor": "a1",
+      "method": "GET",
+      "path": "/auth/me",
+      "status": 401
+    },
+    {
+      "actor": "a1",
+      "method": "POST",
+      "path": "/auth/login",
+      "status": 200
+    },
+    {
+      "actor": "a1",
+      "method": "GET",
+      "path": "/student/workspace?offset=0&limit=100",
+      "status": 200
+    },
+    {
+      "actor": "a1",
+      "method": "GET",
+      "path": "/auth/me",
+      "status": 200
+    },
+    {
+      "actor": "a1",
+      "method": "GET",
+      "path": "/auth/me",
+      "status": 200
+    },
+    {
+      "actor": "a1",
+      "method": "GET",
+      "path": "/attempts/1d8ecd50-7ef7-460b-93a8-e9cacc2455b2/result",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/auth/me",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/auth/me",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/academics/subjects",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/academics/classes",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/academics/context",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/curriculum?subject_id=84e475cf-e501-4597-9fd6-515b2ed71092&class_id=7d5ae56d-8470-4fd2-aaad-e9f5b0b31980",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/curriculum?subject_id=84e475cf-e501-4597-9fd6-515b2ed71092&class_id=588b113f-583d-4acd-b255-6b0b9a88a348",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "POST",
+      "path": "/quizzes",
+      "status": 201
+    },
+    {
+      "actor": "b1",
+      "method": "GET",
+      "path": "/student/workspace?offset=0&limit=100",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/quizzes/a26d7705-b374-486c-85af-96b9335651a5",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/ai/quizzes/a26d7705-b374-486c-85af-96b9335651a5/jobs",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/auth/me",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/auth/me",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/quizzes/a26d7705-b374-486c-85af-96b9335651a5",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/ai/quizzes/a26d7705-b374-486c-85af-96b9335651a5/jobs",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "PUT",
+      "path": "/quizzes/a26d7705-b374-486c-85af-96b9335651a5/questions/a55e13f9-9573-432a-bf16-4d2d912f33db",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "PUT",
+      "path": "/quizzes/a26d7705-b374-486c-85af-96b9335651a5/questions/61cbb8c0-4fe4-4b30-91db-12dbd994457c",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "PUT",
+      "path": "/quizzes/a26d7705-b374-486c-85af-96b9335651a5/questions/e5097971-ebb7-45df-8a1b-d55bf918499b",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/quizzes/a26d7705-b374-486c-85af-96b9335651a5",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "POST",
+      "path": "/quizzes/a26d7705-b374-486c-85af-96b9335651a5/publish",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/ai/quizzes/a26d7705-b374-486c-85af-96b9335651a5/jobs",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/quizzes/a26d7705-b374-486c-85af-96b9335651a5",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/quizzes/a26d7705-b374-486c-85af-96b9335651a5/monitor",
+      "status": 200
+    },
+    {
+      "actor": "a1",
+      "method": "GET",
+      "path": "/auth/me",
+      "status": 200
+    },
+    {
+      "actor": "a1",
+      "method": "GET",
+      "path": "/auth/me",
+      "status": 200
+    },
+    {
+      "actor": "a1",
+      "method": "GET",
+      "path": "/student/workspace?offset=0&limit=100",
+      "status": 200
+    },
+    {
+      "actor": "a1",
+      "method": "POST",
+      "path": "/quizzes/a26d7705-b374-486c-85af-96b9335651a5/attempts",
+      "status": 200
+    },
+    {
+      "actor": "a1",
+      "method": "GET",
+      "path": "/attempts/bd735674-da46-4872-abd4-4d8d7bed0781",
+      "status": 200
+    },
+    {
+      "actor": "a1",
+      "method": "PUT",
+      "path": "/attempts/bd735674-da46-4872-abd4-4d8d7bed0781/answers/a55e13f9-9573-432a-bf16-4d2d912f33db",
+      "status": 200
+    },
+    {
+      "actor": "a1",
+      "method": "PUT",
+      "path": "/attempts/bd735674-da46-4872-abd4-4d8d7bed0781/answers/61cbb8c0-4fe4-4b30-91db-12dbd994457c",
+      "status": 200
+    },
+    {
+      "actor": "a1",
+      "method": "POST",
+      "path": "/attempts/bd735674-da46-4872-abd4-4d8d7bed0781/submit",
+      "status": 200
+    },
+    {
+      "actor": "a1",
+      "method": "GET",
+      "path": "/attempts/bd735674-da46-4872-abd4-4d8d7bed0781",
+      "status": 200
+    },
+    {
+      "actor": "a1",
+      "method": "GET",
+      "path": "/attempts/bd735674-da46-4872-abd4-4d8d7bed0781/result",
+      "status": 200
+    },
+    {
+      "actor": "b1",
+      "method": "GET",
+      "path": "/student/workspace?offset=0&limit=100",
+      "status": 200
+    },
+    {
+      "actor": "a1",
+      "method": "GET",
+      "path": "/attempts/bd735674-da46-4872-abd4-4d8d7bed0781/result",
+      "status": 200
+    },
+    {
+      "actor": "a1",
+      "method": "GET",
+      "path": "/attempts/bd735674-da46-4872-abd4-4d8d7bed0781/result",
+      "status": 200
+    },
+    {
+      "actor": "b1",
+      "method": "GET",
+      "path": "/student/workspace?offset=0&limit=100",
+      "status": 200
+    },
+    {
+      "actor": "pending",
+      "method": "GET",
+      "path": "/attempts/78cc5fb4-8e18-421c-8182-66f63e7a2893",
+      "status": 200
+    },
+    {
+      "actor": "pending",
+      "method": "GET",
+      "path": "/attempts/78cc5fb4-8e18-421c-8182-66f63e7a2893/result",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/quizzes/a26d7705-b374-486c-85af-96b9335651a5/monitor",
+      "status": 200
+    },
+    {
+      "actor": "a1",
+      "method": "GET",
+      "path": "/attempts/bd735674-da46-4872-abd4-4d8d7bed0781/result",
+      "status": 200
+    },
+    {
+      "actor": "a2",
+      "method": "GET",
+      "path": "/attempts/7fac1e97-89d2-4d77-af17-7c550eb52230",
+      "status": 200
+    },
+    {
+      "actor": "a2",
+      "method": "GET",
+      "path": "/attempts/7fac1e97-89d2-4d77-af17-7c550eb52230/result",
+      "status": 200
+    },
+    {
+      "actor": "a1",
+      "method": "GET",
+      "path": "/attempts/bd735674-da46-4872-abd4-4d8d7bed0781/result",
+      "status": 200
+    },
+    {
+      "actor": "b1",
+      "method": "GET",
+      "path": "/student/workspace?offset=0&limit=100",
+      "status": 200
+    },
+    {
+      "actor": "a1",
+      "method": "GET",
+      "path": "/attempts/bd735674-da46-4872-abd4-4d8d7bed0781/result",
+      "status": 200
+    },
+    {
+      "actor": "b1",
+      "method": "GET",
+      "path": "/student/workspace?offset=0&limit=100",
+      "status": 200
+    },
+    {
+      "actor": "a1",
+      "method": "GET",
+      "path": "/attempts/bd735674-da46-4872-abd4-4d8d7bed0781/result",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/quizzes/a26d7705-b374-486c-85af-96b9335651a5/monitor",
+      "status": 200
+    },
+    {
+      "actor": "a1",
+      "method": "GET",
+      "path": "/attempts/bd735674-da46-4872-abd4-4d8d7bed0781/result",
+      "status": 200
+    },
+    {
+      "actor": "b1",
+      "method": "GET",
+      "path": "/student/workspace?offset=0&limit=100",
+      "status": 200
+    },
+    {
+      "actor": "a1",
+      "method": "GET",
+      "path": "/attempts/bd735674-da46-4872-abd4-4d8d7bed0781/result",
+      "status": 200
+    },
+    {
+      "actor": "a1",
+      "method": "GET",
+      "path": "/attempts/bd735674-da46-4872-abd4-4d8d7bed0781/result",
+      "status": 200
+    },
+    {
+      "actor": "b1",
+      "method": "GET",
+      "path": "/student/workspace?offset=0&limit=100",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/quizzes/a26d7705-b374-486c-85af-96b9335651a5/monitor",
+      "status": 200
+    },
+    {
+      "actor": "a1",
+      "method": "GET",
+      "path": "/attempts/bd735674-da46-4872-abd4-4d8d7bed0781/result",
+      "status": 200
+    },
+    {
+      "actor": "b1",
+      "method": "GET",
+      "path": "/student/workspace?offset=0&limit=100",
+      "status": 200
+    },
+    {
+      "actor": "a1",
+      "method": "GET",
+      "path": "/attempts/bd735674-da46-4872-abd4-4d8d7bed0781/result",
+      "status": 200
+    },
+    {
+      "actor": "a1",
+      "method": "GET",
+      "path": "/attempts/bd735674-da46-4872-abd4-4d8d7bed0781/result",
+      "status": 200
+    },
+    {
+      "actor": "b1",
+      "method": "GET",
+      "path": "/student/workspace?offset=0&limit=100",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/quizzes/a26d7705-b374-486c-85af-96b9335651a5/monitor",
+      "status": 200
+    },
+    {
+      "actor": "a1",
+      "method": "GET",
+      "path": "/attempts/bd735674-da46-4872-abd4-4d8d7bed0781/result",
+      "status": 200
+    },
+    {
+      "actor": "a1",
+      "method": "GET",
+      "path": "/attempts/bd735674-da46-4872-abd4-4d8d7bed0781/result",
+      "status": 200
+    },
+    {
+      "actor": "b1",
+      "method": "GET",
+      "path": "/student/workspace?offset=0&limit=100",
+      "status": 200
+    },
+    {
+      "actor": "a1",
+      "method": "GET",
+      "path": "/attempts/bd735674-da46-4872-abd4-4d8d7bed0781/result",
+      "status": 200
+    },
+    {
+      "actor": "b1",
+      "method": "GET",
+      "path": "/student/workspace?offset=0&limit=100",
+      "status": 200
+    },
+    {
+      "actor": "a1",
+      "method": "GET",
+      "path": "/attempts/bd735674-da46-4872-abd4-4d8d7bed0781/result",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/quizzes/a26d7705-b374-486c-85af-96b9335651a5/monitor",
+      "status": 200
+    },
+    {
+      "actor": "a1",
+      "method": "GET",
+      "path": "/attempts/bd735674-da46-4872-abd4-4d8d7bed0781/result",
+      "status": 200
+    },
+    {
+      "actor": "b1",
+      "method": "GET",
+      "path": "/student/workspace?offset=0&limit=100",
+      "status": 200
+    },
+    {
+      "actor": "a1",
+      "method": "GET",
+      "path": "/attempts/bd735674-da46-4872-abd4-4d8d7bed0781/result",
+      "status": 200
+    },
+    {
+      "actor": "a1",
+      "method": "GET",
+      "path": "/attempts/bd735674-da46-4872-abd4-4d8d7bed0781/result",
+      "status": 200
+    },
+    {
+      "actor": "b1",
+      "method": "GET",
+      "path": "/student/workspace?offset=0&limit=100",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/quizzes/a26d7705-b374-486c-85af-96b9335651a5/monitor",
+      "status": 200
+    },
+    {
+      "actor": "a1",
+      "method": "GET",
+      "path": "/attempts/bd735674-da46-4872-abd4-4d8d7bed0781/result",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/auth/me",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/auth/me",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/ai/quizzes/a26d7705-b374-486c-85af-96b9335651a5/jobs",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/quizzes/a26d7705-b374-486c-85af-96b9335651a5",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/quizzes/a26d7705-b374-486c-85af-96b9335651a5/monitor",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/quizzes/a26d7705-b374-486c-85af-96b9335651a5/report",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "POST",
+      "path": "/quizzes/a26d7705-b374-486c-85af-96b9335651a5/reopen",
+      "status": 201
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/ai/quizzes/256c7daa-2f89-45a2-a64f-180e5b0447c0/jobs",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/quizzes/256c7daa-2f89-45a2-a64f-180e5b0447c0",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/quizzes/256c7daa-2f89-45a2-a64f-180e5b0447c0/monitor",
+      "status": 200
+    },
+    {
+      "actor": "a1",
+      "method": "GET",
+      "path": "/auth/me",
+      "status": 200
+    },
+    {
+      "actor": "a1",
+      "method": "GET",
+      "path": "/auth/me",
+      "status": 200
+    },
+    {
+      "actor": "a1",
+      "method": "GET",
+      "path": "/student/workspace?offset=0&limit=100",
+      "status": 200
+    },
+    {
+      "actor": "a2",
+      "method": "GET",
+      "path": "/auth/me",
+      "status": 200
+    },
+    {
+      "actor": "a2",
+      "method": "GET",
+      "path": "/auth/me",
+      "status": 200
+    },
+    {
+      "actor": "a2",
+      "method": "GET",
+      "path": "/student/workspace?offset=0&limit=100",
+      "status": 200
+    },
+    {
+      "actor": "a1",
+      "method": "POST",
+      "path": "/quizzes/256c7daa-2f89-45a2-a64f-180e5b0447c0/attempts",
+      "status": 200
+    },
+    {
+      "actor": "a1",
+      "method": "GET",
+      "path": "/attempts/2f9778c7-a67a-4ed1-99dd-f21490ae501c",
+      "status": 200
+    },
+    {
+      "actor": "a1",
+      "method": "PUT",
+      "path": "/attempts/2f9778c7-a67a-4ed1-99dd-f21490ae501c/answers/0acbfee5-1354-46cc-964d-f2798d865226",
+      "status": 200
+    },
+    {
+      "actor": "b1",
+      "method": "GET",
+      "path": "/student/workspace?offset=0&limit=100",
+      "status": 200
+    },
+    {
+      "actor": "a1",
+      "method": "PUT",
+      "path": "/attempts/2f9778c7-a67a-4ed1-99dd-f21490ae501c/answers/24bd1bfc-4d02-4848-9f82-0808bb9da55d",
+      "status": 200
+    },
+    {
+      "actor": "a1",
+      "method": "POST",
+      "path": "/attempts/2f9778c7-a67a-4ed1-99dd-f21490ae501c/submit",
+      "status": 200
+    },
+    {
+      "actor": "a1",
+      "method": "GET",
+      "path": "/attempts/2f9778c7-a67a-4ed1-99dd-f21490ae501c",
+      "status": 200
+    },
+    {
+      "actor": "a1",
+      "method": "GET",
+      "path": "/attempts/2f9778c7-a67a-4ed1-99dd-f21490ae501c/result",
+      "status": 200
+    },
+    {
+      "actor": "a1",
+      "method": "GET",
+      "path": "/attempts/2f9778c7-a67a-4ed1-99dd-f21490ae501c/result",
+      "status": 200
+    },
+    {
+      "actor": "a2",
+      "method": "GET",
+      "path": "/student/workspace?offset=0&limit=100",
+      "status": 200
+    },
+    {
+      "actor": "b1",
+      "method": "GET",
+      "path": "/student/workspace?offset=0&limit=100",
+      "status": 200
+    },
+    {
+      "actor": "a1",
+      "method": "GET",
+      "path": "/attempts/2f9778c7-a67a-4ed1-99dd-f21490ae501c/result",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/quizzes/256c7daa-2f89-45a2-a64f-180e5b0447c0/monitor",
+      "status": 200
+    },
+    {
+      "actor": "a1",
+      "method": "GET",
+      "path": "/attempts/2f9778c7-a67a-4ed1-99dd-f21490ae501c/result",
+      "status": 200
+    },
+    {
+      "actor": "a2",
+      "method": "GET",
+      "path": "/student/workspace?offset=0&limit=100",
+      "status": 200
+    },
+    {
+      "actor": "b1",
+      "method": "GET",
+      "path": "/student/workspace?offset=0&limit=100",
+      "status": 200
+    },
+    {
+      "actor": "a1",
+      "method": "GET",
+      "path": "/attempts/2f9778c7-a67a-4ed1-99dd-f21490ae501c/result",
+      "status": 200
+    },
+    {
+      "actor": "a2",
+      "method": "GET",
+      "path": "/student/workspace?offset=0&limit=100",
+      "status": 200
+    },
+    {
+      "actor": "b1",
+      "method": "GET",
+      "path": "/student/workspace?offset=0&limit=100",
+      "status": 200
+    },
+    {
+      "actor": "a1",
+      "method": "GET",
+      "path": "/attempts/2f9778c7-a67a-4ed1-99dd-f21490ae501c/result",
+      "status": 200
+    },
+    {
+      "actor": "a1",
+      "method": "GET",
+      "path": "/attempts/2f9778c7-a67a-4ed1-99dd-f21490ae501c/result",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/quizzes/256c7daa-2f89-45a2-a64f-180e5b0447c0/monitor",
+      "status": 200
+    },
+    {
+      "actor": "a2",
+      "method": "GET",
+      "path": "/student/workspace?offset=0&limit=100",
+      "status": 200
+    },
+    {
+      "actor": "b1",
+      "method": "GET",
+      "path": "/student/workspace?offset=0&limit=100",
+      "status": 200
+    },
+    {
+      "actor": "a1",
+      "method": "GET",
+      "path": "/attempts/2f9778c7-a67a-4ed1-99dd-f21490ae501c/result",
+      "status": 200
+    },
+    {
+      "actor": "a1",
+      "method": "GET",
+      "path": "/attempts/2f9778c7-a67a-4ed1-99dd-f21490ae501c/result",
+      "status": 200
+    },
+    {
+      "actor": "a2",
+      "method": "GET",
+      "path": "/student/workspace?offset=0&limit=100",
+      "status": 200
+    },
+    {
+      "actor": "b1",
+      "method": "GET",
+      "path": "/student/workspace?offset=0&limit=100",
+      "status": 200
+    },
+    {
+      "actor": "a1",
+      "method": "GET",
+      "path": "/attempts/2f9778c7-a67a-4ed1-99dd-f21490ae501c/result",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/quizzes/256c7daa-2f89-45a2-a64f-180e5b0447c0/monitor",
+      "status": 200
+    },
+    {
+      "actor": "a2",
+      "method": "GET",
+      "path": "/student/workspace?offset=0&limit=100",
+      "status": 200
+    },
+    {
+      "actor": "b1",
+      "method": "GET",
+      "path": "/student/workspace?offset=0&limit=100",
+      "status": 200
+    },
+    {
+      "actor": "a1",
+      "method": "GET",
+      "path": "/attempts/2f9778c7-a67a-4ed1-99dd-f21490ae501c/result",
+      "status": 200
+    },
+    {
+      "actor": "a1",
+      "method": "GET",
+      "path": "/attempts/2f9778c7-a67a-4ed1-99dd-f21490ae501c/result",
+      "status": 200
+    },
+    {
+      "actor": "a2",
+      "method": "GET",
+      "path": "/student/workspace?offset=0&limit=100",
+      "status": 200
+    },
+    {
+      "actor": "b1",
+      "method": "GET",
+      "path": "/student/workspace?offset=0&limit=100",
+      "status": 200
+    },
+    {
+      "actor": "a1",
+      "method": "GET",
+      "path": "/attempts/2f9778c7-a67a-4ed1-99dd-f21490ae501c/result",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/quizzes/256c7daa-2f89-45a2-a64f-180e5b0447c0/monitor",
+      "status": 200
+    },
+    {
+      "actor": "a1",
+      "method": "GET",
+      "path": "/attempts/2f9778c7-a67a-4ed1-99dd-f21490ae501c/result",
+      "status": 200
+    },
+    {
+      "actor": "a2",
+      "method": "GET",
+      "path": "/student/workspace?offset=0&limit=100",
+      "status": 200
+    },
+    {
+      "actor": "b1",
+      "method": "GET",
+      "path": "/student/workspace?offset=0&limit=100",
+      "status": 200
+    },
+    {
+      "actor": "a1",
+      "method": "GET",
+      "path": "/attempts/2f9778c7-a67a-4ed1-99dd-f21490ae501c/result",
+      "status": 200
+    },
+    {
+      "actor": "a2",
+      "method": "GET",
+      "path": "/student/workspace?offset=0&limit=100",
+      "status": 200
+    },
+    {
+      "actor": "b1",
+      "method": "GET",
+      "path": "/student/workspace?offset=0&limit=100",
+      "status": 200
+    },
+    {
+      "actor": "a1",
+      "method": "GET",
+      "path": "/attempts/2f9778c7-a67a-4ed1-99dd-f21490ae501c/result",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/quizzes/256c7daa-2f89-45a2-a64f-180e5b0447c0/monitor",
+      "status": 200
+    },
+    {
+      "actor": "a1",
+      "method": "GET",
+      "path": "/attempts/2f9778c7-a67a-4ed1-99dd-f21490ae501c/result",
+      "status": 200
+    },
+    {
+      "actor": "a2",
+      "method": "GET",
+      "path": "/student/workspace?offset=0&limit=100",
+      "status": 200
+    },
+    {
+      "actor": "b1",
+      "method": "GET",
+      "path": "/student/workspace?offset=0&limit=100",
+      "status": 200
+    },
+    {
+      "actor": "a1",
+      "method": "GET",
+      "path": "/attempts/2f9778c7-a67a-4ed1-99dd-f21490ae501c/result",
+      "status": 200
+    },
+    {
+      "actor": "a1",
+      "method": "GET",
+      "path": "/attempts/2f9778c7-a67a-4ed1-99dd-f21490ae501c/result",
+      "status": 200
+    },
+    {
+      "actor": "a2",
+      "method": "GET",
+      "path": "/student/workspace?offset=0&limit=100",
+      "status": 200
+    },
+    {
+      "actor": "b1",
+      "method": "GET",
+      "path": "/student/workspace?offset=0&limit=100",
+      "status": 200
+    },
+    {
+      "actor": "a1",
+      "method": "GET",
+      "path": "/attempts/2f9778c7-a67a-4ed1-99dd-f21490ae501c/result",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/quizzes/256c7daa-2f89-45a2-a64f-180e5b0447c0/monitor",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/auth/me",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/auth/me",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/ai/quizzes/256c7daa-2f89-45a2-a64f-180e5b0447c0/jobs",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/quizzes/256c7daa-2f89-45a2-a64f-180e5b0447c0",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/quizzes/256c7daa-2f89-45a2-a64f-180e5b0447c0/report",
+      "status": 200
+    },
+    {
+      "actor": "teacher",
+      "method": "GET",
+      "path": "/quizzes/256c7daa-2f89-45a2-a64f-180e5b0447c0/monitor",
+      "status": 200
+    },
+    {
+      "actor": "a2",
+      "method": "GET",
+      "path": "/student/workspace?offset=0&limit=100",
+      "status": 200
+    },
+    {
+      "actor": "b1",
+      "method": "GET",
+      "path": "/student/workspace?offset=0&limit=100",
+      "status": 200
+    },
+    {
+      "actor": "a1",
+      "method": "GET",
+      "path": "/auth/me",
+      "status": 200
+    },
+    {
+      "actor": "a1",
+      "method": "GET",
+      "path": "/auth/me",
+      "status": 200
+    },
+    {
+      "actor": "a1",
+      "method": "GET",
+      "path": "/student/history?offset=0",
+      "status": 200
+    }
+  ],
+  "page_errors": []
+}

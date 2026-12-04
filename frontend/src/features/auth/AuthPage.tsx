@@ -4,206 +4,225 @@ import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { z } from "zod";
 import { useQuery } from "@tanstack/react-query";
-import { GraduationCap, ShieldCheck, Sparkles } from "lucide-react";
-import { useAuth } from "../../context/auth";
-import { request } from "../../lib/client";
-import { ErrorMessage } from "../../components/ui/Feedback";
+import { GraduationCap } from "lucide-react";
+import { api } from "../../api/client";
+import { Button, Input, Select, ErrorState } from "../../components/ui";
+import { useAuth } from "./context";
 const schema = z.object({
   email: z.email(),
-  password: z.string().min(1).max(128),
+  password: z.string().min(1),
   first_name: z.string().optional(),
   last_name: z.string().optional(),
   password_confirmation: z.string().optional(),
-  class_id: z.string().optional(),
+  school_access_code: z.string().optional(),
+  classroom_id: z.string().optional(),
 });
 type Values = z.infer<typeof schema>;
-export function AuthPage({ registering = false }: { registering?: boolean }) {
-  const auth = useAuth(),
-    [error, setError] = useState<unknown>(null),
-    [registered, setRegistered] = useState(false);
+type Classroom = {
+  id: string;
+  name: string;
+  grade_level: number;
+  academic_year: string;
+};
+export function AuthPage({
+  registration,
+}: {
+  registration?: "teacher" | "student";
+}) {
+  const auth = useAuth();
+  const [error, setError] = useState<unknown>(null);
+  const [registered, setRegistered] = useState(false);
   const form = useForm<Values>({ resolver: zodResolver(schema) });
   const classes = useQuery({
-    queryKey: ["registration-classes"],
-    queryFn: () =>
-      request<
-        {
-          id: string;
-          name: string;
-          grade_level: number;
-          academic_year_name?: string;
-        }[]
-      >("/auth/classes"),
-    enabled: registering,
+    queryKey: ["public-classrooms"],
+    queryFn: () => api<Classroom[]>("/auth/classrooms"),
+    enabled: registration === "student",
   });
   if (auth.user) return <Navigate to="/dashboard" replace />;
-  const submit = form.handleSubmit(async (values) => {
+  const submit = form.handleSubmit(async (data) => {
+    setError(null);
     try {
-      setError(null);
-      if (registering) {
+      if (registration) {
         if (
-          values.password.length < 12 ||
-          values.password !== values.password_confirmation
+          (data.first_name ?? "").trim() === "" ||
+          (data.last_name ?? "").trim() === ""
         )
-          throw new Error("Use at least 12 characters and matching passwords.");
-        await request("/auth/register", "POST", values);
+          throw new Error("Enter your first and last name.");
+        if (
+          data.password.length < 12 ||
+          data.password !== data.password_confirmation
+        )
+          throw new Error(
+            "Use matching passwords with at least 12 characters.",
+          );
+        const body = {
+          first_name: data.first_name,
+          last_name: data.last_name,
+          email: data.email,
+          password: data.password,
+          password_confirmation: data.password_confirmation,
+          ...(registration === "teacher"
+            ? { school_access_code: data.school_access_code }
+            : { classroom_id: data.classroom_id }),
+        };
+        await api(`/auth/register/${registration}`, "POST", body);
         setRegistered(true);
-      } else await auth.signIn(values.email, values.password);
-    } catch (err) {
-      setError(err);
+      } else await auth.signIn(data.email, data.password);
+    } catch (e) {
+      setError(e);
     }
   });
   return (
-    <div className="auth-screen">
-      <div className="auth-story">
+    <div className="auth">
+      <aside className="auth-story">
         <Link className="brand" to="/login">
           Quiz<span>AI.</span>
         </Link>
-        <div>
-          <div className="eyebrow">EDUCATION MEETS ARTIFICIAL INTELLIGENCE</div>
+        <div className="pitch">
+          <GraduationCap size={40} />
           <h1>
-            Less preparation.
+            Thoughtful assessments.
             <br />
-            <span>More possibility.</span>
+            Meaningful progress.
           </h1>
           <p>
-            Thoughtful assessments, powered by local AI.
-            <br />
-            Built around your curriculum and your classroom.
+            Local AI, teacher-reviewed questions and clear feedback for every
+            student.
           </p>
-          <div className="auth-feature">
-            <Sparkles /> Generate. Review. Teach.
-          </div>
-          <div className="auth-feature">
-            <ShieldCheck /> Fair timing. Private results.
-          </div>
-          <div className="auth-feature">
-            <GraduationCap /> A clear view of student progress.
-          </div>
         </div>
-        <span>QuizAI · Your classroom, thoughtfully connected.</span>
-      </div>
-      <div className="auth-panel">
-        <div className="auth-form">
-          <Link className="brand dark-brand" to="/login">
-            Quiz<span>AI.</span>
-          </Link>
-          <h2>
-            {registered
-              ? "You’re registered"
-              : registering
-                ? "Join your classroom"
-                : "Welcome back"}
-          </h2>
-          <p className="muted">
-            {registered
-              ? "Your enrollment is pending teacher approval."
-              : registering
-                ? "Create your student account to get started."
-                : "Sign in to your QuizAI account."}
-          </p>
-          <ErrorMessage error={error || auth.error || classes.error} />
-          {registered ? (
-            <Link className="primary" to="/login">
-              Sign in
-            </Link>
-          ) : (
-            <form onSubmit={submit}>
-              {registering && (
-                <div className="form-grid">
-                  <label>
-                    First name
-                    <input required {...form.register("first_name")} />
-                  </label>
-                  <label>
-                    Last name
-                    <input required {...form.register("last_name")} />
-                  </label>
-                </div>
-              )}
-              <label>
-                {registering ? "Gmail address" : "Email"}
-                <input
-                  type="email"
-                  autoComplete="email"
+        <small>QuizAI V2 · Educational portfolio</small>
+      </aside>
+      <div className="auth-form">
+        <h1>
+          {registration ? `Create ${registration} account` : "Welcome back"}
+        </h1>
+        <p className="muted">
+          {registration === "teacher"
+            ? "Use your school access code to join as a teacher."
+            : registration === "student"
+              ? "Choose your classroom. Its owner will review your enrollment."
+              : "Sign in to your classroom workspace."}
+        </p>
+        <ErrorState error={error || auth.error} />
+        {registered ? (
+          <div className="notice" role="status">
+            <p>
+              {registration === "student"
+                ? "Account created. Your classroom enrollment is pending approval."
+                : "Teacher account created."}
+            </p>
+            <Link to="/login">Sign in</Link>
+          </div>
+        ) : (
+          <form onSubmit={submit}>
+            {registration && (
+              <div className="fields">
+                <Input
+                  label="First name"
                   required
-                  {...form.register("email")}
+                  {...form.register("first_name")}
                 />
-              </label>
-              {form.formState.errors.email && (
-                <p role="alert">Enter a valid email address.</p>
-              )}
-              <label>
-                Password
-                <input
+                <Input
+                  label="Last name"
+                  required
+                  {...form.register("last_name")}
+                />
+              </div>
+            )}
+            <Input
+              label="Email"
+              type="email"
+              autoComplete="email"
+              error={form.formState.errors.email?.message}
+              {...form.register("email")}
+            />
+            <Input
+              label="Password"
+              type="password"
+              autoComplete={registration ? "new-password" : "current-password"}
+              error={form.formState.errors.password?.message}
+              {...form.register("password")}
+            />
+            {registration && (
+              <>
+                <small>
+                  Use at least 12 characters. Never share your password.
+                </small>
+                <Input
+                  label="Confirm password"
                   type="password"
-                  autoComplete={
-                    registering ? "new-password" : "current-password"
-                  }
-                  minLength={registering ? 12 : 1}
                   required
-                  {...form.register("password")}
+                  autoComplete="new-password"
+                  {...form.register("password_confirmation")}
                 />
-              </label>
-              {registering && (
-                <>
-                  <label>
-                    Confirm password
-                    <input
-                      type="password"
-                      autoComplete="new-password"
-                      required
-                      {...form.register("password_confirmation")}
-                    />
-                  </label>
-                  <label>
-                    Class
-                    <select required {...form.register("class_id")}>
-                      <option value="">Select your class</option>
-                      {classes.data?.map((c) => (
-                        <option key={c.id} value={c.id}>
-                          {c.name} · Grade {c.grade_level}
-                          {c.academic_year_name
-                            ? ` · ${c.academic_year_name}`
-                            : ""}
-                        </option>
-                      ))}
-                    </select>
-                  </label>
-                  {classes.data?.length === 0 && (
-                    <p className="muted">
-                      No classes are configured yet. Ask your teacher to
-                      complete academic setup.
-                    </p>
-                  )}
-                  <p className="muted">
-                    A Gmail address is required. Email ownership is not
-                    verified.
+              </>
+            )}
+            {registration === "teacher" && (
+              <Input
+                label="School access code"
+                type="password"
+                required
+                autoComplete="off"
+                {...form.register("school_access_code")}
+              />
+            )}
+            {registration === "student" && (
+              <>
+                <ErrorState
+                  error={classes.error}
+                  retry={() => classes.refetch()}
+                />
+                <Select
+                  label="Classroom"
+                  required
+                  disabled={
+                    classes.isLoading ||
+                    classes.isError ||
+                    !classes.data?.length
+                  }
+                  {...form.register("classroom_id")}
+                >
+                  <option value="">Choose your classroom</option>
+                  {classes.data?.map((c) => (
+                    <option key={c.id} value={c.id}>
+                      {c.name} · Grade {c.grade_level} · {c.academic_year}
+                    </option>
+                  ))}
+                </Select>
+                {classes.data?.length === 0 && (
+                  <p className="notice">
+                    No classrooms are available yet. Ask your teacher to create
+                    one.
                   </p>
-                </>
-              )}
-              <button
-                className="primary full"
-                disabled={
-                  form.formState.isSubmitting ||
-                  auth.loading ||
-                  (registering && !classes.data?.length)
-                }
-              >
-                {form.formState.isSubmitting
-                  ? "Please wait…"
-                  : registering
-                    ? "Create student account"
-                    : "Sign in"}
-              </button>
-            </form>
+                )}
+              </>
+            )}
+            <Button
+              variant="primary"
+              disabled={
+                form.formState.isSubmitting ||
+                auth.loading ||
+                (registration === "student" && !classes.data?.length)
+              }
+            >
+              {form.formState.isSubmitting
+                ? "Saving…"
+                : registration
+                  ? "Create account"
+                  : "Sign in"}
+            </Button>
+          </form>
+        )}
+        <p>
+          {registration ? (
+            <Link to="/login">Already registered? Sign in</Link>
+          ) : (
+            <>
+              New here? <Link to="/register/student">Join as a student</Link> ·{" "}
+              <Link to="/register/teacher">Join as a teacher</Link>
+            </>
           )}
-          <p className="auth-link">
-            {registering ? "Already have an account?" : "New to QuizAI?"}{" "}
-            <Link to={registering ? "/login" : "/register"}>
-              {registering ? "Sign in" : "Register as a student"}
-            </Link>
-          </p>
-        </div>
+        </p>
       </div>
     </div>
   );

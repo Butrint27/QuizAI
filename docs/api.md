@@ -83,3 +83,35 @@ These routes are registered in the current running API; ownership migration `4b7
 ## Scheduling modes
 
 Publishing also supports `schedule_mode: "immediate"` with integer `duration_minutes` (1–1440); the backend sets authoritative opening/publication time and computes closing. For `schedule_mode: "scheduled"`, provide timezone-aware `opens_at` and `duration_minutes`; closing is calculated. Existing future `opens_at`/`closes_at` requests remain compatible. Mixing a duration and closing timestamp, or sending client timestamps for immediate mode, returns 422. Question approval, immutable publication and common student deadlines are unchanged. See [scheduling contract and browser evidence](scheduling.md).
+
+## Student workspace repair
+
+- `GET /api/v1/student/workspace?offset=0&limit=100` — student-only typed aggregate: server time, configured school timezone, enrollment identities/statuses, authorized subjects, assessment lifecycle/actions, recent released results, counts and pagination. No draft questions or unreleased feedback.
+- `GET /api/v1/student/quizzes` retains its array contract with pagination and adds canonical lifecycle, access flags, classroom/subject labels and duration. `GET /api/v1/student/quizzes/{quiz_id}` returns authorized published metadata; historical owned attempts remain viewable.
+- `POST /api/v1/student/enrollment-request` accepts only `class_id`. An explicit change preserves an old pending row as withdrawn and creates a pending request; existing approved membership cannot be self-transferred. Approval/rejection remains with the authorized teacher. Same-class requests are idempotent.
+- Student discovery, attempt/resume/write eligibility and monitor roster use shared policy. The deadline is never reset. Attempt/result endpoints retain ownership and common-close/finalization guards; released results now include question feedback. Cancelled attempts are locked.
+
+The regenerated [OpenAPI](openapi.json) contains the typed workspace schemas. See [student-workspace-repair.md](student-workspace-repair.md) for actual browser/API evidence, scope and limits.
+
+### Reopen an assessment
+
+`POST /api/v1/quizzes/{source_id}/reopen` requires the owning teacher's existing cookie/CSRF authentication. Only `closed` assessments (the finalization worker's terminal state) can be reopened. Request:
+
+```json
+{"request_id":"a new UUID retained for retries", "schedule_mode":"immediate", "duration_minutes":20, "counts_for_credit":false, "acknowledge_reused_answers":true}
+```
+
+For `scheduled`, also provide a future timezone-aware `opens_at`; no manual `closes_at` is needed. Duration is 1–1440 whole minutes. The response is 201 with the new assessment ID, source_quiz_id, counts_for_credit, and authoritative schedule. Exact retries return the same record; reuse with different scheduling/credit details returns 409. Source ownership is checked before resolving retries. Source row locking serializes simultaneous retries; a unique request ID additionally prevents duplicates. Invalid input is 422; an inaccessible source is 404; unfinished assessments or invalid approved content are 409. Active teaching assignment is required. No generation job or Ollama request is made.
+
+The independent assessment retains source title, assignment, curriculum snapshots, approved content, options, explanations, difficulty and maximum points. Previous attempts/results are never copied or changed. Normal enrollment, shared deadline, one-attempt-per-assessment, release and finalization policies apply. Student polling discovers the published copy without reauthentication. Result rows/export include source/credit markers; `/results/summary` excludes practice repeats from point totals. Existing records retain their prior credit behavior. Additional credit requires an explicit teacher checkbox; repeated answers may already be known.
+
+### Canonical classrooms and result release (classroom/results repair)
+
+- Migration `9d34ac7102be` makes current enrollment unique per `(student_id, academic_year_id)` and enforces classroom/year consistency through a composite foreign key. Withdrawn/rejected/transferred history remains intact. Classroom names are unique case-insensitively after trimming within their academic year. Existing attempt/result uniqueness is retained.
+- Student `/academics/classes`, `/academics/context` and `/student/workspace.enrollments` describe current pending/approved memberships, rather than treating withdrawn requests as current classrooms. Class rows include `academic_year_name`; subjects remain authorized by active classroom teaching assignments. All historical rows and historical attempts/results remain in PostgreSQL.
+- `POST /quizzes` accepts logical `class_id`, `subject_id`, optional `semester_id`, and `release_mode: after_close | immediate` (default `after_close`). The server derives exactly one active assignment belonging to the teacher. Ambiguity or an unauthorized combination is 422. Legacy `assignment_id` requests remain supported, but cannot be mixed with the logical fields. Individual student selection is not accepted. Reopening preserves classroom, subject, assignment and release mode without creating enrollments.
+- Submission makes the attempt immutable. For `immediate`, the same transaction persists deterministic scoring and individual release. For `after_close`, the ordinary finalization worker calculates/releases results at the common deadline. Historical assessments retain `after_close` through the migration default. Query predicates shared by released lists/summary/workspace respect both modes.
+- `GET /attempts/{id}/result` authorizes the owning student or owning assessment teacher. Before release it returns only locked/pending status, release timestamp and timezone. After release it includes assessment/class/subject/completion metadata, points/percentage/counts, repeat/credit markers and every question's options, selected/correct IDs, outcome, equal-share points and stored explanation. No AI request is made. Question shares display four decimals; aggregate Decimal points round once to two decimals with ROUND_HALF_UP.
+- `GET /student/history?offset=0&limit=100` is student-only, includes submitted/finalized attempts regardless of release state, and omits earned points/percentage for waiting records. It supplies a stable attempt ID for the dedicated `/attempts/:id/results` frontend route. Student/result query keys include account identity; sign-in/sign-out retain cache clearing.
+- `/results`, `/results/summary`, teacher reports and CSV retain existing ownership and repeat-credit behavior, using the same persisted Result records. Teacher individual review uses the same attempt-result endpoint. Practice repeats remain excluded from aggregate academic points.
+- All database dependencies explicitly use FastAPI `scope="function"`: transactions commit before success responses/cookies are sent. A commit failure cannot be reported as a successful write, and an immediate request after login/submission can see its committed session/result.

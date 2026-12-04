@@ -1,0 +1,14 @@
+PASS: A: four students registered; A1/A1/B1 approved, one A1 pending; each has one membership
+PASS: A: registration retry and normalized duplicate classroom rejected
+PASS: A: adding a second subject preserves one canonical membership and authorized subject counts
+PASS: Results scenarios run with actual API configured to unreachable Ollama
+PASS: B: GUI creates classroom assessment without student/assignment identifiers; both A1 students discover it; B1 and pending excluded
+PASS: B: late-approved A1 student automatically discovers assessment and receives only the shared remaining time
+PASS: C: immediate 1/3 points, 33.33%, complete correct/incorrect/unanswered review and stored explanations
+PASS: B/C: identical published questions; immutable submitted answers; repeat submission/entry preserve one result/attempt
+PASS: C: result survives refresh and sign out/in without recomputation
+PASS: D: delayed submission navigates to waiting page; API/history disclose no score, answers or explanations
+PASS: D: unchanged common deadline passes; ordinary finalization releases result and browser updates automatically
+PASS: E: classroom receives reopened session; independent attempt, release policy, practice credit and previous results preserved; no membership created
+PASS: E/results: reopened result finalizes independently; student history, teacher report/individual review and CSV use the same score record
+PASS: No browser page exceptions

@@ -1,0 +1,7 @@
+{
+  "same_browser_a1_to_b1_cache_isolation": "PASS",
+  "other_student_result_access_rejected": "PASS",
+  "original_duplicate_label_classes_before": 2,
+  "original_current_classes_after": 1,
+  "historical_grade_preserved": "PASS"
+}

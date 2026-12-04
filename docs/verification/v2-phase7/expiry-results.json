@@ -1,0 +1,7 @@
+{
+  "natural_deadline_closes_without_extra_terminal": "PASS",
+  "saved_answers_auto_scored_on_expiry": "PASS",
+  "never_started_missing_without_zero": "PASS",
+  "practice_retake_excluded_from_course_totals": "PASS",
+  "original_corrected_grade_preserved": "PASS"
+}

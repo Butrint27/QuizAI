@@ -1,0 +1,53 @@
+{
+  "original_assessment_unchanged": true,
+  "older_enrollment_snapshot_matches_current": false,
+  "current_original_enrollment": [
+    {
+      "id": "60990dd7-7884-4f15-be2b-bd75314deb97",
+      "student_id": "ee6dc02e-be66-4efc-8749-2ad11dfe1462",
+      "class_id": "588b113f-583d-4acd-b255-6b0b9a88a348",
+      "status": "withdrawn"
+    }
+  ],
+  "enrollment_note": "Older prior-task snapshot is stale: the original enrollment is now withdrawn; a separate correct-A1 pending request exists. No real enrollment was written by these verification scripts.",
+  "read_only_comparison": true,
+  "revision": "8c12b7e940af",
+  "development_reopened_sessions": [
+    {
+      "id": "e3a526e9-ec4f-44cc-90b2-77934a48d11f",
+      "source_quiz_id": "a468fb11-fa0f-40c3-9363-741e807276ca",
+      "status": "scheduled",
+      "counts_for_credit": false,
+      "opens_at": "2026-12-04 15:58:46.637602+00:00",
+      "closes_at": "2026-12-04 16:18:46.637602+00:00",
+      "finalized_at": null,
+      "attempts": 2,
+      "results": 0,
+      "generation_jobs": 0
+    },
+    {
+      "id": "669b20f1-6410-4a0e-813c-f1c305fe6efc",
+      "source_quiz_id": "a468fb11-fa0f-40c3-9363-741e807276ca",
+      "status": "closed",
+      "counts_for_credit": false,
+      "opens_at": "2026-12-04 15:59:05.380101+00:00",
+      "closes_at": "2026-12-04 16:00:05.380101+00:00",
+      "finalized_at": "2026-12-04 16:00:06.668715+00:00",
+      "attempts": 0,
+      "results": 0,
+      "generation_jobs": 0
+    },
+    {
+      "id": "02a7bfa4-2037-4b22-8ec2-eba4695490a8",
+      "source_quiz_id": "a468fb11-fa0f-40c3-9363-741e807276ca",
+      "status": "closed",
+      "counts_for_credit": false,
+      "opens_at": "2026-12-04 16:01:13.278726+00:00",
+      "closes_at": "2026-12-04 16:02:13.278726+00:00",
+      "finalized_at": "2026-12-04 16:02:13.348025+00:00",
+      "attempts": 1,
+      "results": 1,
+      "generation_jobs": 0
+    }
+  ]
+}

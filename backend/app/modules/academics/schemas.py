@@ -4,41 +4,50 @@ from uuid import UUID
 from pydantic import BaseModel, ConfigDict, Field, model_validator
 
 
-class AcademicInput(BaseModel):
+class Input(BaseModel):
     model_config = ConfigDict(extra="forbid", str_strip_whitespace=True)
-    name: str = Field(min_length=1, max_length=50)
-    is_active: bool = True
 
 
-class YearInput(AcademicInput):
+class YearInput(Input):
+    name: str = Field(min_length=1, max_length=80)
     starts_on: date
     ends_on: date
 
     @model_validator(mode="after")
-    def ordered_dates(self):
+    def dates(self):
         if self.ends_on <= self.starts_on:
-            raise ValueError("End date must follow start date.")
+            raise ValueError("End date must follow the start date.")
         return self
 
 
-class SemesterInput(YearInput):
+class SemesterInput(Input):
+    starts_on: date
+    ends_on: date
+
+
+class ClassroomInput(Input):
+    name: str = Field(min_length=1, max_length=50)
     academic_year_id: UUID
+    grade_level: int = Field(ge=6, le=12, strict=True)
 
 
-class ClassInput(AcademicInput):
-    academic_year_id: UUID
-    grade_level: int = Field(ge=9, le=12)
-
-
-class SubjectInput(AcademicInput):
+class SubjectInput(Input):
     name: str = Field(min_length=1, max_length=100)
-    description: str | None = Field(default=None, max_length=4000)
 
 
-class AssignmentInput(BaseModel):
-    model_config = ConfigDict(extra="forbid")
-    academic_year_id: UUID
-    semester_id: UUID
-    class_id: UUID
+class AssignmentInput(Input):
+    classroom_id: UUID
     subject_id: UUID
-    is_active: bool = True
+    semester_id: UUID
+
+
+class Decision(Input):
+    approve: bool = Field(strict=True)
+
+
+class EnrollmentInput(Input):
+    classroom_id: UUID
+
+
+class OwnershipInput(Input):
+    teacher_id: UUID

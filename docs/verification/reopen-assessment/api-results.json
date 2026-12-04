@@ -1,0 +1,371 @@
+{
+  "checks": {
+    "actual API reports Ollama unreachable": "PASS",
+    "authenticated different teacher receives 404": "PASS",
+    "simultaneous authenticated retries create exactly one session while Ollama unreachable": "PASS",
+    "pending student cannot discover or enter reopened session": "PASS",
+    "independent attempt answers and submits with results locked": "PASS",
+    "ordinary finalization worker closes the copy and releases independent results": "PASS",
+    "released practice repeat is distinguishable and adds no academic points": "PASS",
+    "original closed assessment and released result remain identical": "PASS",
+    "new session created no generation job": "PASS"
+  },
+  "requests": [
+    {
+      "method": "GET",
+      "path": "/quizzes/a468fb11-fa0f-40c3-9363-741e807276ca",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "method": "GET",
+      "path": "/attempts/1aea4a03-f577-4e55-8188-39134b85b76a/result",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "method": "GET",
+      "path": "/results/summary",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "method": "GET",
+      "path": "/ai/status",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "method": "POST",
+      "path": "/quizzes/a468fb11-fa0f-40c3-9363-741e807276ca/reopen",
+      "status": 404,
+      "expected": 404
+    },
+    {
+      "method": "POST",
+      "path": "/quizzes/a468fb11-fa0f-40c3-9363-741e807276ca/reopen",
+      "status": 201,
+      "expected": 201
+    },
+    {
+      "method": "POST",
+      "path": "/quizzes/a468fb11-fa0f-40c3-9363-741e807276ca/reopen",
+      "status": 201,
+      "expected": 201
+    },
+    {
+      "method": "GET",
+      "path": "/student/workspace",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "method": "GET",
+      "path": "/student/quizzes/02a7bfa4-2037-4b22-8ec2-eba4695490a8",
+      "status": 404,
+      "expected": 404
+    },
+    {
+      "method": "POST",
+      "path": "/quizzes/02a7bfa4-2037-4b22-8ec2-eba4695490a8/attempts",
+      "status": 404,
+      "expected": 404
+    },
+    {
+      "method": "POST",
+      "path": "/quizzes/02a7bfa4-2037-4b22-8ec2-eba4695490a8/attempts",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "method": "GET",
+      "path": "/attempts/98b7b0fb-f63a-4cab-a8a4-65bd5a1bc905",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "method": "PUT",
+      "path": "/attempts/98b7b0fb-f63a-4cab-a8a4-65bd5a1bc905/answers/4f6fc3ff-3107-47f4-9eb5-7c255d27bb81",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "method": "POST",
+      "path": "/attempts/98b7b0fb-f63a-4cab-a8a4-65bd5a1bc905/submit",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "method": "GET",
+      "path": "/attempts/98b7b0fb-f63a-4cab-a8a4-65bd5a1bc905/result",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "method": "GET",
+      "path": "/attempts/98b7b0fb-f63a-4cab-a8a4-65bd5a1bc905/result",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "method": "GET",
+      "path": "/attempts/98b7b0fb-f63a-4cab-a8a4-65bd5a1bc905/result",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "method": "GET",
+      "path": "/attempts/98b7b0fb-f63a-4cab-a8a4-65bd5a1bc905/result",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "method": "GET",
+      "path": "/attempts/98b7b0fb-f63a-4cab-a8a4-65bd5a1bc905/result",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "method": "GET",
+      "path": "/attempts/98b7b0fb-f63a-4cab-a8a4-65bd5a1bc905/result",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "method": "GET",
+      "path": "/attempts/98b7b0fb-f63a-4cab-a8a4-65bd5a1bc905/result",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "method": "GET",
+      "path": "/attempts/98b7b0fb-f63a-4cab-a8a4-65bd5a1bc905/result",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "method": "GET",
+      "path": "/attempts/98b7b0fb-f63a-4cab-a8a4-65bd5a1bc905/result",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "method": "GET",
+      "path": "/attempts/98b7b0fb-f63a-4cab-a8a4-65bd5a1bc905/result",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "method": "GET",
+      "path": "/attempts/98b7b0fb-f63a-4cab-a8a4-65bd5a1bc905/result",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "method": "GET",
+      "path": "/attempts/98b7b0fb-f63a-4cab-a8a4-65bd5a1bc905/result",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "method": "GET",
+      "path": "/attempts/98b7b0fb-f63a-4cab-a8a4-65bd5a1bc905/result",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "method": "GET",
+      "path": "/attempts/98b7b0fb-f63a-4cab-a8a4-65bd5a1bc905/result",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "method": "GET",
+      "path": "/attempts/98b7b0fb-f63a-4cab-a8a4-65bd5a1bc905/result",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "method": "GET",
+      "path": "/attempts/98b7b0fb-f63a-4cab-a8a4-65bd5a1bc905/result",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "method": "GET",
+      "path": "/attempts/98b7b0fb-f63a-4cab-a8a4-65bd5a1bc905/result",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "method": "GET",
+      "path": "/attempts/98b7b0fb-f63a-4cab-a8a4-65bd5a1bc905/result",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "method": "GET",
+      "path": "/attempts/98b7b0fb-f63a-4cab-a8a4-65bd5a1bc905/result",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "method": "GET",
+      "path": "/attempts/98b7b0fb-f63a-4cab-a8a4-65bd5a1bc905/result",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "method": "GET",
+      "path": "/attempts/98b7b0fb-f63a-4cab-a8a4-65bd5a1bc905/result",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "method": "GET",
+      "path": "/attempts/98b7b0fb-f63a-4cab-a8a4-65bd5a1bc905/result",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "method": "GET",
+      "path": "/attempts/98b7b0fb-f63a-4cab-a8a4-65bd5a1bc905/result",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "method": "GET",
+      "path": "/attempts/98b7b0fb-f63a-4cab-a8a4-65bd5a1bc905/result",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "method": "GET",
+      "path": "/attempts/98b7b0fb-f63a-4cab-a8a4-65bd5a1bc905/result",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "method": "GET",
+      "path": "/attempts/98b7b0fb-f63a-4cab-a8a4-65bd5a1bc905/result",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "method": "GET",
+      "path": "/attempts/98b7b0fb-f63a-4cab-a8a4-65bd5a1bc905/result",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "method": "GET",
+      "path": "/attempts/98b7b0fb-f63a-4cab-a8a4-65bd5a1bc905/result",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "method": "GET",
+      "path": "/attempts/98b7b0fb-f63a-4cab-a8a4-65bd5a1bc905/result",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "method": "GET",
+      "path": "/attempts/98b7b0fb-f63a-4cab-a8a4-65bd5a1bc905/result",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "method": "GET",
+      "path": "/attempts/98b7b0fb-f63a-4cab-a8a4-65bd5a1bc905/result",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "method": "GET",
+      "path": "/attempts/98b7b0fb-f63a-4cab-a8a4-65bd5a1bc905/result",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "method": "GET",
+      "path": "/results/summary",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "method": "GET",
+      "path": "/results",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "method": "GET",
+      "path": "/attempts/1aea4a03-f577-4e55-8188-39134b85b76a/result",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "method": "GET",
+      "path": "/quizzes/a468fb11-fa0f-40c3-9363-741e807276ca",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "method": "GET",
+      "path": "/ai/quizzes/02a7bfa4-2037-4b22-8ec2-eba4695490a8/jobs",
+      "status": 200,
+      "expected": 200
+    }
+  ],
+  "ollama_status": {
+    "ollama": "unavailable",
+    "model": "qwen3.5:2b",
+    "model_available": false
+  },
+  "new_assessment": {
+    "id": "02a7bfa4-2037-4b22-8ec2-eba4695490a8",
+    "title": "QuizAI Student Repair Dev 9697a317 \u2014 World War 2 (verification 3)",
+    "class_id": "f8de9d3f-31d9-49bb-8e8f-bc3b53f17568",
+    "subject_id": "ad616735-7a8d-4f66-9866-77e654cafa2c",
+    "status": "scheduled",
+    "question_count": 1,
+    "max_points": "10.00",
+    "opens_at": "2026-12-04T16:01:13.278726+00:00",
+    "closes_at": "2026-12-04T16:02:13.278726+00:00",
+    "published_at": "2026-12-04T16:01:13.278726+00:00",
+    "difficulty": "easy",
+    "language": "en",
+    "draft_revision": 0,
+    "source_quiz_id": "a468fb11-fa0f-40c3-9363-741e807276ca",
+    "counts_for_credit": false
+  },
+  "new_result": {
+    "status": "released",
+    "correct_count": 1,
+    "incorrect_count": 0,
+    "unanswered_count": 0,
+    "total_questions": 1,
+    "accuracy": "100.00",
+    "earned_points": "10.00",
+    "max_points": "10.00",
+    "feedback": [
+      {
+        "question_id": "4f6fc3ff-3107-47f4-9eb5-7c255d27bb81",
+        "question": "Which country was the first to invade Poland on September 1, 1939, marking the start of World War II?",
+        "explanation": "Germany invaded Poland on September 1, 1939. The invasion led to the declaration of war by France and the United Kingdom on September 3.",
+        "correct_option_id": "f167d7ec-bea2-499f-88ea-ac563aa0d997"
+      }
+    ]
+  },
+  "academic_summary_before": {
+    "assessments": 3,
+    "earned_points": "30.00",
+    "max_points": "30.00"
+  },
+  "academic_summary_after": {
+    "assessments": 3,
+    "earned_points": "30.00",
+    "max_points": "30.00"
+  }
+}

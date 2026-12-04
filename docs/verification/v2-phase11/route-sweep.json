@@ -1,0 +1,486 @@
+{
+  "checks": [
+    {
+      "role": "teacher",
+      "width": 1366,
+      "route": "/dashboard",
+      "status": "PASS"
+    },
+    {
+      "role": "teacher",
+      "width": 1366,
+      "route": "/classrooms",
+      "status": "PASS"
+    },
+    {
+      "role": "teacher",
+      "width": 1366,
+      "route": "/classrooms/db7bafb6-00e1-45be-acf2-be56a9ec336c",
+      "status": "PASS"
+    },
+    {
+      "role": "teacher",
+      "width": 1366,
+      "route": "/students",
+      "status": "PASS"
+    },
+    {
+      "role": "teacher",
+      "width": 1366,
+      "route": "/subjects",
+      "status": "PASS"
+    },
+    {
+      "role": "teacher",
+      "width": 1366,
+      "route": "/subjects/c5f8a241-f043-4fd7-a866-9503fb28a2a4/curriculum",
+      "status": "PASS"
+    },
+    {
+      "role": "teacher",
+      "width": 1366,
+      "route": "/quizzes",
+      "status": "PASS"
+    },
+    {
+      "role": "teacher",
+      "width": 1366,
+      "route": "/quizzes/new",
+      "status": "PASS"
+    },
+    {
+      "role": "teacher",
+      "width": 1366,
+      "route": "/quizzes/e96b283a-bdc8-4f8b-8216-010ea2cdba8e",
+      "status": "PASS"
+    },
+    {
+      "role": "teacher",
+      "width": 1366,
+      "route": "/sessions/fbf6c543-5fc3-4e3e-855b-d41cd26ab8ff",
+      "status": "PASS"
+    },
+    {
+      "role": "teacher",
+      "width": 1366,
+      "route": "/gradebook",
+      "status": "PASS"
+    },
+    {
+      "role": "teacher",
+      "width": 1366,
+      "route": "/settings",
+      "status": "PASS"
+    },
+    {
+      "role": "teacher",
+      "width": 1366,
+      "route": "/settings/academics",
+      "status": "PASS"
+    },
+    {
+      "role": "teacher",
+      "width": 1366,
+      "route": "/settings/grading",
+      "status": "PASS"
+    },
+    {
+      "role": "teacher",
+      "width": 768,
+      "route": "/dashboard",
+      "status": "PASS"
+    },
+    {
+      "role": "teacher",
+      "width": 768,
+      "route": "/classrooms",
+      "status": "PASS"
+    },
+    {
+      "role": "teacher",
+      "width": 768,
+      "route": "/classrooms/db7bafb6-00e1-45be-acf2-be56a9ec336c",
+      "status": "PASS"
+    },
+    {
+      "role": "teacher",
+      "width": 768,
+      "route": "/students",
+      "status": "PASS"
+    },
+    {
+      "role": "teacher",
+      "width": 768,
+      "route": "/subjects",
+      "status": "PASS"
+    },
+    {
+      "role": "teacher",
+      "width": 768,
+      "route": "/subjects/c5f8a241-f043-4fd7-a866-9503fb28a2a4/curriculum",
+      "status": "PASS"
+    },
+    {
+      "role": "teacher",
+      "width": 768,
+      "route": "/quizzes",
+      "status": "PASS"
+    },
+    {
+      "role": "teacher",
+      "width": 768,
+      "route": "/quizzes/new",
+      "status": "PASS"
+    },
+    {
+      "role": "teacher",
+      "width": 768,
+      "route": "/quizzes/e96b283a-bdc8-4f8b-8216-010ea2cdba8e",
+      "status": "PASS"
+    },
+    {
+      "role": "teacher",
+      "width": 768,
+      "route": "/sessions/fbf6c543-5fc3-4e3e-855b-d41cd26ab8ff",
+      "status": "PASS"
+    },
+    {
+      "role": "teacher",
+      "width": 768,
+      "route": "/gradebook",
+      "status": "PASS"
+    },
+    {
+      "role": "teacher",
+      "width": 768,
+      "route": "/settings",
+      "status": "PASS"
+    },
+    {
+      "role": "teacher",
+      "width": 768,
+      "route": "/settings/academics",
+      "status": "PASS"
+    },
+    {
+      "role": "teacher",
+      "width": 768,
+      "route": "/settings/grading",
+      "status": "PASS"
+    },
+    {
+      "role": "teacher",
+      "width": 390,
+      "route": "/dashboard",
+      "status": "PASS"
+    },
+    {
+      "role": "teacher",
+      "width": 390,
+      "route": "/classrooms",
+      "status": "PASS"
+    },
+    {
+      "role": "teacher",
+      "width": 390,
+      "route": "/classrooms/db7bafb6-00e1-45be-acf2-be56a9ec336c",
+      "status": "PASS"
+    },
+    {
+      "role": "teacher",
+      "width": 390,
+      "route": "/students",
+      "status": "PASS"
+    },
+    {
+      "role": "teacher",
+      "width": 390,
+      "route": "/subjects",
+      "status": "PASS"
+    },
+    {
+      "role": "teacher",
+      "width": 390,
+      "route": "/subjects/c5f8a241-f043-4fd7-a866-9503fb28a2a4/curriculum",
+      "status": "PASS"
+    },
+    {
+      "role": "teacher",
+      "width": 390,
+      "route": "/quizzes",
+      "status": "PASS"
+    },
+    {
+      "role": "teacher",
+      "width": 390,
+      "route": "/quizzes/new",
+      "status": "PASS"
+    },
+    {
+      "role": "teacher",
+      "width": 390,
+      "route": "/quizzes/e96b283a-bdc8-4f8b-8216-010ea2cdba8e",
+      "status": "PASS"
+    },
+    {
+      "role": "teacher",
+      "width": 390,
+      "route": "/sessions/fbf6c543-5fc3-4e3e-855b-d41cd26ab8ff",
+      "status": "PASS"
+    },
+    {
+      "role": "teacher",
+      "width": 390,
+      "route": "/gradebook",
+      "status": "PASS"
+    },
+    {
+      "role": "teacher",
+      "width": 390,
+      "route": "/settings",
+      "status": "PASS"
+    },
+    {
+      "role": "teacher",
+      "width": 390,
+      "route": "/settings/academics",
+      "status": "PASS"
+    },
+    {
+      "role": "teacher",
+      "width": 390,
+      "route": "/settings/grading",
+      "status": "PASS"
+    },
+    {
+      "role": "teacher",
+      "width": 320,
+      "route": "/dashboard",
+      "status": "PASS"
+    },
+    {
+      "role": "teacher",
+      "width": 320,
+      "route": "/classrooms",
+      "status": "PASS"
+    },
+    {
+      "role": "teacher",
+      "width": 320,
+      "route": "/classrooms/db7bafb6-00e1-45be-acf2-be56a9ec336c",
+      "status": "PASS"
+    },
+    {
+      "role": "teacher",
+      "width": 320,
+      "route": "/students",
+      "status": "PASS"
+    },
+    {
+      "role": "teacher",
+      "width": 320,
+      "route": "/subjects",
+      "status": "PASS"
+    },
+    {
+      "role": "teacher",
+      "width": 320,
+      "route": "/subjects/c5f8a241-f043-4fd7-a866-9503fb28a2a4/curriculum",
+      "status": "PASS"
+    },
+    {
+      "role": "teacher",
+      "width": 320,
+      "route": "/quizzes",
+      "status": "PASS"
+    },
+    {
+      "role": "teacher",
+      "width": 320,
+      "route": "/quizzes/new",
+      "status": "PASS"
+    },
+    {
+      "role": "teacher",
+      "width": 320,
+      "route": "/quizzes/e96b283a-bdc8-4f8b-8216-010ea2cdba8e",
+      "status": "PASS"
+    },
+    {
+      "role": "teacher",
+      "width": 320,
+      "route": "/sessions/fbf6c543-5fc3-4e3e-855b-d41cd26ab8ff",
+      "status": "PASS"
+    },
+    {
+      "role": "teacher",
+      "width": 320,
+      "route": "/gradebook",
+      "status": "PASS"
+    },
+    {
+      "role": "teacher",
+      "width": 320,
+      "route": "/settings",
+      "status": "PASS"
+    },
+    {
+      "role": "teacher",
+      "width": 320,
+      "route": "/settings/academics",
+      "status": "PASS"
+    },
+    {
+      "role": "teacher",
+      "width": 320,
+      "route": "/settings/grading",
+      "status": "PASS"
+    },
+    {
+      "role": "student",
+      "width": 1366,
+      "route": "/dashboard",
+      "status": "PASS"
+    },
+    {
+      "role": "student",
+      "width": 1366,
+      "route": "/subjects",
+      "status": "PASS"
+    },
+    {
+      "role": "student",
+      "width": 1366,
+      "route": "/quizzes",
+      "status": "PASS"
+    },
+    {
+      "role": "student",
+      "width": 1366,
+      "route": "/grades",
+      "status": "PASS"
+    },
+    {
+      "role": "student",
+      "width": 1366,
+      "route": "/profile",
+      "status": "PASS"
+    },
+    {
+      "role": "student",
+      "width": 1366,
+      "route": "/attempts/681b3f98-d5fb-4519-9519-00d518b83f51/results",
+      "status": "PASS"
+    },
+    {
+      "role": "student",
+      "width": 768,
+      "route": "/dashboard",
+      "status": "PASS"
+    },
+    {
+      "role": "student",
+      "width": 768,
+      "route": "/subjects",
+      "status": "PASS"
+    },
+    {
+      "role": "student",
+      "width": 768,
+      "route": "/quizzes",
+      "status": "PASS"
+    },
+    {
+      "role": "student",
+      "width": 768,
+      "route": "/grades",
+      "status": "PASS"
+    },
+    {
+      "role": "student",
+      "width": 768,
+      "route": "/profile",
+      "status": "PASS"
+    },
+    {
+      "role": "student",
+      "width": 768,
+      "route": "/attempts/681b3f98-d5fb-4519-9519-00d518b83f51/results",
+      "status": "PASS"
+    },
+    {
+      "role": "student",
+      "width": 390,
+      "route": "/dashboard",
+      "status": "PASS"
+    },
+    {
+      "role": "student",
+      "width": 390,
+      "route": "/subjects",
+      "status": "PASS"
+    },
+    {
+      "role": "student",
+      "width": 390,
+      "route": "/quizzes",
+      "status": "PASS"
+    },
+    {
+      "role": "student",
+      "width": 390,
+      "route": "/grades",
+      "status": "PASS"
+    },
+    {
+      "role": "student",
+      "width": 390,
+      "route": "/profile",
+      "status": "PASS"
+    },
+    {
+      "role": "student",
+      "width": 390,
+      "route": "/attempts/681b3f98-d5fb-4519-9519-00d518b83f51/results",
+      "status": "PASS"
+    },
+    {
+      "role": "student",
+      "width": 320,
+      "route": "/dashboard",
+      "status": "PASS"
+    },
+    {
+      "role": "student",
+      "width": 320,
+      "route": "/subjects",
+      "status": "PASS"
+    },
+    {
+      "role": "student",
+      "width": 320,
+      "route": "/quizzes",
+      "status": "PASS"
+    },
+    {
+      "role": "student",
+      "width": 320,
+      "route": "/grades",
+      "status": "PASS"
+    },
+    {
+      "role": "student",
+      "width": 320,
+      "route": "/profile",
+      "status": "PASS"
+    },
+    {
+      "role": "student",
+      "width": 320,
+      "route": "/attempts/681b3f98-d5fb-4519-9519-00d518b83f51/results",
+      "status": "PASS"
+    }
+  ],
+  "javascript_errors": [],
+  "server_errors": []
+}

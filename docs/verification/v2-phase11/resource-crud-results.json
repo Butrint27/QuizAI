@@ -1,0 +1,10 @@
+{
+  "year_and_semester_create_edit_archive": "PASS",
+  "subject_create_edit_archive": "PASS",
+  "classroom_create_edit_archive": "PASS",
+  "ownership_transfer_preserves_private_grades": "PASS",
+  "teaching_assignment_archive_request_restore_approval": "PASS",
+  "custom_grading_policy_edit_archive": "PASS",
+  "draft_duplicate_question_edit_reorder_remove_delete": "PASS",
+  "completed_assessment_archive_preserves_original_result": "PASS"
+}

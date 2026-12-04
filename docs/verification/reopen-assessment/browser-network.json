@@ -1,0 +1,107 @@
+[
+  {
+    "phase": "reopen_firefox_readonly",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/me",
+    "status": 401,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "reopen_firefox_readonly",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/me",
+    "status": 401,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "reopen_firefox_readonly",
+    "method": "OPTIONS",
+    "url": "http://localhost:8000/api/v1/auth/login",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "reopen_firefox_readonly",
+    "method": "POST",
+    "url": "http://localhost:8000/api/v1/auth/login",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "reopen_firefox_readonly",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/academics/subjects",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "reopen_firefox_readonly",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/academics/context",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "reopen_firefox_readonly",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/academics/classes",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "reopen_firefox_readonly",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/quizzes",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "reopen_firefox_readonly",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/academics/management",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "reopen_firefox_readonly",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/me",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "reopen_firefox_readonly",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/me",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "reopen_firefox_readonly",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/quizzes/a468fb11-fa0f-40c3-9363-741e807276ca",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "reopen_firefox_readonly",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/ai/quizzes/a468fb11-fa0f-40c3-9363-741e807276ca/jobs",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "reopen_firefox_readonly",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/quizzes/a468fb11-fa0f-40c3-9363-741e807276ca/report",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "reopen_firefox_readonly",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/quizzes/a468fb11-fa0f-40c3-9363-741e807276ca/monitor",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  }
+]

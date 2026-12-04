@@ -1,0 +1,23 @@
+{
+  "checks": {
+    "teacher authenticated separately": "PASS",
+    "student authenticated separately": "PASS",
+    "wrong teacher cannot approve another classroom request": "PASS",
+    "explicit pending correction without auto-approval": "PASS",
+    "rejection synchronizes automatically": "PASS",
+    "approval persisted and dashboard subjects refreshed automatically": "PASS",
+    "draft excluded from student discovery/detail": "PASS",
+    "actual teacher review and immutable future publication": "PASS",
+    "upcoming quiz appears automatically without a subject filter": "PASS",
+    "unauthorized classroom excluded and detail/entry denied": "PASS",
+    "backend eligibility, UTC conversion and late shared deadline": "PASS",
+    "autosave survives refresh and repeated entry returns the same attempt": "PASS",
+    "submission locks answers and hides score/feedback": "PASS",
+    "unchanged normal finalizer releases deterministic score and feedback": "PASS",
+    "recent finalized results and academic history": "PASS",
+    "responsive student workspace": "PASS",
+    "teacher sees released participation report": "PASS"
+  },
+  "approval_sync_seconds": 4.137,
+  "completed": true
+}

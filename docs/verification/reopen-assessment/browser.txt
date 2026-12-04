@@ -1,0 +1,21 @@
+PASS: closed World War 2 development assessment offers reopening
+PASS: pending test student has no subject or assessment eligibility
+PASS: teacher enrollment link discovers and approves test request; History syncs automatically
+PASS: immediate 20-minute reopening navigates to independent assessment
+PASS: backend authoritative opening and automatic closing
+PASS: network retry returns same new assessment
+PASS: invalid retry, student actor and active-source reopening rejected
+PASS: approved questions, options, answers, explanation and curriculum copied exactly
+PASS: original participant discovers reopened assessment without refresh or logout
+PASS: original participant receives independent attempt with all questions
+PASS: reopened assessment answers saved and submitted
+PASS: new results remain locked until new shared deadline
+PASS: newly approved student discovers reopened History assessment automatically
+PASS: teacher monitor shows independent submitted attempt and eligible students
+PASS: source questions, schedule and report unchanged
+PASS: previous participant result unchanged
+PASS: future publication with independent one-minute deadline
+PASS: future retry idempotent
+PASS: past scheduled opening rejected by live backend
+PASS: no AI generation calls
+PASS: no browser page exceptions

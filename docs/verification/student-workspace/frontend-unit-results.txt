@@ -1,0 +1,17 @@
+
+> frontend@0.0.0 test
+> vitest run
+
+
+ RUN  v5.1.2 /home/butrint/Documents/GitHub/QuizAI/frontend
+
+
+ Test Files  19 passed (19)
+      Tests  74 passed (74)
+   Start at  09:03:40
+   Duration  15.55s (environment 59%, tests 20%, import 19%, transform 1%)
+
+Environment  jsdom was created 19 times · 23.21s total, 59% of tracked time
+             create it once per worker with pool: 'vmThreads' (keeps per-file isolation) or isolate: false (shares it across files)
+             learn more: https://vitest.dev/guide/improving-performance#test-environments
+

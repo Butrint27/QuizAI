@@ -1,329 +1,239 @@
-import { nextPosition } from "./position";
-import { Link } from "react-router-dom";
 import { useState } from "react";
+import { useParams } from "react-router-dom";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
+import { api } from "../../api/client";
+import { useAuth } from "../auth/context";
 import {
-  ErrorMessage,
-  Empty,
+  PageHeader,
+  Card,
+  Input,
+  Button,
+  Dialog,
   Loading,
-  PageTitle,
-} from "../../components/ui/Feedback";
-import { request } from "../../lib/client";
-import { useAcademics } from "../academics/hooks";
-import type { Chapter, Curriculum } from "./types";
+  Empty,
+  ErrorState,
+  Badge,
+} from "../../components/ui";
+import type { Curriculum } from "./types";
+type Edit = {
+  title: string;
+  path: string;
+  method: "POST" | "PUT";
+  initial?: { title: string; covered: boolean };
+};
 export function CurriculumPage() {
-  const academics = useAcademics(),
-    [selection, setSelection] = useState(""),
-    cache = useQueryClient();
-  const assignment =
-    academics.context.data?.assignments.find((a) => a.id === selection) ??
-    academics.context.data?.assignments[0];
-  const curriculum = useQuery({
-    queryKey: ["curriculum", assignment?.id],
-    queryFn: () =>
-      request<Curriculum>(
-        `/curriculum?subject_id=${assignment!.subject_id}&class_id=${assignment!.class_id}`,
-      ),
-    enabled: !!assignment,
+  const { id } = useParams();
+  const { user } = useAuth();
+  const cache = useQueryClient();
+  const [edit, setEdit] = useState<Edit | null>(null);
+  const [operation, setOperation] = useState<{
+    path: string;
+    label: string;
+  } | null>(null);
+  const query = useQuery({
+    queryKey: ["curriculum", user?.id, id],
+    queryFn: () => api<Curriculum>(`/curriculum/${id}`),
   });
   const change = useMutation({
     mutationFn: ({
       path,
-      method = "POST",
+      method,
       body,
     }: {
       path: string;
-      method?: string;
-      body: unknown;
-    }) => request(path, method, body),
-    onSuccess: () =>
-      Promise.all([
-        cache.invalidateQueries({ queryKey: ["curriculum"] }),
-        cache.invalidateQueries({ queryKey: ["academic-management"] }),
-      ]),
+      method: string;
+      body?: unknown;
+    }) => api(path, method, body),
+    onSuccess: () => {
+      setEdit(null);
+      setOperation(null);
+      cache.invalidateQueries({ queryKey: ["curriculum"] });
+    },
   });
+  if (query.isLoading) return <Loading />;
+  if (!query.data)
+    return <ErrorState error={query.error} retry={() => query.refetch()} />;
+  const d = query.data;
   return (
     <>
-      <PageTitle
-        title="Curriculum"
-        description="Define chapters and topics. Track completion separately for each class."
-      />
-      <ErrorMessage
-        error={curriculum.error || change.error || academics.context.error}
-      />
-      <label>
-        Teaching assignment
-        <select
-          value={assignment?.id ?? ""}
-          onChange={(e) => setSelection(e.target.value)}
-        >
-          <option value="" disabled>
-            Select an assignment
-          </option>
-          {academics.context.data?.assignments.map((a) => (
-            <option value={a.id} key={a.id}>
-              {academics.classes.data?.find((c) => c.id === a.class_id)?.name} ·{" "}
-              {
-                academics.subjects.data?.find((s) => s.id === a.subject_id)
-                  ?.name
-              }
-              {a.academic_year_name ? ` · ${a.academic_year_name}` : ""}
-              {a.semester_name ? ` · ${a.semester_name}` : ""}
-            </option>
-          ))}
-        </select>
-      </label>
-      {!assignment ? (
-        <Empty>
-          <p>
-            No teaching assignments yet. Create one to configure your
-            curriculum.
-          </p>
-          <Link className="primary" to="/academics/assignments">
-            Create teaching assignment
-          </Link>
-        </Empty>
-      ) : (
-        <>
-          <form
-            className="panel inline-form"
-            onSubmit={(e) => {
-              e.preventDefault();
-              const form = e.currentTarget;
-              const f = new FormData(form);
-              change.mutate(
-                {
-                  path: "/curriculum/chapters",
-                  body: {
-                    subject_id: assignment.subject_id,
-                    title: f.get("title"),
-                    position: Number(f.get("position")),
-                  },
-                },
-                { onSuccess: () => form.reset() },
-              );
-            }}
-          >
-            <label>
-              New chapter
-              <input
-                name="title"
-                required
-                maxLength={255}
-                placeholder="e.g. World War II"
-              />
-            </label>
-            <label>
-              Display position
-              <input
-                name="position"
-                type="number"
-                min="0"
-                required
-                defaultValue={nextPosition(curriculum.data?.chapters ?? [])}
-              />
-            </label>
-            <button className="primary" disabled={change.isPending}>
-              Add chapter
-            </button>
-          </form>
-          {curriculum.isLoading ? (
-            <Loading />
-          ) : (
-            curriculum.data?.chapters.map((chapter) => (
-              <ChapterCard
-                key={chapter.id}
-                chapter={chapter}
-                completed={(topic: string | null) =>
-                  curriculum.data!.progress.some(
-                    (p) =>
-                      p.chapter_id === chapter.id &&
-                      p.topic_id === topic &&
-                      p.is_completed,
-                  )
-                }
-                busy={change.isPending}
-                onChange={(path, method, body, onSuccess) =>
-                  change.mutate({ path, method, body }, { onSuccess })
-                }
-                classId={assignment.class_id}
-                subjectId={assignment.subject_id}
-              />
-            ))
-          )}
-        </>
-      )}
-    </>
-  );
-}
-function ChapterCard({
-  chapter,
-  completed,
-  busy,
-  onChange,
-  classId,
-  subjectId,
-}: {
-  chapter: Chapter;
-  completed: (topic: string | null) => boolean;
-  busy: boolean;
-  onChange: (
-    path: string,
-    method: string,
-    body: unknown,
-    onSuccess?: () => void,
-  ) => void;
-  classId: string;
-  subjectId: string;
-}) {
-  return (
-    <article className="panel chapter">
-      <div className="section-heading">
-        <h2>{chapter.title}</h2>
-        <label className="checkbox">
-          <input
-            type="checkbox"
-            checked={completed(null)}
-            disabled={busy}
-            onChange={(e) =>
-              onChange("/curriculum/progress", "PUT", {
-                class_id: classId,
-                chapter_id: chapter.id,
-                is_completed: e.target.checked,
+      <PageHeader
+        title={`${d.assignment.subject_name} curriculum`}
+        description={`${d.assignment.classroom_name} · ${d.assignment.academic_year} · Semester ${d.assignment.semester_number}`}
+        action={
+          <Button
+            variant="primary"
+            onClick={() =>
+              setEdit({
+                title: "Add chapter",
+                path: `/curriculum/${id}/chapters`,
+                method: "POST",
               })
             }
-          />
-          Chapter completed
-        </label>
+          >
+            Add chapter
+          </Button>
+        }
+      />
+      <ErrorState error={query.error} />
+      <p className="notice">
+        Mark taught chapters or learning topics as covered. Only covered
+        curriculum can be selected for new assessments.
+      </p>
+      <div className="stack">
+        {d.chapters.map((c) => (
+          <Card key={c.id}>
+            <div className="actions between">
+              <h2>
+                {c.title}{" "}
+                <Badge>
+                  {c.is_active
+                    ? c.covered
+                      ? "Covered"
+                      : "Not yet covered"
+                    : "Archived"}
+                </Badge>
+              </h2>
+              <div className="actions">
+                <Button
+                  onClick={() =>
+                    setEdit({
+                      title: "Edit chapter",
+                      path: `/curriculum/chapters/${c.id}`,
+                      method: "PUT",
+                      initial: c,
+                    })
+                  }
+                >
+                  Edit chapter
+                </Button>
+                <Button
+                  onClick={() =>
+                    setOperation({
+                      path: `/curriculum/chapters/${c.id}/${c.is_active ? "archive" : "restore"}`,
+                      label: c.is_active
+                        ? "Archive chapter"
+                        : "Restore chapter",
+                    })
+                  }
+                >
+                  {c.is_active ? "Archive" : "Restore"}
+                </Button>
+                <Button
+                  disabled={!c.is_active}
+                  onClick={() =>
+                    setEdit({
+                      title: "Add learning topic",
+                      path: `/curriculum/chapters/${c.id}/topics`,
+                      method: "POST",
+                    })
+                  }
+                >
+                  Add topic
+                </Button>
+              </div>
+            </div>
+            {c.topics.map((t) => (
+              <div key={t.id} className="actions between">
+                <p>
+                  {t.title} ·{" "}
+                  {t.covered || c.covered ? "Covered" : "Not covered"}
+                  {!t.is_active ? " · Archived" : ""}
+                </p>
+                <div className="actions">
+                  <Button
+                    onClick={() =>
+                      setEdit({
+                        title: "Edit learning topic",
+                        path: `/curriculum/topics/${t.id}`,
+                        method: "PUT",
+                        initial: t,
+                      })
+                    }
+                  >
+                    Edit topic
+                  </Button>
+                  <Button
+                    onClick={() =>
+                      setOperation({
+                        path: `/curriculum/topics/${t.id}/${t.is_active ? "archive" : "restore"}`,
+                        label: t.is_active ? "Archive topic" : "Restore topic",
+                      })
+                    }
+                  >
+                    {t.is_active ? "Archive topic" : "Restore topic"}
+                  </Button>
+                </div>
+              </div>
+            ))}
+          </Card>
+        ))}
       </div>
-      <details>
-        <summary>Edit chapter</summary>
-        <form
-          className="inline-form"
-          onSubmit={(e) => {
-            e.preventDefault();
-            const f = new FormData(e.currentTarget);
-            onChange(`/curriculum/chapters/${chapter.id}`, "PUT", {
-              subject_id: subjectId,
-              title: f.get("title"),
-              position: Number(f.get("position")),
-              description: f.get("description"),
-            });
+      {!d.chapters.length && (
+        <Empty>
+          Add a chapter and the learning topics covered in your classroom.
+        </Empty>
+      )}
+      {edit && (
+        <Dialog
+          title={edit.title}
+          onClose={() => {
+            if (!change.isPending) setEdit(null);
           }}
         >
-          <label>
-            Title
-            <input name="title" defaultValue={chapter.title} required />
-          </label>
-          <label>
-            Position
-            <input
-              name="position"
-              type="number"
-              min="0"
-              defaultValue={chapter.position}
+          <ErrorState error={change.error} />
+          <form
+            className="stack"
+            onSubmit={(e) => {
+              e.preventDefault();
+              const data = new FormData(e.currentTarget);
+              change.mutate({
+                path: edit.path,
+                method: edit.method,
+                body: {
+                  title: data.get("title"),
+                  covered: data.get("covered") === "on",
+                },
+              });
+            }}
+          >
+            <Input
+              label="Title"
+              name="title"
+              required
+              maxLength={255}
+              defaultValue={edit.initial?.title ?? ""}
             />
-          </label>
-          <label>
-            Description
-            <input
-              name="description"
-              defaultValue={chapter.description ?? ""}
-            />
-          </label>
-          <button disabled={busy}>Save chapter</button>
-        </form>
-      </details>
-      {chapter.topics.map((topic) => (
-        <div className="topic" key={topic.id}>
-          <label className="checkbox">
-            <input
-              type="checkbox"
-              checked={completed(topic.id)}
-              disabled={busy}
-              onChange={(e) =>
-                onChange("/curriculum/progress", "PUT", {
-                  class_id: classId,
-                  chapter_id: chapter.id,
-                  topic_id: topic.id,
-                  is_completed: e.target.checked,
-                })
-              }
-            />
-            {topic.title}
-          </label>
-          <details>
-            <summary>Edit topic</summary>
-            <form
-              className="inline-form"
-              onSubmit={(e) => {
-                e.preventDefault();
-                const f = new FormData(e.currentTarget);
-                onChange(`/curriculum/topics/${topic.id}`, "PUT", {
-                  title: f.get("title"),
-                  description: f.get("description"),
-                  position: Number(f.get("position")),
-                });
-              }}
-            >
-              <label>
-                Title
-                <input name="title" defaultValue={topic.title} required />
-              </label>
-              <label>
-                Description
-                <input
-                  name="description"
-                  defaultValue={topic.description ?? ""}
-                />
-              </label>
-              <label>
-                Position
-                <input
-                  name="position"
-                  type="number"
-                  min="0"
-                  defaultValue={topic.position}
-                />
-              </label>
-              <button disabled={busy}>Save topic</button>
-            </form>
-          </details>
-        </div>
-      ))}
-      <form
-        className="inline-form"
-        onSubmit={(e) => {
-          e.preventDefault();
-          const form = e.currentTarget;
-          const f = new FormData(form);
-          onChange(
-            `/curriculum/chapters/${chapter.id}/topics`,
-            "POST",
-            {
-              title: f.get("title"),
-              position: Number(f.get("position")),
-            },
-            () => form.reset(),
-          );
-        }}
-      >
-        <label>
-          New learning topic
-          <input name="title" required maxLength={255} />
-        </label>
-        <label>
-          Position
-          <input
-            name="position"
-            type="number"
-            min="0"
-            required
-            defaultValue={nextPosition(chapter.topics)}
-          />
-        </label>
-        <button disabled={busy}>Add topic</button>
-      </form>
-    </article>
+            <label className="checkbox">
+              <input
+                type="checkbox"
+                name="covered"
+                defaultChecked={edit.initial?.covered ?? false}
+              />
+              Covered in class
+            </label>
+            <Button variant="primary" disabled={change.isPending}>
+              Save curriculum
+            </Button>
+          </form>
+        </Dialog>
+      )}
+      {operation && (
+        <Dialog
+          title={operation.label + "?"}
+          onClose={() => setOperation(null)}
+        >
+          <p>Historical assessment snapshots remain preserved.</p>
+          <ErrorState error={change.error} />
+          <Button
+            disabled={change.isPending}
+            onClick={() =>
+              change.mutate({ path: operation.path, method: "POST" })
+            }
+          >
+            Confirm {operation.label.toLowerCase()}
+          </Button>
+        </Dialog>
+      )}
+    </>
   );
 }

@@ -1,0 +1,116 @@
+{
+  "recorded_at_utc": "2026-12-04T22:52:54.760058+00:00",
+  "results": [
+    {
+      "check": "backend_unit",
+      "command": [
+        "/home/butrint/Documents/GitHub/QuizAI/backend/.venv/bin/python",
+        "-m",
+        "pytest",
+        "tests/unit",
+        "-q"
+      ],
+      "cwd": "/home/butrint/Documents/GitHub/QuizAI/backend",
+      "status": "PASS",
+      "exit_code": 0,
+      "seconds": 5.4,
+      "output": "......................................................                   [100%]\n54 passed in 3.90s\n"
+    },
+    {
+      "check": "backend_lint",
+      "command": [
+        "/home/butrint/Documents/GitHub/QuizAI/backend/.venv/bin/ruff",
+        "check",
+        "app",
+        "tests",
+        "scripts"
+      ],
+      "cwd": "/home/butrint/Documents/GitHub/QuizAI/backend",
+      "status": "PASS",
+      "exit_code": 0,
+      "seconds": 0.02,
+      "output": "All checks passed!\n"
+    },
+    {
+      "check": "backend_format",
+      "command": [
+        "/home/butrint/Documents/GitHub/QuizAI/backend/.venv/bin/ruff",
+        "format",
+        "--check",
+        "app",
+        "tests",
+        "scripts"
+      ],
+      "cwd": "/home/butrint/Documents/GitHub/QuizAI/backend",
+      "status": "PASS",
+      "exit_code": 0,
+      "seconds": 0.02,
+      "output": "60 files already formatted\n"
+    },
+    {
+      "check": "python_dependencies",
+      "command": [
+        "/home/butrint/Documents/GitHub/QuizAI/backend/.venv/bin/python",
+        "-m",
+        "pip",
+        "check"
+      ],
+      "cwd": "/home/butrint/Documents/GitHub/QuizAI/backend",
+      "status": "PASS",
+      "exit_code": 0,
+      "seconds": 1.15,
+      "output": "No broken requirements found.\nWARNING: The directory '/home/butrint/.cache/pip' or its parent directory is not owned or is not writable by the current user. The cache has been disabled. Check the permissions and owner of that directory. If executing pip with sudo, you should use sudo's -H flag.\n"
+    },
+    {
+      "check": "frontend_tests",
+      "command": [
+        "npm",
+        "test"
+      ],
+      "cwd": "/home/butrint/Documents/GitHub/QuizAI/frontend",
+      "status": "PASS",
+      "exit_code": 0,
+      "seconds": 5.94,
+      "output": "\n> frontend@0.0.0 test\n> vitest run\n\n\n RUN  v5.1.2 /home/butrint/Documents/GitHub/QuizAI/frontend\n\n\n Test Files  3 passed (3)\n      Tests  10 passed (10)\n   Start at  17:52:44\n   Duration  3.93s (environment 72%, import 17%, tests 9%, transform 2%)\n\n"
+    },
+    {
+      "check": "frontend_lint",
+      "command": [
+        "npm",
+        "run",
+        "lint"
+      ],
+      "cwd": "/home/butrint/Documents/GitHub/QuizAI/frontend",
+      "status": "PASS",
+      "exit_code": 0,
+      "seconds": 0.83,
+      "output": "\n> frontend@0.0.0 lint\n> oxlint\n\n"
+    },
+    {
+      "check": "frontend_typecheck",
+      "command": [
+        "npm",
+        "run",
+        "typecheck"
+      ],
+      "cwd": "/home/butrint/Documents/GitHub/QuizAI/frontend",
+      "status": "PASS",
+      "exit_code": 0,
+      "seconds": 2.03,
+      "output": "\n> frontend@0.0.0 typecheck\n> tsc -b\n\n"
+    },
+    {
+      "check": "frontend_build",
+      "command": [
+        "npm",
+        "run",
+        "build"
+      ],
+      "cwd": "/home/butrint/Documents/GitHub/QuizAI/frontend",
+      "status": "PASS",
+      "exit_code": 0,
+      "seconds": 2.94,
+      "output": "\n> frontend@0.0.0 build\n> tsc -b && vite build\n\nvite v8.4.1 building client environment for production...\ntransforming...\n\u2713 2393 modules transformed.\nrendering chunks...\ncomputing gzip size...\ndist/index.html                             0.50 kB \u2502 gzip:   0.33 kB\ndist/assets/index-BfbWi3WN.css             12.11 kB \u2502 gzip:   3.62 kB\ndist/assets/hooks-DdhFCy4T.js               0.25 kB \u2502 gzip:   0.21 kB\ndist/assets/ResourceForm-BmhoJUfQ.js        1.52 kB \u2502 gzip:   0.79 kB\ndist/assets/QuizListPage-BVBYuXi8.js        1.93 kB \u2502 gzip:   0.96 kB\ndist/assets/SubjectsPage-bLVIuamb.js        2.68 kB \u2502 gzip:   1.18 kB\ndist/assets/ClassroomDetail-Bprkl2wf.js     2.70 kB \u2502 gzip:   1.15 kB\ndist/assets/ClassroomsPage-CLA33OhB.js      2.85 kB \u2502 gzip:   1.27 kB\ndist/assets/StudentsPage-ehrDynDE.js        3.34 kB \u2502 gzip:   1.39 kB\ndist/assets/AcademicSettings-Db7ggH9y.js    3.63 kB \u2502 gzip:   1.21 kB\ndist/assets/CurriculumPage-B0vJ3Yii.js      3.71 kB \u2502 gzip:   1.38 kB\ndist/assets/ScheduleForm-Crv4vc91.js        3.82 kB \u2502 gzip:   1.53 kB\ndist/assets/GradingPolicies-CQLvc5Rc.js     4.06 kB \u2502 gzip:   1.62 kB\ndist/assets/ResultPage-TWzitO0m.js          4.16 kB \u2502 gzip:   1.62 kB\ndist/assets/AttemptPage-C4fh5gAk.js         4.59 kB \u2502 gzip:   1.92 kB\ndist/assets/SessionPage-GbvcGsXW.js         6.67 kB \u2502 gzip:   2.47 kB\ndist/assets/CreateAssessment-BjrM-FkS.js    7.07 kB \u2502 gzip:   2.55 kB\ndist/assets/GradebookPage-BH79xc2Z.js       8.24 kB \u2502 gzip:   2.99 kB\ndist/assets/ReviewAssessment-D118wYLl.js   12.85 kB \u2502 gzip:   4.32 kB\ndist/assets/index-Di3HG5oY.js             458.28 kB \u2502 gzip: 141.11 kB\n\n\u2713 built in 1.34s\n"
+    }
+  ]
+}

@@ -1,0 +1,429 @@
+{
+  "immediate": {
+    "timezone": "Europe/Belgrade",
+    "status": "released",
+    "correct_count": 1,
+    "incorrect_count": 1,
+    "unanswered_count": 1,
+    "total_questions": 3,
+    "accuracy": "33.33",
+    "earned_points": "1.00",
+    "max_points": "3.00",
+    "attempt_id": "1d8ecd50-7ef7-460b-93a8-e9cacc2455b2",
+    "quiz_id": "30eee87b-3e9d-4bb2-8bd1-57b15f9df044",
+    "title": "QuizAI Classroom Results Dev 330e2f31 immediate",
+    "class_name": "A1",
+    "subject_name": "History",
+    "completed_at": "2026-12-04T16:37:28.820175+00:00",
+    "release_mode": "immediate",
+    "source_quiz_id": null,
+    "counts_for_credit": true,
+    "feedback": [
+      {
+        "question_id": "72445dc6-b8c6-4ad0-bc5f-fbaf6c740e9e",
+        "question": "Which of the following best describes the primary reason for the formation of the Triple Entente alliance among Britain, France, and Russia?",
+        "explanation": "Britain's agreements with France in 1904 and Russia in 1907 helped form the Triple Entente as part of the European balance of power. It existed before the assassination of Archduke Franz Ferdinand in 1914.",
+        "correct_option_id": "d391726a-f9bc-4cf1-94bd-206bc8e60e49",
+        "selected_option_id": "d391726a-f9bc-4cf1-94bd-206bc8e60e49",
+        "outcome": "correct",
+        "earned_points": "1.0000",
+        "max_points": "1.0000",
+        "options": [
+          {
+            "id": "3bc32565-11ef-4322-9692-f3bf1fd2d40d",
+            "text": "A desire to expand their colonial empires in Africa.",
+            "position": 0
+          },
+          {
+            "id": "d391726a-f9bc-4cf1-94bd-206bc8e60e49",
+            "text": "A strategic concern about Germany's growing power in Europe.",
+            "position": 1
+          },
+          {
+            "id": "1c40e70a-d4d5-4bf2-8a3e-904e4ca89663",
+            "text": "An agreement to divide the Ottoman Empire into three parts.",
+            "position": 2
+          },
+          {
+            "id": "65370de2-b4e7-40a3-a51a-e685f309b13e",
+            "text": "The establishment of a joint naval force to counter Italian aggression.",
+            "position": 3
+          }
+        ]
+      },
+      {
+        "question_id": "4c5f00d6-b24d-4f11-a3ed-e6fda847ce44",
+        "question": "Which event triggered the July Crisis in 1914 that led to the outbreak of World War I?",
+        "explanation": "The assassination of Archduke Franz Ferdinand in Sarajevo on 28 June 1914 triggered the July Crisis. Austria-Hungary declared war on Serbia on 28 July, and mobilization and existing alliances helped expand the conflict.",
+        "correct_option_id": "1d5f5f42-ea8e-4642-9083-ff4a2e461360",
+        "selected_option_id": "c866f4c6-da84-4450-8e77-0d88b01e92ec",
+        "outcome": "incorrect",
+        "earned_points": "0",
+        "max_points": "1.0000",
+        "options": [
+          {
+            "id": "1d5f5f42-ea8e-4642-9083-ff4a2e461360",
+            "text": "The assassination of Archduke Franz Ferdinand",
+            "position": 0
+          },
+          {
+            "id": "c866f4c6-da84-4450-8e77-0d88b01e92ec",
+            "text": "The signing of the Treaty of Versailles",
+            "position": 1
+          },
+          {
+            "id": "435dcda6-65c9-4c8a-92b5-a591c660cc86",
+            "text": "The outbreak of the Russian Revolution",
+            "position": 2
+          },
+          {
+            "id": "2af09951-dd4f-403a-815a-17bb71a43303",
+            "text": "The invasion of Belgium by Germany",
+            "position": 3
+          }
+        ]
+      },
+      {
+        "question_id": "3f4e7fd2-43da-4735-8639-aba59a39d33d",
+        "question": "What was the strategic aim of Germany's 1940 advance through the Ardennes?",
+        "explanation": "The German advance through the Ardennes aimed to break through Allied defenses and bypass the main Maginot Line fortifications. It was a major part of the 1940 campaign in Western Europe.",
+        "correct_option_id": "8af66a3b-94e0-4d4e-b8ad-5b356c08bd3b",
+        "selected_option_id": null,
+        "outcome": "unanswered",
+        "earned_points": "0",
+        "max_points": "1.0000",
+        "options": [
+          {
+            "id": "4a5f4d32-2929-41e2-836d-00d248ec0839",
+            "text": "The failure of the French army to hold the Ardennes.",
+            "position": 0
+          },
+          {
+            "id": "8af66a3b-94e0-4d4e-b8ad-5b356c08bd3b",
+            "text": "To bypass the Maginot Line and strike behind Allied defenses.",
+            "position": 1
+          },
+          {
+            "id": "6f80778d-b968-4dd2-9964-145432266a89",
+            "text": "A surprise attack by British forces using code-breaking technology.",
+            "position": 2
+          },
+          {
+            "id": "5b2fe510-3294-445e-9c76-502cbbada32c",
+            "text": "An internal political crisis within the German Reich that required immediate military action.",
+            "position": 3
+          }
+        ]
+      }
+    ]
+  },
+  "delayed_waiting": {
+    "status": "locked",
+    "release_at": "2026-12-04T16:38:33.402315+00:00",
+    "timezone": "Europe/Belgrade"
+  },
+  "delayed_released": {
+    "timezone": "Europe/Belgrade",
+    "status": "released",
+    "correct_count": 1,
+    "incorrect_count": 1,
+    "unanswered_count": 1,
+    "total_questions": 3,
+    "accuracy": "33.33",
+    "earned_points": "1.00",
+    "max_points": "3.00",
+    "attempt_id": "bd735674-da46-4872-abd4-4d8d7bed0781",
+    "quiz_id": "a26d7705-b374-486c-85af-96b9335651a5",
+    "title": "QuizAI Classroom Results Dev 330e2f31 after_close",
+    "class_name": "A1",
+    "subject_name": "History",
+    "completed_at": "2026-12-04T16:37:34.507247+00:00",
+    "release_mode": "after_close",
+    "source_quiz_id": null,
+    "counts_for_credit": true,
+    "feedback": [
+      {
+        "question_id": "a55e13f9-9573-432a-bf16-4d2d912f33db",
+        "question": "Which of the following best describes the primary reason for the formation of the Triple Entente alliance among Britain, France, and Russia?",
+        "explanation": "Britain's agreements with France in 1904 and Russia in 1907 helped form the Triple Entente as part of the European balance of power. It existed before the assassination of Archduke Franz Ferdinand in 1914.",
+        "correct_option_id": "6e5eec1f-9523-4849-b5b8-7cf5348db879",
+        "selected_option_id": "6e5eec1f-9523-4849-b5b8-7cf5348db879",
+        "outcome": "correct",
+        "earned_points": "1.0000",
+        "max_points": "1.0000",
+        "options": [
+          {
+            "id": "de74969b-66a3-4937-813c-a2639f54aae9",
+            "text": "A desire to expand their colonial empires in Africa.",
+            "position": 0
+          },
+          {
+            "id": "6e5eec1f-9523-4849-b5b8-7cf5348db879",
+            "text": "A strategic concern about Germany's growing power in Europe.",
+            "position": 1
+          },
+          {
+            "id": "95c1777b-737c-4e03-8474-f5ff183171fd",
+            "text": "An agreement to divide the Ottoman Empire into three parts.",
+            "position": 2
+          },
+          {
+            "id": "43c6f618-2dbd-4772-b8a1-19b76343a480",
+            "text": "The establishment of a joint naval force to counter Italian aggression.",
+            "position": 3
+          }
+        ]
+      },
+      {
+        "question_id": "61cbb8c0-4fe4-4b30-91db-12dbd994457c",
+        "question": "Which event triggered the July Crisis in 1914 that led to the outbreak of World War I?",
+        "explanation": "The assassination of Archduke Franz Ferdinand in Sarajevo on 28 June 1914 triggered the July Crisis. Austria-Hungary declared war on Serbia on 28 July, and mobilization and existing alliances helped expand the conflict.",
+        "correct_option_id": "539b5432-039d-4c73-a56e-92b959e3570d",
+        "selected_option_id": "71865c3d-65ff-4d4d-b19a-838530b837c4",
+        "outcome": "incorrect",
+        "earned_points": "0",
+        "max_points": "1.0000",
+        "options": [
+          {
+            "id": "539b5432-039d-4c73-a56e-92b959e3570d",
+            "text": "The assassination of Archduke Franz Ferdinand",
+            "position": 0
+          },
+          {
+            "id": "71865c3d-65ff-4d4d-b19a-838530b837c4",
+            "text": "The signing of the Treaty of Versailles",
+            "position": 1
+          },
+          {
+            "id": "d6be5ef1-ca05-43d5-a2f7-0e277be0c4d7",
+            "text": "The outbreak of the Russian Revolution",
+            "position": 2
+          },
+          {
+            "id": "f8885942-3040-4e83-831c-1888772bfeb2",
+            "text": "The invasion of Belgium by Germany",
+            "position": 3
+          }
+        ]
+      },
+      {
+        "question_id": "e5097971-ebb7-45df-8a1b-d55bf918499b",
+        "question": "What was the strategic aim of Germany's 1940 advance through the Ardennes?",
+        "explanation": "The German advance through the Ardennes aimed to break through Allied defenses and bypass the main Maginot Line fortifications. It was a major part of the 1940 campaign in Western Europe.",
+        "correct_option_id": "c47eb20c-4872-48e7-921b-74c66b996308",
+        "selected_option_id": null,
+        "outcome": "unanswered",
+        "earned_points": "0",
+        "max_points": "1.0000",
+        "options": [
+          {
+            "id": "dc57776a-6471-4af6-8b31-00d59ce86d19",
+            "text": "The failure of the French army to hold the Ardennes.",
+            "position": 0
+          },
+          {
+            "id": "c47eb20c-4872-48e7-921b-74c66b996308",
+            "text": "To bypass the Maginot Line and strike behind Allied defenses.",
+            "position": 1
+          },
+          {
+            "id": "f9b20c9d-84a5-4d2f-91ba-e502df01634e",
+            "text": "A surprise attack by British forces using code-breaking technology.",
+            "position": 2
+          },
+          {
+            "id": "bf26fc35-eb95-4aa8-be93-f242ae5e194c",
+            "text": "An internal political crisis within the German Reich that required immediate military action.",
+            "position": 3
+          }
+        ]
+      }
+    ]
+  },
+  "reopened": {
+    "timezone": "Europe/Belgrade",
+    "status": "released",
+    "correct_count": 1,
+    "incorrect_count": 1,
+    "unanswered_count": 1,
+    "total_questions": 3,
+    "accuracy": "33.33",
+    "earned_points": "1.00",
+    "max_points": "3.00",
+    "attempt_id": "2f9778c7-a67a-4ed1-99dd-f21490ae501c",
+    "quiz_id": "256c7daa-2f89-45a2-a64f-180e5b0447c0",
+    "title": "QuizAI Classroom Results Dev 330e2f31 after_close",
+    "class_name": "A1",
+    "subject_name": "History",
+    "completed_at": "2026-12-04T16:38:37.978688+00:00",
+    "release_mode": "after_close",
+    "source_quiz_id": "a26d7705-b374-486c-85af-96b9335651a5",
+    "counts_for_credit": false,
+    "feedback": [
+      {
+        "question_id": "0acbfee5-1354-46cc-964d-f2798d865226",
+        "question": "Which of the following best describes the primary reason for the formation of the Triple Entente alliance among Britain, France, and Russia?",
+        "explanation": "Britain's agreements with France in 1904 and Russia in 1907 helped form the Triple Entente as part of the European balance of power. It existed before the assassination of Archduke Franz Ferdinand in 1914.",
+        "correct_option_id": "de29218f-5477-46ac-bb50-bd01c9a4f327",
+        "selected_option_id": "de29218f-5477-46ac-bb50-bd01c9a4f327",
+        "outcome": "correct",
+        "earned_points": "1.0000",
+        "max_points": "1.0000",
+        "options": [
+          {
+            "id": "61955f8f-7a6c-48f3-86c5-e385cad71bd7",
+            "text": "A desire to expand their colonial empires in Africa.",
+            "position": 0
+          },
+          {
+            "id": "de29218f-5477-46ac-bb50-bd01c9a4f327",
+            "text": "A strategic concern about Germany's growing power in Europe.",
+            "position": 1
+          },
+          {
+            "id": "0dc83d87-402f-4e7c-88ac-8d22fba49285",
+            "text": "An agreement to divide the Ottoman Empire into three parts.",
+            "position": 2
+          },
+          {
+            "id": "77d143ad-6f86-4815-8d4d-67dd6d084dd2",
+            "text": "The establishment of a joint naval force to counter Italian aggression.",
+            "position": 3
+          }
+        ]
+      },
+      {
+        "question_id": "24bd1bfc-4d02-4848-9f82-0808bb9da55d",
+        "question": "Which event triggered the July Crisis in 1914 that led to the outbreak of World War I?",
+        "explanation": "The assassination of Archduke Franz Ferdinand in Sarajevo on 28 June 1914 triggered the July Crisis. Austria-Hungary declared war on Serbia on 28 July, and mobilization and existing alliances helped expand the conflict.",
+        "correct_option_id": "99e97088-a9f8-4062-b516-dd458bb51455",
+        "selected_option_id": "bf96593b-3ddd-443d-8644-6f08dac313e5",
+        "outcome": "incorrect",
+        "earned_points": "0",
+        "max_points": "1.0000",
+        "options": [
+          {
+            "id": "99e97088-a9f8-4062-b516-dd458bb51455",
+            "text": "The assassination of Archduke Franz Ferdinand",
+            "position": 0
+          },
+          {
+            "id": "bf96593b-3ddd-443d-8644-6f08dac313e5",
+            "text": "The signing of the Treaty of Versailles",
+            "position": 1
+          },
+          {
+            "id": "8db7181c-3bf9-49e7-b9c0-6c82f4c3d7b2",
+            "text": "The outbreak of the Russian Revolution",
+            "position": 2
+          },
+          {
+            "id": "9b2a391d-3a02-45e4-808b-2943b948af59",
+            "text": "The invasion of Belgium by Germany",
+            "position": 3
+          }
+        ]
+      },
+      {
+        "question_id": "020c22e0-2e31-4aa2-8b6d-e5c070a5da5b",
+        "question": "What was the strategic aim of Germany's 1940 advance through the Ardennes?",
+        "explanation": "The German advance through the Ardennes aimed to break through Allied defenses and bypass the main Maginot Line fortifications. It was a major part of the 1940 campaign in Western Europe.",
+        "correct_option_id": "5e3d5262-d82b-477b-81dd-ac3e4d8c3219",
+        "selected_option_id": null,
+        "outcome": "unanswered",
+        "earned_points": "0",
+        "max_points": "1.0000",
+        "options": [
+          {
+            "id": "90c490a9-7d12-4c53-9953-07684d8e9e19",
+            "text": "The failure of the French army to hold the Ardennes.",
+            "position": 0
+          },
+          {
+            "id": "5e3d5262-d82b-477b-81dd-ac3e4d8c3219",
+            "text": "To bypass the Maginot Line and strike behind Allied defenses.",
+            "position": 1
+          },
+          {
+            "id": "b67d371d-ce1f-444d-82f3-b25722c83bf0",
+            "text": "A surprise attack by British forces using code-breaking technology.",
+            "position": 2
+          },
+          {
+            "id": "b684bf41-0734-43be-b406-d3ae3b202edc",
+            "text": "An internal political crisis within the German Reich that required immediate military action.",
+            "position": 3
+          }
+        ]
+      }
+    ]
+  },
+  "baseline_memberships": {
+    "a1": [
+      [
+        "0ec5415c-b85a-492d-96ee-53b968402756",
+        "588b113f-583d-4acd-b255-6b0b9a88a348",
+        "fcb29078-b4ca-46ec-bdd4-539538db08a2",
+        "approved"
+      ]
+    ],
+    "a2": [
+      [
+        "8cb009ab-c8e6-4399-a092-60e4d49c052f",
+        "588b113f-583d-4acd-b255-6b0b9a88a348",
+        "fcb29078-b4ca-46ec-bdd4-539538db08a2",
+        "approved"
+      ]
+    ],
+    "b1": [
+      [
+        "aa71cc6c-1a88-4d58-a2a7-ea69761e4933",
+        "7d5ae56d-8470-4fd2-aaad-e9f5b0b31980",
+        "fcb29078-b4ca-46ec-bdd4-539538db08a2",
+        "approved"
+      ]
+    ],
+    "pending": [
+      [
+        "f53d18ce-470c-403a-9cb7-0ab71b8fa4ae",
+        "588b113f-583d-4acd-b255-6b0b9a88a348",
+        "fcb29078-b4ca-46ec-bdd4-539538db08a2",
+        "pending"
+      ]
+    ]
+  },
+  "after_memberships": {
+    "a1": [
+      [
+        "0ec5415c-b85a-492d-96ee-53b968402756",
+        "588b113f-583d-4acd-b255-6b0b9a88a348",
+        "fcb29078-b4ca-46ec-bdd4-539538db08a2",
+        "approved"
+      ]
+    ],
+    "a2": [
+      [
+        "8cb009ab-c8e6-4399-a092-60e4d49c052f",
+        "588b113f-583d-4acd-b255-6b0b9a88a348",
+        "fcb29078-b4ca-46ec-bdd4-539538db08a2",
+        "approved"
+      ]
+    ],
+    "b1": [
+      [
+        "aa71cc6c-1a88-4d58-a2a7-ea69761e4933",
+        "7d5ae56d-8470-4fd2-aaad-e9f5b0b31980",
+        "fcb29078-b4ca-46ec-bdd4-539538db08a2",
+        "approved"
+      ]
+    ],
+    "pending": [
+      [
+        "f53d18ce-470c-403a-9cb7-0ab71b8fa4ae",
+        "588b113f-583d-4acd-b255-6b0b9a88a348",
+        "fcb29078-b4ca-46ec-bdd4-539538db08a2",
+        "approved"
+      ]
+    ]
+  }
+}

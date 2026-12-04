@@ -1,0 +1,350 @@
+{
+  "checks": {
+    "one_shared_A1_two_approved_subject_teachers": "PASS",
+    "student_website_registration_and_owner_approvals": "PASS",
+    "one_classroom_inherits_two_subjects": "PASS",
+    "non_owner_cannot_approve_pending_student": "PASS"
+  },
+  "network": [
+    {
+      "actor": "history",
+      "path": "/auth/me",
+      "status": 200
+    },
+    {
+      "actor": "history",
+      "path": "/auth/me",
+      "status": 200
+    },
+    {
+      "actor": "history",
+      "path": "/academics/catalog",
+      "status": 200
+    },
+    {
+      "actor": "history",
+      "path": "/academics/years",
+      "status": 201
+    },
+    {
+      "actor": "history",
+      "path": "/academics/catalog",
+      "status": 200
+    },
+    {
+      "actor": "history",
+      "path": "/auth/me",
+      "status": 200
+    },
+    {
+      "actor": "history",
+      "path": "/auth/me",
+      "status": 200
+    },
+    {
+      "actor": "history",
+      "path": "/academics/catalog",
+      "status": 200
+    },
+    {
+      "actor": "history",
+      "path": "/academics/classrooms",
+      "status": 201
+    },
+    {
+      "actor": "history",
+      "path": "/academics/catalog",
+      "status": 200
+    },
+    {
+      "actor": "history",
+      "path": "/auth/me",
+      "status": 200
+    },
+    {
+      "actor": "history",
+      "path": "/auth/me",
+      "status": 200
+    },
+    {
+      "actor": "history",
+      "path": "/academics/catalog",
+      "status": 200
+    },
+    {
+      "actor": "history",
+      "path": "/academics/classrooms",
+      "status": 201
+    },
+    {
+      "actor": "history",
+      "path": "/academics/catalog",
+      "status": 200
+    },
+    {
+      "actor": "history",
+      "path": "/auth/me",
+      "status": 200
+    },
+    {
+      "actor": "history",
+      "path": "/auth/me",
+      "status": 200
+    },
+    {
+      "actor": "history",
+      "path": "/academics/catalog",
+      "status": 200
+    },
+    {
+      "actor": "history",
+      "path": "/academics/subjects",
+      "status": 201
+    },
+    {
+      "actor": "history",
+      "path": "/academics/catalog",
+      "status": 200
+    },
+    {
+      "actor": "history",
+      "path": "/auth/me",
+      "status": 200
+    },
+    {
+      "actor": "history",
+      "path": "/auth/me",
+      "status": 200
+    },
+    {
+      "actor": "history",
+      "path": "/academics/catalog",
+      "status": 200
+    },
+    {
+      "actor": "history",
+      "path": "/academics/assignments",
+      "status": 201
+    },
+    {
+      "actor": "history",
+      "path": "/academics/catalog",
+      "status": 200
+    },
+    {
+      "actor": "math",
+      "path": "/auth/me",
+      "status": 200
+    },
+    {
+      "actor": "math",
+      "path": "/auth/me",
+      "status": 200
+    },
+    {
+      "actor": "math",
+      "path": "/academics/catalog",
+      "status": 200
+    },
+    {
+      "actor": "math",
+      "path": "/academics/subjects",
+      "status": 201
+    },
+    {
+      "actor": "math",
+      "path": "/academics/catalog",
+      "status": 200
+    },
+    {
+      "actor": "math",
+      "path": "/auth/me",
+      "status": 200
+    },
+    {
+      "actor": "math",
+      "path": "/auth/me",
+      "status": 200
+    },
+    {
+      "actor": "math",
+      "path": "/academics/catalog",
+      "status": 200
+    },
+    {
+      "actor": "math",
+      "path": "/academics/assignments",
+      "status": 201
+    },
+    {
+      "actor": "math",
+      "path": "/academics/catalog",
+      "status": 200
+    },
+    {
+      "actor": "history",
+      "path": "/auth/me",
+      "status": 200
+    },
+    {
+      "actor": "history",
+      "path": "/auth/me",
+      "status": 200
+    },
+    {
+      "actor": "history",
+      "path": "/academics/classrooms/db7bafb6-00e1-45be-acf2-be56a9ec336c",
+      "status": 200
+    },
+    {
+      "actor": "history",
+      "path": "/academics/assignments/1ccdf5eb-8522-4b71-a534-3194ec06d6c0/decision",
+      "status": 200
+    },
+    {
+      "actor": "history",
+      "path": "/academics/classrooms/db7bafb6-00e1-45be-acf2-be56a9ec336c",
+      "status": 200
+    },
+    {
+      "actor": "history",
+      "path": "/auth/me",
+      "status": 200
+    },
+    {
+      "actor": "history",
+      "path": "/auth/me",
+      "status": 200
+    },
+    {
+      "actor": "history",
+      "path": "/academics/students?offset=0&q=&classroom_id=db7bafb6-00e1-45be-acf2-be56a9ec336c",
+      "status": 200
+    },
+    {
+      "actor": "history",
+      "path": "/academics/catalog",
+      "status": 200
+    },
+    {
+      "actor": "history",
+      "path": "/academics/enrollments/1db01aad-2b23-4c04-961b-949d293e38d0/decision",
+      "status": 200
+    },
+    {
+      "actor": "history",
+      "path": "/academics/students?offset=0&q=&classroom_id=db7bafb6-00e1-45be-acf2-be56a9ec336c",
+      "status": 200
+    },
+    {
+      "actor": "history",
+      "path": "/academics/catalog",
+      "status": 200
+    },
+    {
+      "actor": "math",
+      "path": "/academics/catalog",
+      "status": 200
+    },
+    {
+      "actor": "history",
+      "path": "/academics/students?offset=0&q=&classroom_id=db7bafb6-00e1-45be-acf2-be56a9ec336c",
+      "status": 200
+    },
+    {
+      "actor": "history",
+      "path": "/academics/catalog",
+      "status": 200
+    },
+    {
+      "actor": "history",
+      "path": "/auth/me",
+      "status": 200
+    },
+    {
+      "actor": "history",
+      "path": "/auth/me",
+      "status": 200
+    },
+    {
+      "actor": "history",
+      "path": "/academics/students?offset=0&q=&classroom_id=db7bafb6-00e1-45be-acf2-be56a9ec336c",
+      "status": 200
+    },
+    {
+      "actor": "history",
+      "path": "/academics/catalog",
+      "status": 200
+    },
+    {
+      "actor": "history",
+      "path": "/academics/enrollments/e417fd0d-2bb7-4334-b9db-830fc7c876f9/decision",
+      "status": 200
+    },
+    {
+      "actor": "history",
+      "path": "/academics/students?offset=0&q=&classroom_id=db7bafb6-00e1-45be-acf2-be56a9ec336c",
+      "status": 200
+    },
+    {
+      "actor": "history",
+      "path": "/academics/catalog",
+      "status": 200
+    },
+    {
+      "actor": "math",
+      "path": "/academics/catalog",
+      "status": 200
+    },
+    {
+      "actor": "history",
+      "path": "/academics/students?offset=0&q=&classroom_id=db7bafb6-00e1-45be-acf2-be56a9ec336c",
+      "status": 200
+    },
+    {
+      "actor": "history",
+      "path": "/academics/catalog",
+      "status": 200
+    },
+    {
+      "actor": "math",
+      "path": "/academics/catalog",
+      "status": 200
+    },
+    {
+      "actor": "history",
+      "path": "/auth/me",
+      "status": 200
+    },
+    {
+      "actor": "history",
+      "path": "/auth/me",
+      "status": 200
+    },
+    {
+      "actor": "history",
+      "path": "/academics/students?offset=0&q=&classroom_id=c745a3f4-f8b8-4641-89aa-d32b28e3e9ea",
+      "status": 200
+    },
+    {
+      "actor": "history",
+      "path": "/academics/catalog",
+      "status": 200
+    },
+    {
+      "actor": "history",
+      "path": "/academics/enrollments/66347b36-0003-4d4b-b6c5-ce39ba5622ee/decision",
+      "status": 200
+    },
+    {
+      "actor": "history",
+      "path": "/academics/students?offset=0&q=&classroom_id=c745a3f4-f8b8-4641-89aa-d32b28e3e9ea",
+      "status": 200
+    },
+    {
+      "actor": "history",
+      "path": "/academics/catalog",
+      "status": 200
+    }
+  ]
+}

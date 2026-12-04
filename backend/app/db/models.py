@@ -1,39 +1,44 @@
-"""Import the full model registry for migrations and schema inspection."""
-
 from app.modules.academics.models import (
     AcademicYear,
+    Classroom,
     Enrollment,
-    SchoolClass,
     Semester,
     Subject,
     TeachingAssignment,
 )
 from app.modules.ai.models import GenerationJob
-from app.modules.attempts.models import Attempt, StudentAnswer
+from app.modules.assessments.models import (
+    Question,
+    Quiz,
+    QuizSession,
+    QuizTopic,
+    SessionParticipant,
+)
+from app.modules.attempts.models import Answer, Attempt
 from app.modules.audit.models import AuditLog
-from app.modules.curriculum.models import Chapter, CurriculumProgress, LearningTopic
-from app.modules.quizzes.models import Question, QuestionOption, Quiz, QuizTopic
-from app.modules.results.models import Result
-from app.modules.users.models import AuthSession, User
+from app.modules.auth.models import AuthSession, User
+from app.modules.curriculum.models import Chapter, LearningTopic
+from app.modules.grading.models import GradeCorrection, GradingScale
 
 __all__ = [
     "AcademicYear",
+    "Answer",
     "Attempt",
     "AuditLog",
     "AuthSession",
     "Chapter",
-    "CurriculumProgress",
+    "Classroom",
     "Enrollment",
     "GenerationJob",
+    "GradeCorrection",
+    "GradingScale",
     "LearningTopic",
     "Question",
-    "QuestionOption",
     "Quiz",
+    "QuizSession",
     "QuizTopic",
-    "Result",
-    "SchoolClass",
     "Semester",
-    "StudentAnswer",
+    "SessionParticipant",
     "Subject",
     "TeachingAssignment",
     "User",

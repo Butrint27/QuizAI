@@ -1,0 +1,43 @@
+{
+  "id": "1aea4a03-f577-4e55-8188-39134b85b76a",
+  "quiz_id": "a468fb11-fa0f-40c3-9363-741e807276ca",
+  "status": "in_progress",
+  "started_at": "2026-12-04T13:45:08.891718+00:00",
+  "deadline_at": "2026-12-04T13:47:00+00:00",
+  "can_answer": true,
+  "availability_reason": "An approved current enrollment and an open assessment are required.",
+  "title": "QuizAI Student Repair Dev 9697a317 \u2014 World War 2 (verification 3)",
+  "server_now": "2026-12-04T13:45:09.098343+00:00",
+  "release_at": "2026-12-04T13:47:00+00:00",
+  "timezone": "Europe/Belgrade",
+  "questions": [
+    {
+      "id": "7909da09-8a01-4811-b377-dfa624fbfec0",
+      "text": "Which country was the first to invade Poland on September 1, 1939, marking the start of World War II?",
+      "position": 1,
+      "options": [
+        {
+          "id": "aad4888d-5217-41c1-9839-52b0f0023c4a",
+          "text": "Germany",
+          "position": 0
+        },
+        {
+          "id": "37ecbd33-4ae5-48bc-be1c-aa73af4af4f8",
+          "text": "France",
+          "position": 1
+        },
+        {
+          "id": "5ef68c5f-9549-4bf6-869b-0b287ffe939b",
+          "text": "Soviet Union",
+          "position": 2
+        },
+        {
+          "id": "3b550ec1-1ca1-4c46-bb45-d41c2ce4568f",
+          "text": "United Kingdom",
+          "position": 3
+        }
+      ]
+    }
+  ],
+  "answers": []
+}

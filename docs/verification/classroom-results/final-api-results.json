@@ -1,0 +1,120 @@
+{
+  "checks": {
+    "idempotent submissions preserve released grades and describe availability correctly": "PASS",
+    "unrelated teacher cannot read results or create assessments for another classroom": "PASS",
+    "repeated same-classroom enrollment requests preserve canonical membership": "PASS",
+    "final running API still works with Ollama unreachable": "PASS",
+    "running API contract includes history and preserved reopening": "PASS",
+    "three fresh logins immediately observe committed sessions without delay": "PASS"
+  },
+  "requests": [
+    {
+      "method": "GET",
+      "path": "/attempts/1d8ecd50-7ef7-460b-93a8-e9cacc2455b2/result",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "method": "POST",
+      "path": "/attempts/1d8ecd50-7ef7-460b-93a8-e9cacc2455b2/submit",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "method": "GET",
+      "path": "/attempts/1d8ecd50-7ef7-460b-93a8-e9cacc2455b2/result",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "method": "GET",
+      "path": "/attempts/bd735674-da46-4872-abd4-4d8d7bed0781/result",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "method": "POST",
+      "path": "/attempts/bd735674-da46-4872-abd4-4d8d7bed0781/submit",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "method": "GET",
+      "path": "/attempts/bd735674-da46-4872-abd4-4d8d7bed0781/result",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "method": "GET",
+      "path": "/attempts/2f9778c7-a67a-4ed1-99dd-f21490ae501c/result",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "method": "POST",
+      "path": "/attempts/2f9778c7-a67a-4ed1-99dd-f21490ae501c/submit",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "method": "GET",
+      "path": "/attempts/2f9778c7-a67a-4ed1-99dd-f21490ae501c/result",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "method": "GET",
+      "path": "/attempts/1d8ecd50-7ef7-460b-93a8-e9cacc2455b2/result",
+      "status": 404,
+      "expected": 404
+    },
+    {
+      "method": "POST",
+      "path": "/quizzes",
+      "status": 422,
+      "expected": 422
+    },
+    {
+      "method": "POST",
+      "path": "/student/enrollment-request",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "method": "POST",
+      "path": "/student/enrollment-request",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "method": "GET",
+      "path": "/results/summary",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "method": "GET",
+      "path": "/ai/status",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "method": "GET",
+      "path": "/student/workspace",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "method": "GET",
+      "path": "/student/workspace",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "method": "GET",
+      "path": "/student/workspace",
+      "status": 200,
+      "expected": 200
+    }
+  ]
+}

@@ -1,217 +1,174 @@
-import { Link, useSearchParams } from "react-router-dom";
 import { useState } from "react";
+import { Link, useSearchParams } from "react-router-dom";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
-import { ErrorMessage, Empty, Loading } from "../../components/ui/Feedback";
-import { request } from "../../lib/client";
-import { useAcademics } from "./hooks";
-import type { Enrollment } from "./types";
+import { api } from "../../api/client";
+import { useAuth } from "../auth/context";
+import { useCatalog } from "./hooks";
+import type { Membership } from "./types";
+import {
+  PageHeader,
+  Input,
+  Select,
+  Button,
+  Loading,
+  Empty,
+  ErrorState,
+  Pagination,
+} from "../../components/ui";
 export function StudentsPage() {
-  const [offset, setOffset] = useState(0);
+  const { user } = useAuth();
   const [params, setParams] = useSearchParams();
-  const classId = params.get("class") ?? "";
+  const classId = params.get("classroom") ?? "";
   const [search, setSearch] = useState("");
-  const [query, setQuery] = useState("");
-  const { classes, subjects, context } = useAcademics(),
-    cache = useQueryClient();
-  const enrollments = useQuery({
-    queryKey: ["students", offset, classId, query],
+  const [q, setQ] = useState("");
+  const [offset, setOffset] = useState(0);
+  const cache = useQueryClient();
+  const catalog = useCatalog();
+  const query = useQuery({
+    queryKey: ["students", user?.id, classId, q, offset],
     queryFn: () =>
-      request<{ items: Enrollment[]; has_more: boolean }>(
-        `/academics/students?offset=${offset}&q=${encodeURIComponent(query)}${classId ? `&class_id=${classId}` : ""}`,
+      api<Membership[]>(
+        `/academics/students?offset=${offset}&q=${encodeURIComponent(q)}${classId ? `&classroom_id=${classId}` : ""}`,
       ),
+    refetchInterval: 5000,
+    refetchIntervalInBackground: false,
   });
-  const decision = useMutation({
+  const decide = useMutation({
     mutationFn: ({ id, approve }: { id: string; approve: boolean }) =>
-      request(`/academics/enrollments/${id}/decision`, "POST", { approve }),
-    onSuccess: () => cache.invalidateQueries({ queryKey: ["students"] }),
+      api(`/academics/enrollments/${id}/decision`, "POST", { approve }),
+    onSuccess: () => {
+      cache.invalidateQueries({ queryKey: ["students"] });
+      cache.invalidateQueries({ queryKey: ["catalog"] });
+    },
   });
-  const transfer = useMutation({
-    mutationFn: ({ id, target }: { id: string; target: string }) =>
-      request(`/academics/enrollments/${id}/transfer`, "POST", {
-        target_class_id: target,
-      }),
-    onSuccess: () => cache.invalidateQueries({ queryKey: ["students"] }),
+  const withdraw = useMutation({
+    mutationFn: (id: string) =>
+      api(`/academics/enrollments/${id}/withdraw`, "POST"),
+    onSuccess: () => {
+      cache.invalidateQueries();
+    },
   });
   return (
     <>
-      <div className="page-title">
-        <div>
-          <h2>Students</h2>
-          <p className="muted">
-            Review enrollment requests and manage students in your authorized
-            teaching classes.
-          </p>
-        </div>
-      </div>
-      <ErrorMessage
-        error={
-          classes.error ||
-          subjects.error ||
-          context.error ||
-          enrollments.error ||
-          decision.error ||
-          transfer.error
-        }
+      <PageHeader
+        title="Students"
+        description="Owners review enrollment and incoming transfer requests. Assigned teachers see only approved students."
       />
-      {classes.isLoading ? (
-        <Loading />
-      ) : classes.data?.length === 0 ? (
-        <Empty>
-          No assigned classes yet.{" "}
-          <Link to="/academics/assignments">Create a teaching assignment</Link>{" "}
-          to manage enrollments.
-        </Empty>
-      ) : (
-        <div className="cards">
-          {classes.data?.map((c) => (
-            <article className="card" key={c.id}>
-              <h2>{c.name}</h2>
-              <p>Grade {c.grade_level}</p>
-              <p>
-                {context.data?.assignments
-                  .filter((a) => a.class_id === c.id)
-                  .map(
-                    (a) =>
-                      subjects.data?.find((s) => s.id === a.subject_id)?.name,
-                  )
-                  .join(" · ")}
-              </p>
-            </article>
-          ))}
-        </div>
-      )}
-      <h2 className="subheading">Student enrollments</h2>
+      <ErrorState
+        error={query.error || catalog.error || decide.error || withdraw.error}
+      />
       <form
-        className="panel inline-form filters"
-        onSubmit={(event) => {
-          event.preventDefault();
+        className="actions panel"
+        onSubmit={(e) => {
+          e.preventDefault();
           setOffset(0);
-          setQuery(search);
+          setQ(search);
         }}
       >
-        <label>
-          Class
-          <select
-            value={classId}
-            onChange={(event) => {
-              setParams(
-                event.target.value ? { class: event.target.value } : {},
-              );
-              setOffset(0);
-            }}
-          >
-            <option value="">All assigned classes</option>
-            {classes.data?.map((c) => (
-              <option value={c.id} key={c.id}>
-                {c.name}
+        <Input
+          label="Search students"
+          value={search}
+          onChange={(e) => setSearch(e.target.value)}
+        />
+        <Select
+          label="Classroom filter"
+          value={classId}
+          onChange={(e) => {
+            setParams(e.target.value ? { classroom: e.target.value } : {});
+            setOffset(0);
+          }}
+        >
+          <option value="">All authorized classrooms</option>
+          {catalog.data?.classrooms
+            .filter((c) => c.can_view)
+            .map((c) => (
+              <option key={c.id} value={c.id}>
+                {c.name} · {c.academic_year}
               </option>
             ))}
-          </select>
-        </label>
-        <label>
-          Student name
-          <input
-            value={search}
-            onChange={(event) => setSearch(event.target.value)}
-            maxLength={100}
-            type="search"
-          />
-        </label>
-        <button>Search students</button>
+        </Select>
+        <Button>Search</Button>
       </form>
-      {enrollments.isLoading ? (
+      {query.isLoading ? (
         <Loading />
-      ) : enrollments.data?.items.length === 0 ? (
-        <Empty>No student requests yet.</Empty>
+      ) : !query.data ? (
+        <Button onClick={() => query.refetch()}>Retry students</Button>
+      ) : !query.data.length ? (
+        <Empty>No students or requests in these classrooms.</Empty>
       ) : (
         <div
           className="table-wrap"
           role="region"
-          aria-label="Student enrollments"
+          aria-label="Students"
           tabIndex={0}
         >
           <table>
             <thead>
               <tr>
                 <th>Student</th>
-                <th>Class</th>
+                <th>Classroom</th>
                 <th>Status</th>
-                <th>Review</th>
+                <th>Request</th>
+                <th>Actions</th>
               </tr>
             </thead>
             <tbody>
-              {enrollments.data?.items.map((e) => (
+              {query.data.map((e) => (
                 <tr key={e.id}>
                   <td>
                     {e.student?.first_name} {e.student?.last_name}
                     <small>{e.student?.email}</small>
                   </td>
                   <td>
-                    {classes.data?.find((c) => c.id === e.class_id)?.name}
+                    {e.classroom_name}
+                    <small>{e.academic_year}</small>
                   </td>
+                  <td>{e.status}</td>
+                  <td>{e.kind}</td>
                   <td>
-                    <span className="status-badge">{e.status}</span>
-                  </td>
-                  <td>
-                    <Link to={`/results?student_id=${e.student?.id}`}>
-                      View academic performance
-                    </Link>
-                    {e.status === "pending" && (
+                    {e.can_review ? (
                       <div className="actions">
-                        <button
-                          disabled={decision.isPending}
+                        <Button
+                          variant="primary"
+                          disabled={decide.isPending}
                           onClick={() =>
-                            decision.mutate({ id: e.id, approve: true })
+                            decide.mutate({ id: e.id, approve: true })
                           }
                         >
                           Approve
-                        </button>
-                        <button
-                          className="danger"
-                          disabled={decision.isPending}
+                        </Button>
+                        <Button
+                          disabled={decide.isPending}
                           onClick={() =>
-                            decision.mutate({ id: e.id, approve: false })
+                            decide.mutate({ id: e.id, approve: false })
                           }
                         >
                           Reject
-                        </button>
+                        </Button>
                       </div>
-                    )}
-                    {e.status === "approved" && (
-                      <form
-                        className="inline-form"
-                        onSubmit={(event) => {
-                          event.preventDefault();
-                          const target = String(
-                            new FormData(event.currentTarget).get("target"),
-                          );
-                          if (
-                            window.confirm(
-                              "Transfer this student while preserving their academic history?",
-                            )
-                          )
-                            transfer.mutate({ id: e.id, target });
-                        }}
-                      >
-                        <label>
-                          Transfer to
-                          <select name="target" required defaultValue="">
-                            <option value="" disabled>
-                              Select another class
-                            </option>
-                            {classes.data
-                              ?.filter((c) => c.id !== e.class_id)
-                              .map((c) => (
-                                <option value={c.id} key={c.id}>
-                                  {c.name}
-                                </option>
-                              ))}
-                          </select>
-                        </label>
-                        <button disabled={transfer.isPending}>
-                          Transfer student
-                        </button>
-                      </form>
+                    ) : e.status === "approved" ? (
+                      <>
+                        <Link to={`/gradebook?student_id=${e.student_id}`}>
+                          Authorized grades
+                        </Link>
+                        {e.can_manage && (
+                          <Button
+                            disabled={withdraw.isPending}
+                            onClick={() => {
+                              if (
+                                window.confirm(
+                                  "Withdraw this approved classroom membership? Historical grades remain preserved.",
+                                )
+                              )
+                                withdraw.mutate(e.id);
+                            }}
+                          >
+                            Withdraw membership
+                          </Button>
+                        )}
+                      </>
+                    ) : (
+                      "—"
                     )}
                   </td>
                 </tr>
@@ -220,22 +177,11 @@ export function StudentsPage() {
           </table>
         </div>
       )}
-      {(offset > 0 || enrollments.data?.has_more) && (
-        <div className="actions">
-          <button
-            disabled={offset === 0}
-            onClick={() => setOffset(Math.max(0, offset - 100))}
-          >
-            Previous students
-          </button>
-          <button
-            disabled={!enrollments.data?.has_more}
-            onClick={() => setOffset(offset + 100)}
-          >
-            Next students
-          </button>
-        </div>
-      )}
+      <Pagination
+        offset={offset}
+        count={query.data?.length ?? 0}
+        setOffset={setOffset}
+      />
     </>
   );
 }

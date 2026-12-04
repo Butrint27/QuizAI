@@ -1,0 +1,3 @@
+# Keep import classification identical when linting from the repository or backend.
+[lint.isort]
+known-first-party = ["app"]

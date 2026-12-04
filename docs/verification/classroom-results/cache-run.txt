@@ -1,0 +1,1 @@
+PASS: same-browser account switch clears A1 history; B1 remains isolated; original two-A1 API now returns one actual current membership with grade preserved.

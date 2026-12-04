@@ -1,0 +1,640 @@
+{
+  "classes": [
+    {
+      "id": "1e738601-bdd4-4b03-88b3-790b7d78ab23",
+      "name": "A1",
+      "grade_level": 10,
+      "academic_year_id": "1f58a85c-a5f2-41a9-b222-3a822ed87cbe",
+      "academic_year": "2026-2027",
+      "created_by_id": "4a72c0d3-789f-4f75-ad5f-65555fbdf73b",
+      "is_active": true
+    },
+    {
+      "id": "588b113f-583d-4acd-b255-6b0b9a88a348",
+      "name": "A1",
+      "grade_level": 10,
+      "academic_year_id": "fcb29078-b4ca-46ec-bdd4-539538db08a2",
+      "academic_year": "QuizAI Development 4983af69",
+      "created_by_id": null,
+      "is_active": true
+    },
+    {
+      "id": "f8de9d3f-31d9-49bb-8e8f-bc3b53f17568",
+      "name": "A1",
+      "grade_level": 11,
+      "academic_year_id": "1f0166ec-fb48-4a50-bb5d-f771762f53bc",
+      "academic_year": "QuizAI UI Dev 34aa2ca2 2026-27",
+      "created_by_id": "05ac190c-70c3-4ded-a708-5eff678c95fc",
+      "is_active": true
+    }
+  ],
+  "enrollments": [
+    {
+      "id": "754b51ee-9773-4ab1-a3f2-4225b9df56b4",
+      "student_id": "1a9e7980-5a1a-4308-a99a-27fc8ee059fe",
+      "class_id": "588b113f-583d-4acd-b255-6b0b9a88a348",
+      "name": "A1",
+      "academic_year_id": "fcb29078-b4ca-46ec-bdd4-539538db08a2",
+      "academic_year": "QuizAI Development 4983af69",
+      "status": "approved",
+      "created_at": "2026-12-03 11:53:46.242141+00:00",
+      "updated_at": "2026-12-03 11:53:47.351057+00:00"
+    },
+    {
+      "id": "70877a56-15c0-47c2-b32c-4beb7227bd78",
+      "student_id": "3649aa98-e3f2-4a3c-9428-532752f76ef2",
+      "class_id": "588b113f-583d-4acd-b255-6b0b9a88a348",
+      "name": "A1",
+      "academic_year_id": "fcb29078-b4ca-46ec-bdd4-539538db08a2",
+      "academic_year": "QuizAI Development 4983af69",
+      "status": "approved",
+      "created_at": "2026-12-03 11:53:46.991854+00:00",
+      "updated_at": "2026-12-03 11:53:47.412661+00:00"
+    },
+    {
+      "id": "3373b137-381d-454d-a6b8-39b680904924",
+      "student_id": "75f3de09-247f-4064-944d-e7bb3bf83f35",
+      "class_id": "f8de9d3f-31d9-49bb-8e8f-bc3b53f17568",
+      "name": "A1",
+      "academic_year_id": "1f0166ec-fb48-4a50-bb5d-f771762f53bc",
+      "academic_year": "QuizAI UI Dev 34aa2ca2 2026-27",
+      "status": "approved",
+      "created_at": "2026-12-04 15:58:37.000070+00:00",
+      "updated_at": "2026-12-04 15:58:40.318248+00:00"
+    },
+    {
+      "id": "1529af91-f4a7-47fe-a7ed-7c4cc05dc451",
+      "student_id": "94580cbc-ae42-4879-8d67-fd282fc78af3",
+      "class_id": "f8de9d3f-31d9-49bb-8e8f-bc3b53f17568",
+      "name": "A1",
+      "academic_year_id": "1f0166ec-fb48-4a50-bb5d-f771762f53bc",
+      "academic_year": "QuizAI UI Dev 34aa2ca2 2026-27",
+      "status": "approved",
+      "created_at": "2026-12-03 22:48:00.413891+00:00",
+      "updated_at": "2026-12-03 22:48:02.204378+00:00"
+    },
+    {
+      "id": "fc8162ac-b4b2-41cf-8f67-1f7a2aea751d",
+      "student_id": "95ddca02-33cc-4b7f-9c79-12511b7f805a",
+      "class_id": "588b113f-583d-4acd-b255-6b0b9a88a348",
+      "name": "A1",
+      "academic_year_id": "fcb29078-b4ca-46ec-bdd4-539538db08a2",
+      "academic_year": "QuizAI Development 4983af69",
+      "status": "withdrawn",
+      "created_at": "2026-12-04 13:35:15.865084+00:00",
+      "updated_at": "2026-12-04 13:35:18.686788+00:00"
+    },
+    {
+      "id": "5c5a07f8-b693-4189-acb2-8c5024bd04f1",
+      "student_id": "95ddca02-33cc-4b7f-9c79-12511b7f805a",
+      "class_id": "f8de9d3f-31d9-49bb-8e8f-bc3b53f17568",
+      "name": "A1",
+      "academic_year_id": "1f0166ec-fb48-4a50-bb5d-f771762f53bc",
+      "academic_year": "QuizAI UI Dev 34aa2ca2 2026-27",
+      "status": "rejected",
+      "created_at": "2026-12-04 13:35:18.686788+00:00",
+      "updated_at": "2026-12-04 13:35:20.311999+00:00"
+    },
+    {
+      "id": "566cee30-1b21-42d3-8ebe-680a0d048c5b",
+      "student_id": "95ddca02-33cc-4b7f-9c79-12511b7f805a",
+      "class_id": "f8de9d3f-31d9-49bb-8e8f-bc3b53f17568",
+      "name": "A1",
+      "academic_year_id": "1f0166ec-fb48-4a50-bb5d-f771762f53bc",
+      "academic_year": "QuizAI UI Dev 34aa2ca2 2026-27",
+      "status": "approved",
+      "created_at": "2026-12-04 13:35:24.369644+00:00",
+      "updated_at": "2026-12-04 13:35:25.822781+00:00"
+    },
+    {
+      "id": "e5b59c43-8b90-41b1-8b3b-3d5278a5f63b",
+      "student_id": "d9a95756-6c78-4e7b-9102-8777b15e0101",
+      "class_id": "f8de9d3f-31d9-49bb-8e8f-bc3b53f17568",
+      "name": "A1",
+      "academic_year_id": "1f0166ec-fb48-4a50-bb5d-f771762f53bc",
+      "academic_year": "QuizAI UI Dev 34aa2ca2 2026-27",
+      "status": "pending",
+      "created_at": "2026-12-04 16:01:13.310822+00:00",
+      "updated_at": "2026-12-04 16:01:13.310822+00:00"
+    },
+    {
+      "id": "60990dd7-7884-4f15-be2b-bd75314deb97",
+      "student_id": "ee6dc02e-be66-4efc-8749-2ad11dfe1462",
+      "class_id": "588b113f-583d-4acd-b255-6b0b9a88a348",
+      "name": "A1",
+      "academic_year_id": "fcb29078-b4ca-46ec-bdd4-539538db08a2",
+      "academic_year": "QuizAI Development 4983af69",
+      "status": "withdrawn",
+      "created_at": "2026-12-03 16:03:13.041219+00:00",
+      "updated_at": "2026-12-04 15:47:48.384712+00:00"
+    },
+    {
+      "id": "d8d9d405-8196-405f-9aa6-ebe31a92a838",
+      "student_id": "ee6dc02e-be66-4efc-8749-2ad11dfe1462",
+      "class_id": "1e738601-bdd4-4b03-88b3-790b7d78ab23",
+      "name": "A1",
+      "academic_year_id": "1f58a85c-a5f2-41a9-b222-3a822ed87cbe",
+      "academic_year": "2026-2027",
+      "status": "approved",
+      "created_at": "2026-12-04 15:47:48.384712+00:00",
+      "updated_at": "2026-12-04 16:11:22.002488+00:00"
+    }
+  ],
+  "duplicate_current_by_year": [],
+  "duplicate_class_context": [],
+  "assessments": [
+    {
+      "id": "233cad1c-68c4-4a43-bd44-b4acdd8f42e2",
+      "title": "World War 2",
+      "class_id": "1e738601-bdd4-4b03-88b3-790b7d78ab23",
+      "subject_id": "2cd85100-c7d0-4301-a1fe-0eb5265e7bb6",
+      "status": "scheduled",
+      "opens_at": "2026-12-04 16:09:50.139509+00:00",
+      "closes_at": "2026-12-04 16:29:50.139509+00:00",
+      "finalized_at": null,
+      "source_quiz_id": "f9e5d8cb-d1fb-4305-becc-61aacde66bcf"
+    },
+    {
+      "id": "02a7bfa4-2037-4b22-8ec2-eba4695490a8",
+      "title": "QuizAI Student Repair Dev 9697a317 \u2014 World War 2 (verification 3)",
+      "class_id": "f8de9d3f-31d9-49bb-8e8f-bc3b53f17568",
+      "subject_id": "ad616735-7a8d-4f66-9866-77e654cafa2c",
+      "status": "closed",
+      "opens_at": "2026-12-04 16:01:13.278726+00:00",
+      "closes_at": "2026-12-04 16:02:13.278726+00:00",
+      "finalized_at": "2026-12-04 16:02:13.348025+00:00",
+      "source_quiz_id": "a468fb11-fa0f-40c3-9363-741e807276ca"
+    },
+    {
+      "id": "669b20f1-6410-4a0e-813c-f1c305fe6efc",
+      "title": "QuizAI Student Repair Dev 9697a317 \u2014 World War 2 (verification 3)",
+      "class_id": "f8de9d3f-31d9-49bb-8e8f-bc3b53f17568",
+      "subject_id": "ad616735-7a8d-4f66-9866-77e654cafa2c",
+      "status": "closed",
+      "opens_at": "2026-12-04 15:59:05.380101+00:00",
+      "closes_at": "2026-12-04 16:00:05.380101+00:00",
+      "finalized_at": "2026-12-04 16:00:06.668715+00:00",
+      "source_quiz_id": "a468fb11-fa0f-40c3-9363-741e807276ca"
+    },
+    {
+      "id": "e3a526e9-ec4f-44cc-90b2-77934a48d11f",
+      "title": "QuizAI Student Repair Dev 9697a317 \u2014 World War 2 (verification 3)",
+      "class_id": "f8de9d3f-31d9-49bb-8e8f-bc3b53f17568",
+      "subject_id": "ad616735-7a8d-4f66-9866-77e654cafa2c",
+      "status": "closed",
+      "opens_at": "2026-12-04 15:58:46.637602+00:00",
+      "closes_at": "2026-12-04 16:18:46.637602+00:00",
+      "finalized_at": "2026-12-04 16:18:47.161824+00:00",
+      "source_quiz_id": "a468fb11-fa0f-40c3-9363-741e807276ca"
+    },
+    {
+      "id": "a468fb11-fa0f-40c3-9363-741e807276ca",
+      "title": "QuizAI Student Repair Dev 9697a317 \u2014 World War 2 (verification 3)",
+      "class_id": "f8de9d3f-31d9-49bb-8e8f-bc3b53f17568",
+      "subject_id": "ad616735-7a8d-4f66-9866-77e654cafa2c",
+      "status": "closed",
+      "opens_at": "2026-12-04 13:45:00+00:00",
+      "closes_at": "2026-12-04 13:47:00+00:00",
+      "finalized_at": "2026-12-04 13:47:01.092415+00:00",
+      "source_quiz_id": null
+    },
+    {
+      "id": "bb59e734-60fb-4db9-8e1e-8cbf32a1296e",
+      "title": "QuizAI Student Repair Dev 9697a317 \u2014 World War 2 (verification 2)",
+      "class_id": "f8de9d3f-31d9-49bb-8e8f-bc3b53f17568",
+      "subject_id": "ad616735-7a8d-4f66-9866-77e654cafa2c",
+      "status": "closed",
+      "opens_at": "2026-12-04 13:41:00+00:00",
+      "closes_at": "2026-12-04 13:42:00+00:00",
+      "finalized_at": "2026-12-04 13:42:01.583988+00:00",
+      "source_quiz_id": null
+    },
+    {
+      "id": "0801466e-d71e-4f13-b670-7a1db4a9b0c2",
+      "title": "QuizAI Student Repair Dev 9697a317 \u2014 World War 2",
+      "class_id": "f8de9d3f-31d9-49bb-8e8f-bc3b53f17568",
+      "subject_id": "ad616735-7a8d-4f66-9866-77e654cafa2c",
+      "status": "closed",
+      "opens_at": "2026-12-04 13:37:00+00:00",
+      "closes_at": "2026-12-04 13:38:00+00:00",
+      "finalized_at": "2026-12-04 13:38:00.363860+00:00",
+      "source_quiz_id": null
+    },
+    {
+      "id": "9835066c-ebbd-457b-aa28-9d2aa68bb830",
+      "title": "QuizAI Scheduling Dev 08a431a8 firefox preview",
+      "class_id": "f8de9d3f-31d9-49bb-8e8f-bc3b53f17568",
+      "subject_id": "ad616735-7a8d-4f66-9866-77e654cafa2c",
+      "status": "under_review",
+      "opens_at": null,
+      "closes_at": null,
+      "finalized_at": null,
+      "source_quiz_id": null
+    },
+    {
+      "id": "33dafb83-6249-4c90-8c34-814f3d002738",
+      "title": "QuizAI Scheduling Dev 08a431a8 chromium preview",
+      "class_id": "f8de9d3f-31d9-49bb-8e8f-bc3b53f17568",
+      "subject_id": "ad616735-7a8d-4f66-9866-77e654cafa2c",
+      "status": "under_review",
+      "opens_at": null,
+      "closes_at": null,
+      "finalized_at": null,
+      "source_quiz_id": null
+    },
+    {
+      "id": "6a62cd71-a623-4d9e-b4db-9f6a3f00fab2",
+      "title": "QuizAI Scheduling Dev 08a431a8 firefox scheduled",
+      "class_id": "f8de9d3f-31d9-49bb-8e8f-bc3b53f17568",
+      "subject_id": "ad616735-7a8d-4f66-9866-77e654cafa2c",
+      "status": "closed",
+      "opens_at": "2026-12-04 09:39:00+00:00",
+      "closes_at": "2026-12-04 09:40:00+00:00",
+      "finalized_at": "2026-12-04 09:40:00.522726+00:00",
+      "source_quiz_id": null
+    },
+    {
+      "id": "6f3cbe39-6345-4be1-88e7-8088448fb594",
+      "title": "QuizAI Scheduling Dev 08a431a8 firefox immediate",
+      "class_id": "f8de9d3f-31d9-49bb-8e8f-bc3b53f17568",
+      "subject_id": "ad616735-7a8d-4f66-9866-77e654cafa2c",
+      "status": "closed",
+      "opens_at": "2026-12-04 09:38:16.243743+00:00",
+      "closes_at": "2026-12-04 09:39:16.243743+00:00",
+      "finalized_at": "2026-12-04 09:39:16.826204+00:00",
+      "source_quiz_id": null
+    },
+    {
+      "id": "f1e70512-eabc-4a08-a513-535936daea19",
+      "title": "QuizAI Scheduling Dev 08a431a8 chromium scheduled",
+      "class_id": "f8de9d3f-31d9-49bb-8e8f-bc3b53f17568",
+      "subject_id": "ad616735-7a8d-4f66-9866-77e654cafa2c",
+      "status": "closed",
+      "opens_at": "2026-12-04 09:39:00+00:00",
+      "closes_at": "2026-12-04 09:40:00+00:00",
+      "finalized_at": "2026-12-04 09:40:00.588655+00:00",
+      "source_quiz_id": null
+    },
+    {
+      "id": "ab134a15-a0d3-46ab-9f25-ca48b4037ace",
+      "title": "QuizAI Scheduling Dev 08a431a8 chromium immediate",
+      "class_id": "f8de9d3f-31d9-49bb-8e8f-bc3b53f17568",
+      "subject_id": "ad616735-7a8d-4f66-9866-77e654cafa2c",
+      "status": "closed",
+      "opens_at": "2026-12-04 09:38:30.701209+00:00",
+      "closes_at": "2026-12-04 09:39:30.701209+00:00",
+      "finalized_at": "2026-12-04 09:39:30.936775+00:00",
+      "source_quiz_id": null
+    },
+    {
+      "id": "f9e5d8cb-d1fb-4305-becc-61aacde66bcf",
+      "title": "World War 2",
+      "class_id": "1e738601-bdd4-4b03-88b3-790b7d78ab23",
+      "subject_id": "2cd85100-c7d0-4301-a1fe-0eb5265e7bb6",
+      "status": "closed",
+      "opens_at": "2026-12-04 09:55:29.234290+00:00",
+      "closes_at": "2026-12-04 10:15:29.234290+00:00",
+      "finalized_at": "2026-12-04 10:15:30.801287+00:00",
+      "source_quiz_id": null
+    },
+    {
+      "id": "217ca895-6d97-4e87-949f-5855b1c9b3a9",
+      "title": "QuizAI UI Acceptance 34aa2ca2 \u2014 World War II",
+      "class_id": "f8de9d3f-31d9-49bb-8e8f-bc3b53f17568",
+      "subject_id": "ad616735-7a8d-4f66-9866-77e654cafa2c",
+      "status": "closed",
+      "opens_at": "2026-12-03 22:47:57+00:00",
+      "closes_at": "2026-12-03 22:48:57+00:00",
+      "finalized_at": "2026-12-03 22:48:58.695071+00:00",
+      "source_quiz_id": null
+    },
+    {
+      "id": "95806c25-ee62-4168-8362-304520fd61dc",
+      "title": "QuizAI Development Verification 4983af69 \u2014 curriculum corrected",
+      "class_id": "588b113f-583d-4acd-b255-6b0b9a88a348",
+      "subject_id": "84e475cf-e501-4597-9fd6-515b2ed71092",
+      "status": "closed",
+      "opens_at": "2026-12-03 12:36:12.415550+00:00",
+      "closes_at": "2026-12-03 12:36:32.415550+00:00",
+      "finalized_at": "2026-12-03 12:36:32.537823+00:00",
+      "source_quiz_id": null
+    },
+    {
+      "id": "eafce170-721a-4866-8071-d3d5eb4a9374",
+      "title": "QuizAI Development Verification 4983af69",
+      "class_id": "588b113f-583d-4acd-b255-6b0b9a88a348",
+      "subject_id": "84e475cf-e501-4597-9fd6-515b2ed71092",
+      "status": "closed",
+      "opens_at": "2026-12-03 12:17:34.408940+00:00",
+      "closes_at": "2026-12-03 12:17:54.408940+00:00",
+      "finalized_at": "2026-12-03 12:17:54.556473+00:00",
+      "source_quiz_id": null
+    }
+  ],
+  "attempt_results": [
+    {
+      "id": "f4bb22ca-d29d-4bbd-a99a-0ed973217ff3",
+      "quiz_id": "233cad1c-68c4-4a43-bd44-b4acdd8f42e2",
+      "student_id": "ee6dc02e-be66-4efc-8749-2ad11dfe1462",
+      "status": "submitted",
+      "submitted_at": "2026-12-04 16:12:56.001896+00:00",
+      "deadline_at": "2026-12-04 16:29:50.139509+00:00",
+      "result_id": null,
+      "earned_points": null,
+      "accuracy": null,
+      "released_at": null
+    },
+    {
+      "id": "b4560f83-0f93-47b0-b624-d8e48d62a398",
+      "quiz_id": "e3a526e9-ec4f-44cc-90b2-77934a48d11f",
+      "student_id": "75f3de09-247f-4064-944d-e7bb3bf83f35",
+      "status": "finalized",
+      "submitted_at": "2026-12-04 16:03:41.607273+00:00",
+      "deadline_at": "2026-12-04 16:18:46.637602+00:00",
+      "result_id": "7bf20001-35b2-41c1-926c-7a3fc96e80e2",
+      "earned_points": "10.00",
+      "accuracy": "100.00",
+      "released_at": "2026-12-04 16:18:47.161824+00:00"
+    },
+    {
+      "id": "98b7b0fb-f63a-4cab-a8a4-65bd5a1bc905",
+      "quiz_id": "02a7bfa4-2037-4b22-8ec2-eba4695490a8",
+      "student_id": "95ddca02-33cc-4b7f-9c79-12511b7f805a",
+      "status": "finalized",
+      "submitted_at": "2026-12-04 16:01:13.910221+00:00",
+      "deadline_at": "2026-12-04 16:02:13.278726+00:00",
+      "result_id": "7eb6cd87-74a9-4a7c-b77b-eb10fa2c775a",
+      "earned_points": "10.00",
+      "accuracy": "100.00",
+      "released_at": "2026-12-04 16:02:13.348025+00:00"
+    },
+    {
+      "id": "90fa5c73-1f2b-44f0-aa88-767672bf4b56",
+      "quiz_id": "e3a526e9-ec4f-44cc-90b2-77934a48d11f",
+      "student_id": "95ddca02-33cc-4b7f-9c79-12511b7f805a",
+      "status": "finalized",
+      "submitted_at": "2026-12-04 15:58:49.201501+00:00",
+      "deadline_at": "2026-12-04 16:18:46.637602+00:00",
+      "result_id": "e7280920-19e3-4bad-be28-4546539b00a2",
+      "earned_points": "10.00",
+      "accuracy": "100.00",
+      "released_at": "2026-12-04 16:18:47.161824+00:00"
+    },
+    {
+      "id": "1aea4a03-f577-4e55-8188-39134b85b76a",
+      "quiz_id": "a468fb11-fa0f-40c3-9363-741e807276ca",
+      "student_id": "95ddca02-33cc-4b7f-9c79-12511b7f805a",
+      "status": "finalized",
+      "submitted_at": "2026-12-04 13:45:10.043765+00:00",
+      "deadline_at": "2026-12-04 13:47:00+00:00",
+      "result_id": "89581347-3360-4927-8775-cd426c734718",
+      "earned_points": "10.00",
+      "accuracy": "100.00",
+      "released_at": "2026-12-04 13:47:01.092415+00:00"
+    },
+    {
+      "id": "26ede542-83d9-4a38-9ff6-558a63b9243e",
+      "quiz_id": "bb59e734-60fb-4db9-8e1e-8cbf32a1296e",
+      "student_id": "95ddca02-33cc-4b7f-9c79-12511b7f805a",
+      "status": "finalized",
+      "submitted_at": "2026-12-04 13:42:00+00:00",
+      "deadline_at": "2026-12-04 13:42:00+00:00",
+      "result_id": "85f5f5f5-143f-4267-958d-80c54c57273f",
+      "earned_points": "10.00",
+      "accuracy": "100.00",
+      "released_at": "2026-12-04 13:42:01.583988+00:00"
+    },
+    {
+      "id": "efd785c7-dbaf-4844-bfcb-ad168f11ed43",
+      "quiz_id": "0801466e-d71e-4f13-b670-7a1db4a9b0c2",
+      "student_id": "95ddca02-33cc-4b7f-9c79-12511b7f805a",
+      "status": "finalized",
+      "submitted_at": "2026-12-04 13:38:00+00:00",
+      "deadline_at": "2026-12-04 13:38:00+00:00",
+      "result_id": "0698ea45-924d-42c4-99be-53fe37577810",
+      "earned_points": "10.00",
+      "accuracy": "100.00",
+      "released_at": "2026-12-04 13:38:00.363860+00:00"
+    },
+    {
+      "id": "37b110d6-54e6-4f06-b892-f69325f0ef75",
+      "quiz_id": "f1e70512-eabc-4a08-a513-535936daea19",
+      "student_id": "94580cbc-ae42-4879-8d67-fd282fc78af3",
+      "status": "finalized",
+      "submitted_at": "2026-12-04 09:40:00+00:00",
+      "deadline_at": "2026-12-04 09:40:00+00:00",
+      "result_id": "831047a1-0983-4423-8361-1e0d5430358e",
+      "earned_points": "0.00",
+      "accuracy": "0.00",
+      "released_at": "2026-12-04 09:40:00.588655+00:00"
+    },
+    {
+      "id": "d6aaa923-9040-480b-a62e-ad4c1da62801",
+      "quiz_id": "6a62cd71-a623-4d9e-b4db-9f6a3f00fab2",
+      "student_id": "94580cbc-ae42-4879-8d67-fd282fc78af3",
+      "status": "finalized",
+      "submitted_at": "2026-12-04 09:40:00+00:00",
+      "deadline_at": "2026-12-04 09:40:00+00:00",
+      "result_id": "62fc39a5-3f87-4e88-96c5-e82ae3755081",
+      "earned_points": "0.00",
+      "accuracy": "0.00",
+      "released_at": "2026-12-04 09:40:00.522726+00:00"
+    },
+    {
+      "id": "2fc0fd9d-d89d-4b7a-9fe1-93a18affb804",
+      "quiz_id": "ab134a15-a0d3-46ab-9f25-ca48b4037ace",
+      "student_id": "94580cbc-ae42-4879-8d67-fd282fc78af3",
+      "status": "finalized",
+      "submitted_at": "2026-12-04 09:39:30.701209+00:00",
+      "deadline_at": "2026-12-04 09:39:30.701209+00:00",
+      "result_id": "024f7e7a-1a7c-4575-ad06-cd24cc76ee17",
+      "earned_points": "0.00",
+      "accuracy": "0.00",
+      "released_at": "2026-12-04 09:39:30.936775+00:00"
+    },
+    {
+      "id": "6ce93d28-0dc9-41d7-b793-b0f4925e0379",
+      "quiz_id": "6f3cbe39-6345-4be1-88e7-8088448fb594",
+      "student_id": "94580cbc-ae42-4879-8d67-fd282fc78af3",
+      "status": "finalized",
+      "submitted_at": "2026-12-04 09:39:16.243743+00:00",
+      "deadline_at": "2026-12-04 09:39:16.243743+00:00",
+      "result_id": "ca15a38a-d185-4677-aaae-247714de8993",
+      "earned_points": "0.00",
+      "accuracy": "0.00",
+      "released_at": "2026-12-04 09:39:16.826204+00:00"
+    },
+    {
+      "id": "d6fecf37-066f-4b02-9260-afef589b1584",
+      "quiz_id": "217ca895-6d97-4e87-949f-5855b1c9b3a9",
+      "student_id": "94580cbc-ae42-4879-8d67-fd282fc78af3",
+      "status": "finalized",
+      "submitted_at": "2026-12-03 22:48:07.120164+00:00",
+      "deadline_at": "2026-12-03 22:48:57+00:00",
+      "result_id": "c2d455de-a2c5-4cc4-8e08-25a579928db2",
+      "earned_points": "10.00",
+      "accuracy": "100.00",
+      "released_at": "2026-12-03 22:48:58.695071+00:00"
+    },
+    {
+      "id": "cb06423c-4f0e-4a12-9924-074ef629b28c",
+      "quiz_id": "95806c25-ee62-4168-8362-304520fd61dc",
+      "student_id": "3649aa98-e3f2-4a3c-9428-532752f76ef2",
+      "status": "finalized",
+      "submitted_at": "2026-12-03 12:36:32.415550+00:00",
+      "deadline_at": "2026-12-03 12:36:32.415550+00:00",
+      "result_id": "70e622c6-97d2-41e6-910d-5034f50e7e28",
+      "earned_points": "3.33",
+      "accuracy": "33.33",
+      "released_at": "2026-12-03 12:36:32.537823+00:00"
+    },
+    {
+      "id": "ad95be8a-bb79-4e83-931d-837ca1111048",
+      "quiz_id": "95806c25-ee62-4168-8362-304520fd61dc",
+      "student_id": "1a9e7980-5a1a-4308-a99a-27fc8ee059fe",
+      "status": "finalized",
+      "submitted_at": "2026-12-03 12:36:12.899683+00:00",
+      "deadline_at": "2026-12-03 12:36:32.415550+00:00",
+      "result_id": "95b874d5-3b67-42fc-8d46-ddc1d225934f",
+      "earned_points": "6.67",
+      "accuracy": "66.67",
+      "released_at": "2026-12-03 12:36:32.537823+00:00"
+    },
+    {
+      "id": "45cd6b8a-f150-4e41-87e4-e52b55a945ec",
+      "quiz_id": "eafce170-721a-4866-8071-d3d5eb4a9374",
+      "student_id": "3649aa98-e3f2-4a3c-9428-532752f76ef2",
+      "status": "finalized",
+      "submitted_at": "2026-12-03 12:17:54.408940+00:00",
+      "deadline_at": "2026-12-03 12:17:54.408940+00:00",
+      "result_id": "16958fe4-0745-428a-be6c-af348d3e5328",
+      "earned_points": "3.33",
+      "accuracy": "33.33",
+      "released_at": "2026-12-03 12:17:54.556473+00:00"
+    },
+    {
+      "id": "596b1279-18e0-4fcc-b675-2f57d23f6513",
+      "quiz_id": "eafce170-721a-4866-8071-d3d5eb4a9374",
+      "student_id": "1a9e7980-5a1a-4308-a99a-27fc8ee059fe",
+      "status": "finalized",
+      "submitted_at": "2026-12-03 12:17:34.928925+00:00",
+      "deadline_at": "2026-12-03 12:17:54.408940+00:00",
+      "result_id": "d31b0546-f280-42b4-97c5-8a97cf03e2e2",
+      "earned_points": "6.67",
+      "accuracy": "66.67",
+      "released_at": "2026-12-03 12:17:54.556473+00:00"
+    }
+  ],
+  "constraints": [
+    {
+      "tablename": "attempts",
+      "indexname": "pk_attempts",
+      "indexdef": "CREATE UNIQUE INDEX pk_attempts ON public.attempts USING btree (id)"
+    },
+    {
+      "tablename": "attempts",
+      "indexname": "uq_attempts_id_quiz_id",
+      "indexdef": "CREATE UNIQUE INDEX uq_attempts_id_quiz_id ON public.attempts USING btree (id, quiz_id)"
+    },
+    {
+      "tablename": "attempts",
+      "indexname": "uq_attempts_quiz_id_student_id",
+      "indexdef": "CREATE UNIQUE INDEX uq_attempts_quiz_id_student_id ON public.attempts USING btree (quiz_id, student_id)"
+    },
+    {
+      "tablename": "attempts",
+      "indexname": "ix_attempts_enrollment",
+      "indexdef": "CREATE INDEX ix_attempts_enrollment ON public.attempts USING btree (enrollment_id)"
+    },
+    {
+      "tablename": "attempts",
+      "indexname": "ix_attempts_status_deadline",
+      "indexdef": "CREATE INDEX ix_attempts_status_deadline ON public.attempts USING btree (status, deadline_at)"
+    },
+    {
+      "tablename": "attempts",
+      "indexname": "ix_attempts_student",
+      "indexdef": "CREATE INDEX ix_attempts_student ON public.attempts USING btree (student_id)"
+    },
+    {
+      "tablename": "classes",
+      "indexname": "pk_classes",
+      "indexdef": "CREATE UNIQUE INDEX pk_classes ON public.classes USING btree (id)"
+    },
+    {
+      "tablename": "classes",
+      "indexname": "uq_classes_academic_year_id_name",
+      "indexdef": "CREATE UNIQUE INDEX uq_classes_academic_year_id_name ON public.classes USING btree (academic_year_id, name)"
+    },
+    {
+      "tablename": "classes",
+      "indexname": "uq_classes_id_academic_year_id",
+      "indexdef": "CREATE UNIQUE INDEX uq_classes_id_academic_year_id ON public.classes USING btree (id, academic_year_id)"
+    },
+    {
+      "tablename": "classes",
+      "indexname": "ix_classes_created_by_id",
+      "indexdef": "CREATE INDEX ix_classes_created_by_id ON public.classes USING btree (created_by_id)"
+    },
+    {
+      "tablename": "enrollments",
+      "indexname": "pk_enrollments",
+      "indexdef": "CREATE UNIQUE INDEX pk_enrollments ON public.enrollments USING btree (id)"
+    },
+    {
+      "tablename": "enrollments",
+      "indexname": "uq_enrollments_id_student_id_class_id",
+      "indexdef": "CREATE UNIQUE INDEX uq_enrollments_id_student_id_class_id ON public.enrollments USING btree (id, student_id, class_id)"
+    },
+    {
+      "tablename": "enrollments",
+      "indexname": "ix_enrollments_class_status",
+      "indexdef": "CREATE INDEX ix_enrollments_class_status ON public.enrollments USING btree (class_id, status)"
+    },
+    {
+      "tablename": "enrollments",
+      "indexname": "uq_enrollments_current_student",
+      "indexdef": "CREATE UNIQUE INDEX uq_enrollments_current_student ON public.enrollments USING btree (student_id) WHERE ((status)::text = ANY ((ARRAY['pending'::character varying, 'approved'::character varying])::text[]))"
+    },
+    {
+      "tablename": "teaching_assignments",
+      "indexname": "pk_teaching_assignments",
+      "indexdef": "CREATE UNIQUE INDEX pk_teaching_assignments ON public.teaching_assignments USING btree (id)"
+    },
+    {
+      "tablename": "teaching_assignments",
+      "indexname": "uq_teaching_assignments_id_teacher_id_class_id_subject__7feb",
+      "indexdef": "CREATE UNIQUE INDEX uq_teaching_assignments_id_teacher_id_class_id_subject__7feb ON public.teaching_assignments USING btree (id, teacher_id, class_id, subject_id, academic_year_id, semester_id)"
+    },
+    {
+      "tablename": "teaching_assignments",
+      "indexname": "uq_teaching_assignments_teacher_id_class_id_subject_id__5877",
+      "indexdef": "CREATE UNIQUE INDEX uq_teaching_assignments_teacher_id_class_id_subject_id__5877 ON public.teaching_assignments USING btree (teacher_id, class_id, subject_id, semester_id)"
+    },
+    {
+      "tablename": "teaching_assignments",
+      "indexname": "ix_teaching_assignments_class_subject",
+      "indexdef": "CREATE INDEX ix_teaching_assignments_class_subject ON public.teaching_assignments USING btree (class_id, subject_id)"
+    },
+    {
+      "tablename": "teaching_assignments",
+      "indexname": "ix_teaching_assignments_semester",
+      "indexdef": "CREATE INDEX ix_teaching_assignments_semester ON public.teaching_assignments USING btree (semester_id)"
+    },
+    {
+      "tablename": "results",
+      "indexname": "pk_results",
+      "indexdef": "CREATE UNIQUE INDEX pk_results ON public.results USING btree (id)"
+    },
+    {
+      "tablename": "results",
+      "indexname": "uq_results_attempt_id",
+      "indexdef": "CREATE UNIQUE INDEX uq_results_attempt_id ON public.results USING btree (attempt_id)"
+    },
+    {
+      "tablename": "results",
+      "indexname": "ix_results_released",
+      "indexdef": "CREATE INDEX ix_results_released ON public.results USING btree (released_at)"
+    }
+  ]
+}

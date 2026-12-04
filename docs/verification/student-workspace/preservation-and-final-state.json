@@ -1,0 +1,71 @@
+{
+  "original_records_unchanged": true,
+  "revision": "4b72c8d901ef",
+  "new_fictional_enrollment_history": [
+    {
+      "id": "fc8162ac-b4b2-41cf-8f67-1f7a2aea751d",
+      "class_id": "588b113f-583d-4acd-b255-6b0b9a88a348",
+      "status": "withdrawn",
+      "approved_by_id": null,
+      "approved_at": null,
+      "ended_at": "2026-12-04 13:35:18.713734+00:00"
+    },
+    {
+      "id": "5c5a07f8-b693-4189-acb2-8c5024bd04f1",
+      "class_id": "f8de9d3f-31d9-49bb-8e8f-bc3b53f17568",
+      "status": "rejected",
+      "approved_by_id": null,
+      "approved_at": null,
+      "ended_at": null
+    },
+    {
+      "id": "566cee30-1b21-42d3-8ebe-680a0d048c5b",
+      "class_id": "f8de9d3f-31d9-49bb-8e8f-bc3b53f17568",
+      "status": "approved",
+      "approved_by_id": "05ac190c-70c3-4ded-a708-5eff678c95fc",
+      "approved_at": "2026-12-04 13:35:25.835763+00:00",
+      "ended_at": null
+    }
+  ],
+  "new_fictional_attempts": [
+    {
+      "id": "efd785c7-dbaf-4844-bfcb-ad168f11ed43",
+      "quiz_id": "0801466e-d71e-4f13-b670-7a1db4a9b0c2",
+      "started_at": "2026-12-04 13:37:08.311097+00:00",
+      "deadline_at": "2026-12-04 13:38:00+00:00",
+      "status": "finalized",
+      "earned_points": "10.00",
+      "max_points": "10.00",
+      "accuracy": "100.00",
+      "released_at": "2026-12-04 13:38:00.363860+00:00",
+      "opens_at": "2026-12-04 13:37:00+00:00",
+      "closes_at": "2026-12-04 13:38:00+00:00"
+    },
+    {
+      "id": "26ede542-83d9-4a38-9ff6-558a63b9243e",
+      "quiz_id": "bb59e734-60fb-4db9-8e1e-8cbf32a1296e",
+      "started_at": "2026-12-04 13:41:08.745343+00:00",
+      "deadline_at": "2026-12-04 13:42:00+00:00",
+      "status": "finalized",
+      "earned_points": "10.00",
+      "max_points": "10.00",
+      "accuracy": "100.00",
+      "released_at": "2026-12-04 13:42:01.583988+00:00",
+      "opens_at": "2026-12-04 13:41:00+00:00",
+      "closes_at": "2026-12-04 13:42:00+00:00"
+    },
+    {
+      "id": "1aea4a03-f577-4e55-8188-39134b85b76a",
+      "quiz_id": "a468fb11-fa0f-40c3-9363-741e807276ca",
+      "started_at": "2026-12-04 13:45:08.891718+00:00",
+      "deadline_at": "2026-12-04 13:47:00+00:00",
+      "status": "finalized",
+      "earned_points": "10.00",
+      "max_points": "10.00",
+      "accuracy": "100.00",
+      "released_at": "2026-12-04 13:47:01.092415+00:00",
+      "opens_at": "2026-12-04 13:45:00+00:00",
+      "closes_at": "2026-12-04 13:47:00+00:00"
+    }
+  ]
+}

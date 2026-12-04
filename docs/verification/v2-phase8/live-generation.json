@@ -1,0 +1,49 @@
+{
+  "job": {
+    "id": "49d49df4-1b2f-46f5-b1cf-726bb77b6e84",
+    "quiz_id": "fc8bda74-80eb-4440-b531-3d5cd72dae6a",
+    "question_id": null,
+    "status": "completed",
+    "attempts": 1,
+    "completed_count": 1,
+    "target_count": 1,
+    "failure_code": null,
+    "created_at": "2026-12-04T22:01:28.571908+00:00",
+    "updated_at": "2026-12-04T22:03:31.764498+00:00"
+  },
+  "observed_states": [
+    "loading",
+    "generating",
+    "validating",
+    "completed"
+  ],
+  "elapsed_seconds": 80.41,
+  "question": {
+    "id": "e4abae18-20f5-400a-b36e-366abc2a0b0a",
+    "scope_id": "c95c25b9-9bb9-43b8-af7c-d480ac9bd660",
+    "text": "Which of the following best describes the impact of the Manhattan Project on the course of World War II?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It led to the development of the atomic bomb, which was used in the attack on Hiroshima and Nagasaki."
+      },
+      {
+        "id": "B",
+        "text": "It resulted in the formation of the United Nations, which helped prevent future conflicts."
+      },
+      {
+        "id": "C",
+        "text": "It contributed to the creation of the European Economic Community, a regional economic alliance."
+      },
+      {
+        "id": "D",
+        "text": "It accelerated the end of World War II by enabling the Allies to defeat the Axis powers."
+      }
+    ],
+    "correct_option": "A",
+    "explanation": "The Manhattan Project, initiated in 1942, was a U.S. government effort to develop the first atomic bomb. This project ultimately led to the bombings of Hiroshima and Nagasaki in 1945, which contributed to the surrender of Japan and the end of World War II. Option A accurately reflects this historical impact.",
+    "difficulty": "medium",
+    "approved": false,
+    "position": 1
+  }
+}

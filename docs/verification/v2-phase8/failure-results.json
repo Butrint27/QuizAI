@@ -1,0 +1,6 @@
+{
+  "controlled_dependency": "real HTTP connection to unused local port; temporary process environment only",
+  "durable_failed_state": "PASS",
+  "existing_question_unchanged": "PASS",
+  "retry_and_manual_controls_visible": "PASS"
+}

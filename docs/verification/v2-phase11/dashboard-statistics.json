@@ -1,0 +1,26 @@
+{
+  "teacher_classroom_count": {
+    "status": "PASS",
+    "database_and_display_value": 1
+  },
+  "teacher_student_count": {
+    "status": "PASS",
+    "database_and_display_value": 2
+  },
+  "teacher_pending_enrollments": {
+    "status": "PASS",
+    "database_and_display_value": 1
+  },
+  "teacher_active_count": {
+    "status": "PASS",
+    "database_and_display_value": 0
+  },
+  "student_classroom_count": {
+    "status": "PASS",
+    "database_and_display_value": 1
+  },
+  "student_subject_count": {
+    "status": "PASS",
+    "database_and_display_value": 2
+  }
+}

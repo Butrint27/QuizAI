@@ -1,0 +1,2445 @@
+[
+  {
+    "role": "teacher",
+    "phase": "teacher_login",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/me",
+    "status": 401
+  },
+  {
+    "role": "teacher",
+    "phase": "teacher_login",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/me",
+    "status": 401
+  },
+  {
+    "role": "teacher",
+    "phase": "teacher_login",
+    "method": "POST",
+    "url": "http://localhost:8000/api/v1/auth/login",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "student_registration",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/academics/classes",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "student_registration",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/academics/context",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "student_registration",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/academics/subjects",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "student_registration",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/quizzes",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "student_registration",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/academics/management",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "student_registration",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/me",
+    "status": 401
+  },
+  {
+    "role": "student",
+    "phase": "student_registration",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/me",
+    "status": 401
+  },
+  {
+    "role": "student",
+    "phase": "student_registration",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/classes",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "student_registration",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/classes",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "student_registration",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/quizzes",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "student_registration",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/quizzes",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "teacher_login",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/me",
+    "status": 401
+  },
+  {
+    "role": "teacher",
+    "phase": "teacher_login",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/me",
+    "status": 401
+  },
+  {
+    "role": "teacher",
+    "phase": "teacher_login",
+    "method": "POST",
+    "url": "http://localhost:8000/api/v1/auth/login",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "student_registration",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/academics/classes",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "student_registration",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/academics/context",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "student_registration",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/quizzes",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "student_registration",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/academics/management",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "student_registration",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/academics/subjects",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "student_registration",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/me",
+    "status": 401
+  },
+  {
+    "role": "student",
+    "phase": "student_registration",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/me",
+    "status": 401
+  },
+  {
+    "role": "student",
+    "phase": "student_registration",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/classes",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "student_registration",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/classes",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "student_registration",
+    "method": "POST",
+    "url": "http://localhost:8000/api/v1/auth/register",
+    "status": 201
+  },
+  {
+    "role": "student",
+    "phase": "student_login",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/me",
+    "status": 401
+  },
+  {
+    "role": "student",
+    "phase": "student_login",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/me",
+    "status": 401
+  },
+  {
+    "role": "student",
+    "phase": "student_login",
+    "method": "POST",
+    "url": "http://localhost:8000/api/v1/auth/login",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "student_login",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "explicit_classroom_correction",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/classes",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "explicit_classroom_correction",
+    "method": "POST",
+    "url": "http://localhost:8000/api/v1/student/enrollment-request",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "explicit_classroom_correction",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "explicit_classroom_correction",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/me",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "explicit_classroom_correction",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/me",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "explicit_classroom_correction",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/academics/management",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "explicit_classroom_correction",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/academics/students?offset=0&q=",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "explicit_classroom_correction",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/academics/classes",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "explicit_classroom_correction",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/academics/subjects",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "explicit_classroom_correction",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/academics/context",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "reject_and_reapply",
+    "method": "POST",
+    "url": "http://localhost:8000/api/v1/academics/enrollments/5c5a07f8-b693-4189-acb2-8c5024bd04f1/decision",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "reject_and_reapply",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/academics/students?offset=0&q=",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "reject_and_reapply",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "reject_and_reapply",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/classes",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "reject_and_reapply",
+    "method": "POST",
+    "url": "http://localhost:8000/api/v1/student/enrollment-request",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "reject_and_reapply",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "reject_and_reapply",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/academics/students?offset=0&q=",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "approval",
+    "method": "POST",
+    "url": "http://localhost:8000/api/v1/academics/enrollments/566cee30-1b21-42d3-8ebe-680a0d048c5b/decision",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "approval",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/academics/students?offset=0&q=",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "approval",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "question_review_and_publication",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/me",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "question_review_and_publication",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/me",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "question_review_and_publication",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/quizzes/0801466e-d71e-4f13-b670-7a1db4a9b0c2",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "question_review_and_publication",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/ai/quizzes/0801466e-d71e-4f13-b670-7a1db4a9b0c2/jobs",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "question_review_and_publication",
+    "method": "PUT",
+    "url": "http://localhost:8000/api/v1/quizzes/0801466e-d71e-4f13-b670-7a1db4a9b0c2/questions/2b787279-4a68-4ae0-8f88-09d38f0f7802",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "question_review_and_publication",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/quizzes/0801466e-d71e-4f13-b670-7a1db4a9b0c2",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "question_review_and_publication",
+    "method": "POST",
+    "url": "http://localhost:8000/api/v1/quizzes/0801466e-d71e-4f13-b670-7a1db4a9b0c2/publish",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "automatic_quiz_discovery",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/quizzes/0801466e-d71e-4f13-b670-7a1db4a9b0c2",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "automatic_quiz_discovery",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/ai/quizzes/0801466e-d71e-4f13-b670-7a1db4a9b0c2/jobs",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "automatic_quiz_discovery",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/quizzes/0801466e-d71e-4f13-b670-7a1db4a9b0c2/monitor",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "automatic_quiz_discovery",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "unauthorized",
+    "phase": "unauthorized_classroom",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/me",
+    "status": 401
+  },
+  {
+    "role": "unauthorized",
+    "phase": "unauthorized_classroom",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/me",
+    "status": 401
+  },
+  {
+    "role": "unauthorized",
+    "phase": "unauthorized_classroom",
+    "method": "POST",
+    "url": "http://localhost:8000/api/v1/auth/login",
+    "status": 200
+  },
+  {
+    "role": "unauthorized",
+    "phase": "unauthorized_classroom",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "unauthorized",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/quizzes/0801466e-d71e-4f13-b670-7a1db4a9b0c2/monitor",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "unauthorized",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "unauthorized",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/quizzes/0801466e-d71e-4f13-b670-7a1db4a9b0c2/monitor",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "unauthorized",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/quizzes/0801466e-d71e-4f13-b670-7a1db4a9b0c2/monitor",
+    "status": 200
+  },
+  {
+    "role": "unauthorized",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "unauthorized",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/quizzes/0801466e-d71e-4f13-b670-7a1db4a9b0c2/monitor",
+    "status": 200
+  },
+  {
+    "role": "unauthorized",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "unauthorized",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/quizzes/0801466e-d71e-4f13-b670-7a1db4a9b0c2/monitor",
+    "status": 200
+  },
+  {
+    "role": "unauthorized",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "unauthorized",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/quizzes/0801466e-d71e-4f13-b670-7a1db4a9b0c2/monitor",
+    "status": 200
+  },
+  {
+    "role": "unauthorized",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "unauthorized",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/quizzes/0801466e-d71e-4f13-b670-7a1db4a9b0c2/monitor",
+    "status": 200
+  },
+  {
+    "role": "unauthorized",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "unauthorized",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/quizzes/0801466e-d71e-4f13-b670-7a1db4a9b0c2/monitor",
+    "status": 200
+  },
+  {
+    "role": "unauthorized",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "unauthorized",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/quizzes/0801466e-d71e-4f13-b670-7a1db4a9b0c2/monitor",
+    "status": 200
+  },
+  {
+    "role": "unauthorized",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "active_late_entry",
+    "method": "POST",
+    "url": "http://localhost:8000/api/v1/quizzes/0801466e-d71e-4f13-b670-7a1db4a9b0c2/attempts",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/attempts/efd785c7-dbaf-4844-bfcb-ad168f11ed43",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/attempts/efd785c7-dbaf-4844-bfcb-ad168f11ed43/result",
+    "status": 200
+  },
+  {
+    "role": "unauthorized",
+    "phase": "autosave_resume_refresh",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "autosave_resume_refresh",
+    "method": "PUT",
+    "url": "http://localhost:8000/api/v1/attempts/efd785c7-dbaf-4844-bfcb-ad168f11ed43/answers/2b787279-4a68-4ae0-8f88-09d38f0f7802",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "teacher_login",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/me",
+    "status": 401
+  },
+  {
+    "role": "teacher",
+    "phase": "teacher_login",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/me",
+    "status": 401
+  },
+  {
+    "role": "teacher",
+    "phase": "teacher_login",
+    "method": "POST",
+    "url": "http://localhost:8000/api/v1/auth/login",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "student_login",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/academics/classes",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "student_login",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/quizzes",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "student_login",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/academics/context",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "student_login",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/academics/subjects",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "student_login",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/academics/management",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "student_login",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/me",
+    "status": 401
+  },
+  {
+    "role": "student",
+    "phase": "student_login",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/me",
+    "status": 401
+  },
+  {
+    "role": "student",
+    "phase": "student_login",
+    "method": "POST",
+    "url": "http://localhost:8000/api/v1/auth/login",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "student_login",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "question_review_and_publication",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/me",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "question_review_and_publication",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/me",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "question_review_and_publication",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/quizzes/bb59e734-60fb-4db9-8e1e-8cbf32a1296e",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "question_review_and_publication",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/ai/quizzes/bb59e734-60fb-4db9-8e1e-8cbf32a1296e/jobs",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "question_review_and_publication",
+    "method": "PUT",
+    "url": "http://localhost:8000/api/v1/quizzes/bb59e734-60fb-4db9-8e1e-8cbf32a1296e/questions/788faa6a-9864-41f2-9903-46e6ce37d911",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "question_review_and_publication",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/quizzes/bb59e734-60fb-4db9-8e1e-8cbf32a1296e",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "question_review_and_publication",
+    "method": "POST",
+    "url": "http://localhost:8000/api/v1/quizzes/bb59e734-60fb-4db9-8e1e-8cbf32a1296e/publish",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "automatic_quiz_discovery",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/quizzes/bb59e734-60fb-4db9-8e1e-8cbf32a1296e",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "automatic_quiz_discovery",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/ai/quizzes/bb59e734-60fb-4db9-8e1e-8cbf32a1296e/jobs",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "automatic_quiz_discovery",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/quizzes/bb59e734-60fb-4db9-8e1e-8cbf32a1296e/monitor",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "automatic_quiz_discovery",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "unauthorized",
+    "phase": "unauthorized_classroom",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/me",
+    "status": 401
+  },
+  {
+    "role": "unauthorized",
+    "phase": "unauthorized_classroom",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/me",
+    "status": 401
+  },
+  {
+    "role": "unauthorized",
+    "phase": "unauthorized_classroom",
+    "method": "POST",
+    "url": "http://localhost:8000/api/v1/auth/login",
+    "status": 200
+  },
+  {
+    "role": "unauthorized",
+    "phase": "unauthorized_classroom",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/quizzes/bb59e734-60fb-4db9-8e1e-8cbf32a1296e/monitor",
+    "status": 200
+  },
+  {
+    "role": "unauthorized",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "unauthorized",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/quizzes/bb59e734-60fb-4db9-8e1e-8cbf32a1296e/monitor",
+    "status": 200
+  },
+  {
+    "role": "unauthorized",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "unauthorized",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/quizzes/bb59e734-60fb-4db9-8e1e-8cbf32a1296e/monitor",
+    "status": 200
+  },
+  {
+    "role": "unauthorized",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "unauthorized",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/quizzes/bb59e734-60fb-4db9-8e1e-8cbf32a1296e/monitor",
+    "status": 200
+  },
+  {
+    "role": "unauthorized",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "unauthorized",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/quizzes/bb59e734-60fb-4db9-8e1e-8cbf32a1296e/monitor",
+    "status": 200
+  },
+  {
+    "role": "unauthorized",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "unauthorized",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/quizzes/bb59e734-60fb-4db9-8e1e-8cbf32a1296e/monitor",
+    "status": 200
+  },
+  {
+    "role": "unauthorized",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "unauthorized",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/quizzes/bb59e734-60fb-4db9-8e1e-8cbf32a1296e/monitor",
+    "status": 200
+  },
+  {
+    "role": "unauthorized",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "unauthorized",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/quizzes/bb59e734-60fb-4db9-8e1e-8cbf32a1296e/monitor",
+    "status": 200
+  },
+  {
+    "role": "unauthorized",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "active_late_entry",
+    "method": "POST",
+    "url": "http://localhost:8000/api/v1/quizzes/bb59e734-60fb-4db9-8e1e-8cbf32a1296e/attempts",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/attempts/26ede542-83d9-4a38-9ff6-558a63b9243e",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/attempts/26ede542-83d9-4a38-9ff6-558a63b9243e/result",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "autosave_resume_refresh",
+    "method": "PUT",
+    "url": "http://localhost:8000/api/v1/attempts/26ede542-83d9-4a38-9ff6-558a63b9243e/answers/788faa6a-9864-41f2-9903-46e6ce37d911",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "teacher_login",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/me",
+    "status": 401
+  },
+  {
+    "role": "teacher",
+    "phase": "teacher_login",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/me",
+    "status": 401
+  },
+  {
+    "role": "teacher",
+    "phase": "teacher_login",
+    "method": "POST",
+    "url": "http://localhost:8000/api/v1/auth/login",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "student_login",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/academics/classes",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "student_login",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/academics/context",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "student_login",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/academics/subjects",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "student_login",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/quizzes",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "student_login",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/academics/management",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "student_login",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/me",
+    "status": 401
+  },
+  {
+    "role": "student",
+    "phase": "student_login",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/me",
+    "status": 401
+  },
+  {
+    "role": "student",
+    "phase": "student_login",
+    "method": "POST",
+    "url": "http://localhost:8000/api/v1/auth/login",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "student_login",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "question_review_and_publication",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/me",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "question_review_and_publication",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/me",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "question_review_and_publication",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/quizzes/a468fb11-fa0f-40c3-9363-741e807276ca",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "question_review_and_publication",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/ai/quizzes/a468fb11-fa0f-40c3-9363-741e807276ca/jobs",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "question_review_and_publication",
+    "method": "PUT",
+    "url": "http://localhost:8000/api/v1/quizzes/a468fb11-fa0f-40c3-9363-741e807276ca/questions/7909da09-8a01-4811-b377-dfa624fbfec0",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "question_review_and_publication",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/quizzes/a468fb11-fa0f-40c3-9363-741e807276ca",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "question_review_and_publication",
+    "method": "POST",
+    "url": "http://localhost:8000/api/v1/quizzes/a468fb11-fa0f-40c3-9363-741e807276ca/publish",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "automatic_quiz_discovery",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/quizzes/a468fb11-fa0f-40c3-9363-741e807276ca",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "automatic_quiz_discovery",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/ai/quizzes/a468fb11-fa0f-40c3-9363-741e807276ca/jobs",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "automatic_quiz_discovery",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/quizzes/a468fb11-fa0f-40c3-9363-741e807276ca/monitor",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "automatic_quiz_discovery",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "unauthorized",
+    "phase": "unauthorized_classroom",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/me",
+    "status": 401
+  },
+  {
+    "role": "unauthorized",
+    "phase": "unauthorized_classroom",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/me",
+    "status": 401
+  },
+  {
+    "role": "unauthorized",
+    "phase": "unauthorized_classroom",
+    "method": "POST",
+    "url": "http://localhost:8000/api/v1/auth/login",
+    "status": 200
+  },
+  {
+    "role": "unauthorized",
+    "phase": "unauthorized_classroom",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/quizzes/a468fb11-fa0f-40c3-9363-741e807276ca/monitor",
+    "status": 200
+  },
+  {
+    "role": "unauthorized",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "unauthorized",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/quizzes/a468fb11-fa0f-40c3-9363-741e807276ca/monitor",
+    "status": 200
+  },
+  {
+    "role": "unauthorized",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "unauthorized",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/quizzes/a468fb11-fa0f-40c3-9363-741e807276ca/monitor",
+    "status": 200
+  },
+  {
+    "role": "unauthorized",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "unauthorized",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/quizzes/a468fb11-fa0f-40c3-9363-741e807276ca/monitor",
+    "status": 200
+  },
+  {
+    "role": "unauthorized",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "unauthorized",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/quizzes/a468fb11-fa0f-40c3-9363-741e807276ca/monitor",
+    "status": 200
+  },
+  {
+    "role": "unauthorized",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "unauthorized",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/quizzes/a468fb11-fa0f-40c3-9363-741e807276ca/monitor",
+    "status": 200
+  },
+  {
+    "role": "unauthorized",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "unauthorized",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/quizzes/a468fb11-fa0f-40c3-9363-741e807276ca/monitor",
+    "status": 200
+  },
+  {
+    "role": "unauthorized",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "unauthorized",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/quizzes/a468fb11-fa0f-40c3-9363-741e807276ca/monitor",
+    "status": 200
+  },
+  {
+    "role": "unauthorized",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "unauthorized",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "active_late_entry",
+    "method": "POST",
+    "url": "http://localhost:8000/api/v1/quizzes/a468fb11-fa0f-40c3-9363-741e807276ca/attempts",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/attempts/1aea4a03-f577-4e55-8188-39134b85b76a",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/attempts/1aea4a03-f577-4e55-8188-39134b85b76a/result",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "active_late_entry",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/quizzes/a468fb11-fa0f-40c3-9363-741e807276ca/monitor",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "autosave_resume_refresh",
+    "method": "PUT",
+    "url": "http://localhost:8000/api/v1/attempts/1aea4a03-f577-4e55-8188-39134b85b76a/answers/7909da09-8a01-4811-b377-dfa624fbfec0",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "autosave_resume_refresh",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/me",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "autosave_resume_refresh",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/me",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "autosave_resume_refresh",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/attempts/1aea4a03-f577-4e55-8188-39134b85b76a",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "autosave_resume_refresh",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/attempts/1aea4a03-f577-4e55-8188-39134b85b76a/result",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "submission",
+    "method": "POST",
+    "url": "http://localhost:8000/api/v1/attempts/1aea4a03-f577-4e55-8188-39134b85b76a/submit",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "submission",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/attempts/1aea4a03-f577-4e55-8188-39134b85b76a",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "submission",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/attempts/1aea4a03-f577-4e55-8188-39134b85b76a/result",
+    "status": 200
+  },
+  {
+    "role": "unauthorized",
+    "phase": "normal_finalization",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "normal_finalization",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/attempts/1aea4a03-f577-4e55-8188-39134b85b76a/result",
+    "status": 200
+  },
+  {
+    "role": "unauthorized",
+    "phase": "normal_finalization",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "normal_finalization",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/quizzes/a468fb11-fa0f-40c3-9363-741e807276ca/monitor",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "normal_finalization",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/attempts/1aea4a03-f577-4e55-8188-39134b85b76a/result",
+    "status": 200
+  },
+  {
+    "role": "unauthorized",
+    "phase": "normal_finalization",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "normal_finalization",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/attempts/1aea4a03-f577-4e55-8188-39134b85b76a/result",
+    "status": 200
+  },
+  {
+    "role": "unauthorized",
+    "phase": "normal_finalization",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "normal_finalization",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/quizzes/a468fb11-fa0f-40c3-9363-741e807276ca/monitor",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "normal_finalization",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/attempts/1aea4a03-f577-4e55-8188-39134b85b76a/result",
+    "status": 200
+  },
+  {
+    "role": "unauthorized",
+    "phase": "normal_finalization",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "normal_finalization",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/attempts/1aea4a03-f577-4e55-8188-39134b85b76a/result",
+    "status": 200
+  },
+  {
+    "role": "unauthorized",
+    "phase": "normal_finalization",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "normal_finalization",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/quizzes/a468fb11-fa0f-40c3-9363-741e807276ca/monitor",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "normal_finalization",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/attempts/1aea4a03-f577-4e55-8188-39134b85b76a/result",
+    "status": 200
+  },
+  {
+    "role": "unauthorized",
+    "phase": "normal_finalization",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "normal_finalization",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/attempts/1aea4a03-f577-4e55-8188-39134b85b76a/result",
+    "status": 200
+  },
+  {
+    "role": "unauthorized",
+    "phase": "normal_finalization",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "normal_finalization",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/quizzes/a468fb11-fa0f-40c3-9363-741e807276ca/monitor",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "normal_finalization",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/attempts/1aea4a03-f577-4e55-8188-39134b85b76a/result",
+    "status": 200
+  },
+  {
+    "role": "unauthorized",
+    "phase": "normal_finalization",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "normal_finalization",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/attempts/1aea4a03-f577-4e55-8188-39134b85b76a/result",
+    "status": 200
+  },
+  {
+    "role": "unauthorized",
+    "phase": "normal_finalization",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "normal_finalization",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/quizzes/a468fb11-fa0f-40c3-9363-741e807276ca/monitor",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "normal_finalization",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/attempts/1aea4a03-f577-4e55-8188-39134b85b76a/result",
+    "status": 200
+  },
+  {
+    "role": "unauthorized",
+    "phase": "normal_finalization",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "normal_finalization",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/attempts/1aea4a03-f577-4e55-8188-39134b85b76a/result",
+    "status": 200
+  },
+  {
+    "role": "unauthorized",
+    "phase": "normal_finalization",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "normal_finalization",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/quizzes/a468fb11-fa0f-40c3-9363-741e807276ca/monitor",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "normal_finalization",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/attempts/1aea4a03-f577-4e55-8188-39134b85b76a/result",
+    "status": 200
+  },
+  {
+    "role": "unauthorized",
+    "phase": "normal_finalization",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "normal_finalization",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/attempts/1aea4a03-f577-4e55-8188-39134b85b76a/result",
+    "status": 200
+  },
+  {
+    "role": "unauthorized",
+    "phase": "normal_finalization",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "normal_finalization",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/quizzes/a468fb11-fa0f-40c3-9363-741e807276ca/monitor",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "normal_finalization",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/attempts/1aea4a03-f577-4e55-8188-39134b85b76a/result",
+    "status": 200
+  },
+  {
+    "role": "unauthorized",
+    "phase": "normal_finalization",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "normal_finalization",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/attempts/1aea4a03-f577-4e55-8188-39134b85b76a/result",
+    "status": 200
+  },
+  {
+    "role": "unauthorized",
+    "phase": "normal_finalization",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "normal_finalization",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/quizzes/a468fb11-fa0f-40c3-9363-741e807276ca/monitor",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "normal_finalization",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/attempts/1aea4a03-f577-4e55-8188-39134b85b76a/result",
+    "status": 200
+  },
+  {
+    "role": "unauthorized",
+    "phase": "normal_finalization",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "normal_finalization",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/attempts/1aea4a03-f577-4e55-8188-39134b85b76a/result",
+    "status": 200
+  },
+  {
+    "role": "unauthorized",
+    "phase": "normal_finalization",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "normal_finalization",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/quizzes/a468fb11-fa0f-40c3-9363-741e807276ca/monitor",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "normal_finalization",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/attempts/1aea4a03-f577-4e55-8188-39134b85b76a/result",
+    "status": 200
+  },
+  {
+    "role": "unauthorized",
+    "phase": "normal_finalization",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "normal_finalization",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/attempts/1aea4a03-f577-4e55-8188-39134b85b76a/result",
+    "status": 200
+  },
+  {
+    "role": "unauthorized",
+    "phase": "normal_finalization",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "normal_finalization",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/quizzes/a468fb11-fa0f-40c3-9363-741e807276ca/monitor",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "normal_finalization",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/attempts/1aea4a03-f577-4e55-8188-39134b85b76a/result",
+    "status": 200
+  },
+  {
+    "role": "unauthorized",
+    "phase": "normal_finalization",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "normal_finalization",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/attempts/1aea4a03-f577-4e55-8188-39134b85b76a/result",
+    "status": 200
+  },
+  {
+    "role": "unauthorized",
+    "phase": "normal_finalization",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "normal_finalization",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/quizzes/a468fb11-fa0f-40c3-9363-741e807276ca/monitor",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "normal_finalization",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/attempts/1aea4a03-f577-4e55-8188-39134b85b76a/result",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "history",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/me",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "history",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/me",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "history",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "history",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/academics/classes",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "history",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/academics/subjects",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "history",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/results/summary?",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "history",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/academics/context",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "history",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/results?&sort=date&offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "unauthorized",
+    "phase": "history",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "history",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/me",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "history",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/me",
+    "status": 200
+  },
+  {
+    "role": "student",
+    "phase": "history",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "teacher_monitor",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/me",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "teacher_monitor",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/me",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "teacher_monitor",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/ai/quizzes/a468fb11-fa0f-40c3-9363-741e807276ca/jobs",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "teacher_monitor",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/quizzes/a468fb11-fa0f-40c3-9363-741e807276ca",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "teacher_monitor",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/quizzes/a468fb11-fa0f-40c3-9363-741e807276ca/report",
+    "status": 200
+  },
+  {
+    "role": "teacher",
+    "phase": "teacher_monitor",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/quizzes/a468fb11-fa0f-40c3-9363-741e807276ca/monitor",
+    "status": 200
+  },
+  {
+    "phase": "firefox_final_readonly",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/me",
+    "status": 401,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "firefox_final_readonly",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/me",
+    "status": 401,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "firefox_final_readonly",
+    "method": "OPTIONS",
+    "url": "http://localhost:8000/api/v1/auth/login",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "firefox_final_readonly",
+    "method": "POST",
+    "url": "http://localhost:8000/api/v1/auth/login",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "firefox_final_readonly",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/workspace?offset=0&limit=100",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "firefox_final_readonly",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/me",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "firefox_final_readonly",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/me",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "firefox_final_readonly",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/academics/context",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "firefox_final_readonly",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/academics/subjects",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "firefox_final_readonly",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/academics/classes",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "firefox_final_readonly",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/results?&sort=date&offset=0&limit=100",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "firefox_final_readonly",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/results/summary?",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  }
+]

@@ -1,0 +1,23 @@
+import json,time
+from playwright.sync_api import sync_playwright
+from helpers import ROOT,state,save,login,get,post,headers
+s=state();out=ROOT/'docs/verification/v2-phase11';out.mkdir(parents=True,exist_ok=True)
+with sync_playwright() as p:
+ b=p.chromium.launch();hc=b.new_context();t=hc.new_page();login(t,s['teachers']['history']);t.on('dialog',lambda d:d.accept());t.goto('http://localhost:5173/sessions/'+s['firefox_scheduled_session_id']);t.get_by_role('button',name='Reschedule',exact=True).click();d=t.get_by_role('dialog',name='Reschedule unopened assessment');d.get_by_label('Start immediately',exact=True).check();d.get_by_label('Duration (minutes)',exact=True).fill('2');d.get_by_role('button',name='Confirm new schedule',exact=True).click();d.wait_for(state='hidden');active=get(t,'/sessions/'+s['firefox_scheduled_session_id']);assert active['status']=='active'
+ contexts=[];attempts=[]
+ for who in ['first','second']:
+  c=b.new_context();contexts.append(c);student=c.new_page();login(student,s['students'][who]);student.goto('http://localhost:5173/quizzes');card=student.locator('[data-session-id="'+active['id']+'"];') if False else student.locator('[data-session-id="'+active['id']+'"]');card.get_by_role('button',name='Start Quiz',exact=True).click();student.wait_for_url('**/attempts/*');identifier=student.url.rsplit('/',1)[-1];attempt=get(student,'/attempts/'+identifier);assert attempt['deadline_at']==active['closes_at'];attempts.append((student,c,attempt));student.get_by_role('radio').nth(0).check();student.get_by_text('1 of 3 answers saved',exact=True).wait_for()
+  if who=='first':student.wait_for_timeout(5000)
+ assert attempts[1][2]['started_at']>attempts[0][2]['started_at']
+ student,c,a=attempts[0];qid=a['questions'][0]['id'];response=student.request.put('http://localhost:8000/api/v1/attempts/'+a['id']+'/answers/'+qid,headers=headers(c),data={'option_id':'B','expected_revision':0});assert response.status==409
+ t.get_by_role('button',name='Extend deadline',exact=True).click();d=t.get_by_role('dialog',name='Extend shared deadline');d.get_by_label('Additional minutes',exact=True).fill('1');d.get_by_role('button',name='Confirm deadline extension',exact=True).click();d.wait_for(state='hidden');extended=get(t,'/sessions/'+active['id']);assert extended['closes_at']>active['closes_at']
+ for student,c,a in attempts:assert get(student,'/attempts/'+a['id'])['deadline_at']==extended['closes_at']
+ t.get_by_role('button',name='Close assessment now',exact=True).click();t.get_by_role('button',name='Reopen assessment',exact=True).wait_for()
+ for student,c,a in attempts:
+  result=get(student,'/attempts/'+a['id']+'/result');assert result['status']=='released' and result['grade']['correct_count']==1
+  response=student.request.put('http://localhost:8000/api/v1/attempts/'+a['id']+'/answers/'+qid,headers=headers(c),data={'option_id':'B','expected_revision':1});assert response.status==409
+ # Resolve and restore a never-started missing entry through the gradebook dialog.
+ t.goto('http://localhost:5173/gradebook?session_id='+s['retake_session_id']+'&student_id='+s['students']['second']['id']);t.get_by_role('button',name='missing',exact=True).click();d=t.get_by_role('dialog',name='Record a grade correction');d.get_by_label('Correction action',exact=True).select_option('excused');d.get_by_label('Reason (required)',exact=True).fill('Development verification: excused absence');d.get_by_role('button',name='Record correction',exact=True).click();d.wait_for(state='hidden');t.get_by_role('button',name='Excused *',exact=True).wait_for()
+ t.get_by_role('button',name='Excused *',exact=True).click();d=t.get_by_role('dialog',name='Record a grade correction');d.get_by_label('Correction action',exact=True).select_option('restore');d.get_by_label('Reason (required)',exact=True).fill('Development verification: restore unresolved missing without zero');d.get_by_role('button',name='Record correction',exact=True).click();d.wait_for(state='hidden');t.get_by_role('button',name='missing *',exact=True).wait_for();entries=get(t,'/gradebook?session_id='+s['retake_session_id']+'&student_id='+s['students']['second']['id'])['entries'];assert entries[0]['grade'] is None and entries[0]['status']=='missing' and len(entries[0]['correction_history'])==2
+ b.close()
+checks={k:'PASS' for k in ['reschedule_future_to_authoritative_immediate','late_entry_shared_deadline','concurrent_stale_revision_rejected','controlled_extension_updates_all_unfinished_attempts','early_closure_blocks_answers_and_finalizes_saved_work','excusal_and_restore_append_history_without_zero']};(out/'scheduling-results.json').write_text(json.dumps(checks,indent=2)+'\n');print(json.dumps(checks))

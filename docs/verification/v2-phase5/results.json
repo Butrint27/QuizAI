@@ -1,0 +1,34 @@
+{
+  "checks": {
+    "manual_questions_website_create_review_approval": "PASS",
+    "classroom_publication_summary_and_authoritative_schedule": "PASS",
+    "independent_session_published_for_A1": "PASS"
+  },
+  "session": {
+    "id": "fbf6c543-5fc3-4e3e-855b-d41cd26ab8ff",
+    "quiz_id": "e96b283a-bdc8-4f8b-8216-010ea2cdba8e",
+    "title": "QuizAI V2 Dev 445f8c0c \u2014 World War II",
+    "assessment_type": "quiz",
+    "question_count": 3,
+    "max_points": "3.00",
+    "opens_at": "2026-12-04T21:38:54.207545+00:00",
+    "closes_at": "2026-12-04T22:38:54.207545+00:00",
+    "status": "active",
+    "server_now": "2026-12-04T21:38:54.300022+00:00",
+    "source_session_id": null,
+    "counts_for_credit": true,
+    "timezone": "Europe/Pristina",
+    "configured_duration_minutes": 60,
+    "classroom_id": "db7bafb6-00e1-45be-acf2-be56a9ec336c",
+    "classroom_name": "A1",
+    "grade_level": 10,
+    "academic_year_id": "23737d76-9a34-4788-8330-0bdfdfc04b6f",
+    "academic_year": "QuizAI V2 Dev 445f8c0c 2026\u20132027",
+    "semester_id": "4dd6742b-98a1-4862-bac2-ebc03e885bc7",
+    "semester_number": 1,
+    "subject_id": "19a61000-429f-41cc-8625-9b3922f42227",
+    "subject_name": "History",
+    "teacher_name": "QuizAI V2 Dev history 445f8c0c",
+    "teacher_id": "c38a3d9e-567a-4a44-9fbd-a3e50cf6a574"
+  }
+}

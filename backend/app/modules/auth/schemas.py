@@ -5,45 +5,74 @@ from pydantic import (
     ConfigDict,
     EmailStr,
     Field,
+    SecretStr,
     field_validator,
     model_validator,
 )
 
 
-class LoginInput(BaseModel):
-    model_config = ConfigDict(extra="forbid", hide_input_in_errors=True)
+class Input(BaseModel):
+    model_config = ConfigDict(
+        extra="forbid", str_strip_whitespace=True, hide_input_in_errors=True
+    )
+
+
+class Login(Input):
     email: EmailStr
-    password: str = Field(min_length=1, max_length=128)
+    password: SecretStr
 
     @field_validator("email")
     @classmethod
-    def normalize_email(cls, value: str) -> str:
-        return str(value).strip().lower()
+    def normalize(cls, value):
+        return str(value).lower()
 
 
-class RegisterInput(LoginInput):
+class Registration(Login):
     first_name: str = Field(min_length=1, max_length=100)
     last_name: str = Field(min_length=1, max_length=100)
-    password: str = Field(min_length=12, max_length=128)
-    password_confirmation: str = Field(min_length=12, max_length=128)
-    class_id: UUID
-
-    @field_validator("first_name", "last_name")
-    @classmethod
-    def names(cls, value):
-        if not value.strip():
-            raise ValueError("Name must not be blank.")
-        return value.strip()
+    password_confirmation: SecretStr
 
     @model_validator(mode="after")
-    def validate_registration(self):
-        if self.email.rsplit("@", 1)[1] != "gmail.com":
-            raise ValueError(
-                "Student registration requires a Gmail address; this does not verify email ownership."
-            )
-        if self.password != self.password_confirmation:
-            raise ValueError("Passwords do not match.")
+    def passwords(self):
+        raw = self.password.get_secret_value()
+        if len(raw) < 12 or len(raw) > 128:
+            raise ValueError("Use a password with 12–128 characters.")
+        if raw != self.password_confirmation.get_secret_value():
+            raise ValueError("Passwords must match.")
         return self
+
+
+class TeacherRegistration(Registration):
+    school_access_code: SecretStr
+
+
+class StudentRegistration(Registration):
+    classroom_id: UUID
+
+
+class Profile(Input):
+    first_name: str = Field(min_length=1, max_length=100)
+    last_name: str = Field(min_length=1, max_length=100)
+
+
+class Password(Input):
+    current_password: SecretStr
+    new_password: SecretStr
+    password_confirmation: SecretStr
+
+    @model_validator(mode="after")
+    def validate_new(self):
+        raw = self.new_password.get_secret_value()
+        if (
+            not 12 <= len(raw) <= 128
+            or raw != self.password_confirmation.get_secret_value()
+        ):
+            raise ValueError("Use matching new passwords with 12–128 characters.")
+        return self
+
+
+class Deactivate(Input):
+    password: SecretStr
 
 
 class UserOutput(BaseModel):
@@ -51,24 +80,5 @@ class UserOutput(BaseModel):
     id: UUID
     first_name: str
     last_name: str
-    email: str
+    email: EmailStr
     role: str
-
-
-class ProfileInput(BaseModel):
-    model_config = ConfigDict(extra="forbid", str_strip_whitespace=True)
-    first_name: str = Field(min_length=1, max_length=100)
-    last_name: str = Field(min_length=1, max_length=100)
-
-
-class PasswordInput(BaseModel):
-    model_config = ConfigDict(extra="forbid", hide_input_in_errors=True)
-    current_password: str = Field(min_length=1, max_length=128)
-    new_password: str = Field(min_length=12, max_length=128)
-    password_confirmation: str = Field(max_length=128)
-
-    @model_validator(mode="after")
-    def passwords_match(self):
-        if self.new_password != self.password_confirmation:
-            raise ValueError("Passwords do not match.")
-        return self

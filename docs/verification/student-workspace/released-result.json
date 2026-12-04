@@ -1,0 +1,18 @@
+{
+  "status": "released",
+  "correct_count": 1,
+  "incorrect_count": 0,
+  "unanswered_count": 0,
+  "total_questions": 1,
+  "accuracy": "100.00",
+  "earned_points": "10.00",
+  "max_points": "10.00",
+  "feedback": [
+    {
+      "question_id": "7909da09-8a01-4811-b377-dfa624fbfec0",
+      "question": "Which country was the first to invade Poland on September 1, 1939, marking the start of World War II?",
+      "explanation": "Germany invaded Poland on September 1, 1939. The invasion led to the declaration of war by France and the United Kingdom on September 3.",
+      "correct_option_id": "aad4888d-5217-41c1-9839-52b0f0023c4a"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "approved_A1_distribution": "PASS",
+  "A2_and_pending_denied": "PASS",
+  "answer_keys_hidden_before_submission": "PASS",
+  "autosave_clear_refresh": "PASS",
+  "immediate_D_grade_while_other_student_continues": "PASS",
+  "teacher_live_grade_within_five_seconds": "PASS",
+  "cross_student_and_cross_teacher_result_denial": "PASS",
+  "duplicate_submission_idempotent": "PASS"
+}
