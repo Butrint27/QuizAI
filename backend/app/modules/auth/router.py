@@ -7,7 +7,7 @@ from sqlalchemy.orm import Session
 
 from app.api.dependencies import get_session
 from app.core.config import Settings
-from app.modules.academics.models import SchoolClass
+from app.modules.academics.models import AcademicYear, SchoolClass, TeachingAssignment
 from app.modules.auth import service
 from app.modules.auth.dependencies import current_user
 from app.modules.auth.schemas import (
@@ -26,12 +26,27 @@ router = APIRouter(prefix="/api/v1/auth", tags=["Authentication"])
 def registration_classes(session: Annotated[Session, Depends(get_session)]):
     classes = session.scalars(
         select(SchoolClass)
-        .where(SchoolClass.is_active.is_(True))
+        .join(AcademicYear)
+        .where(
+            SchoolClass.is_active.is_(True),
+            AcademicYear.is_active.is_(True),
+            select(TeachingAssignment.id)
+            .where(
+                TeachingAssignment.class_id == SchoolClass.id,
+                TeachingAssignment.is_active.is_(True),
+            )
+            .exists(),
+        )
         .order_by(SchoolClass.name)
         .limit(500)
     )
     return [
-        {"id": item.id, "name": item.name, "grade_level": item.grade_level}
+        {
+            "id": item.id,
+            "name": item.name,
+            "grade_level": item.grade_level,
+            "academic_year_name": item.academic_year.name,
+        }
         for item in classes
     ]
 

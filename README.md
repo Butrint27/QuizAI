@@ -4,6 +4,8 @@ Education meets artificial intelligence. A local educational assessment platform
 
 **Final scope: English question generation.** Albanian support is postponed to a future version. The architecture, frontend design, database and default `qwen3.5:2b` model are preserved. See the [final readiness review](docs/final-readiness.md) for newly executed unit results and the distinction from earlier live verification.
 
+**Current verification:** The 32-step fresh-teacher graphical workflow and existing fictional-teacher compatibility passed against the running services. The ownership migration is applied at `4b72c8d901ef`; 152 backend and 55 frontend tests, lint, type checking and build pass. See the [critical functional audit](docs/critical-functional-audit.md) for actual screenshots, runtime diagnosis and explicit live-coverage limits.
+
 ## Prerequisites and installation
 
 Use the existing PostgreSQL and Ollama installations. The user-created `quizai` database is the only persistent application database. Do not create another database or reset existing data. Python 3.13, a Node version compatible with Vite 8 and npm are required. Dependencies are already installed in this workspace; the following commands are for a fresh checkout.
@@ -29,45 +31,29 @@ python -m scripts.check_connections
 
 Initialization preserves existing configuration and a valid JWT secret, creates a secret securely if missing, authenticates to the existing database, rejects unexpected/unversioned tables, applies migrations transactionally and verifies revision/schema. It never creates databases, resets records or migrates during ordinary server startup. Its private configuration file uses mode 0600. Repeating initialization is safe. No `.env.example` or separate test database is used.
 
-Initial migration: `690b6da5543c`. Current head after adding revocable authentication sessions: `1f65f78845a9`. There are 20 application tables. See [physical schema](docs/database.md), [architecture](docs/architecture.md) and [API contracts](docs/api.md).
+Initial migration: `690b6da5543c`. Current head including academic ownership: `4b72c8d901ef` (parent `1f65f78845a9`). There are 20 application tables. See [physical schema](docs/database.md), [architecture](docs/architecture.md) and [API contracts](docs/api.md).
 
 ## Teacher account and academic setup
 
-Teacher creation is an explicit interactive local operation:
+Initial teacher provisioning remains an explicit local operation:
 
 ```bash
-cd backend
+cd /home/butrint/Documents/GitHub/QuizAI/backend
 source .venv/bin/activate
 python -m scripts.create_teacher
 ```
 
-Enter the teacher's actual identity and a password of 12–128 characters using the hidden password prompts. No default teacher/password exists. Public registration always creates students with pending enrollment.
+The command prompts for the identity and a hidden password; no default account/password is installed. After authentication, ordinary academic setup is graphical: open **Academic management**, then create/select an academic year, semester, class, subject and teaching assignment. The teacher association is the current authenticated teacher. Configure chapters/topics and class completion in Curriculum, then create/review/schedule an English assessment. Students register through the website, choose an eligible class with its year label, and await teacher approval.
 
-Create an academic configuration JSON file using your own academic data, with this shape:
-
-```json
-{
-  "academic_year": {"name": "2026–2027", "starts_on": "2026-09-01", "ends_on": "2027-06-30"},
-  "semester": {"name": "Semester 1", "starts_on": "2026-09-01", "ends_on": "2027-01-31"},
-  "classes": [{"name": "A1", "grade_level": 10}],
-  "subjects": ["History"],
-  "assignments": [{"teacher_email": "YOUR_TEACHER_EMAIL", "class_name": "A1", "subject_name": "History"}]
-}
-```
-
-The sample is a file-format illustration, not installed seed data. Replace values with your authorized records and the actual teacher email, then explicitly import:
-
-```bash
-python -m scripts.configure_academics --file /absolute/path/to/your-academic-configuration.json
-```
-
-The command inserts missing matching configuration, verifies existing values and rolls back the entire import on conflicts. It does not silently rewrite historical periods or create users. No fictional records are populated on startup or during ordinary tests. Periods/classes/subjects/teaching assignments currently use this controlled import; a general administrative editing UI is not implemented.
+**Schema status:** Ownership migration `4b72c8d901ef` is applied and drift checks pass. It adds ownership without claiming or deleting legacy records. The existing CLI academic importer remains for explicit legacy administration; ordinary teacher setup is graphical and has passed the real-browser acceptance in the [critical functional audit](docs/critical-functional-audit.md).
 
 ## Starting the application from fresh terminals
 
 Use the existing virtual environment and installed npm dependencies. PostgreSQL must already be available on localhost:5432 with the existing `quizai` database and migrations; Ollama must be available on localhost:11434 with the already installed `qwen3.5:2b`. Keep the existing private backend/.env and frontend/.env. No installation, initialization, migration, model download or secret regeneration is required for an ordinary start. If a previous QuizAI process already owns the port, stop it in its terminal first; do not terminate unrelated applications.
 
 Run each block in its own terminal. **Four processes are required for the complete workflow.** FastAPI does not embed either worker, and Vite only serves the frontend.
+
+**Stopping:** Press Ctrl+C in the terminal running the backend or frontend. Each command runs in the foreground and releases its port when shutdown finishes. No QuizAI auto-restart service is configured. Ctrl+C affects that terminal’s foreground process group; it cannot stop another copy launched in a different terminal. Do not use `&`, `nohup` or a service manager for these development commands. Workers have their own terminals and stop separately with Ctrl+C. Verification tooling must stop every API/Vite instance it starts before handing control back to you.
 
 Terminal 1 — mandatory FastAPI backend:
 
@@ -112,7 +98,7 @@ source .venv/bin/activate
 python -m scripts.create_teacher
 ```
 
-The approved command prompts for identity and a hidden password, creates a teacher and audit record, and rejects duplicate email addresses. Do not run it merely to start the app. Teaching assignments still require the approved academic import described above. Students use Register, a Gmail address and an available class; enrollment starts pending and requires teacher approval. Email ownership is not verified.
+The approved command prompts for identity and a hidden password, creates a teacher and audit record, and rejects duplicate email addresses. Do not run it merely to start the app. Ordinary teachers create their own teaching assignments through Academic management as described above. Students use Register, a Gmail address and an available class; enrollment starts pending and requires teacher approval. Email ownership is not verified.
 
 Stop each of the four foreground processes with **Ctrl+C** in its own terminal. Do not delete files, reset the database, stop PostgreSQL/Ollama, or disable their services. Saved records and batch checkpoints remain durable; an interrupted generation lease can be reclaimed after expiry when its worker restarts. An inference already running in Ollama may take its bounded interval to finish.
 
@@ -185,3 +171,7 @@ Evidence is in docs/verification/workflow-report.json and browser-report.json. s
 - **Expired session:** sign in again and reopen the existing attempt. Saved answers and the original deadline remain authoritative.
 
 Approved Qwen3 follow-up: the candidate was installed alongside qwen3.5:2b after explicit approval. Its preload was 8.956 s and its exact-schema English smoke passed in 34.023 s. The Albanian smoke was structurally valid in 60.359 s but failed educational review (incoherent content and copied instructions). No generated diagnostic question was persisted, no default model was changed, and Albanian support is postponed to a future version. See [the runtime report](docs/runtime-investigation.md#approved-qwen3-follow-up).
+
+Start only one API on port 8000. The earlier transient `quizai-api.service` was stopped; this scheduling update does not create or enable a replacement service. If Uvicorn reports address already in use, inspect the existing listener before starting a duplicate.
+
+Assessment publishing supports **Start immediately** (server-timed) and **Schedule for later**, with minute-only 24-hour controls, preset/custom duration and a calculated closing time. Scheduling uses the clearly displayed browser timezone; other school pages continue displaying Europe/Belgrade. See [scheduling verification](docs/scheduling.md).

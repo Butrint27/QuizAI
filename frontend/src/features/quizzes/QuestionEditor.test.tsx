@@ -95,3 +95,32 @@ it("submits a teacher-selected curriculum pair for an editable draft", async () 
   );
   unmount();
 });
+
+it("keeps long answer options editable as multiline text without changing the saved payload", async () => {
+  const onSave = vi.fn();
+  const text =
+    "A long educational answer about diplomatic decisions and military alliances. ".repeat(
+      8,
+    );
+  render(
+    <QuestionEditor
+      question={{
+        ...question,
+        options: question.options.map((o, i) => (i === 0 ? { ...o, text } : o)),
+      }}
+      locked={false}
+      busy={false}
+      onSave={onSave}
+      onRegenerate={vi.fn()}
+      onDelete={vi.fn()}
+      onMove={vi.fn()}
+    />,
+  );
+  const option = screen.getByLabelText("Option A");
+  expect(option.tagName).toBe("TEXTAREA");
+  expect((option as HTMLTextAreaElement).value).toBe(text);
+  await userEvent
+    .setup()
+    .click(screen.getByRole("button", { name: "Save question" }));
+  expect(onSave.mock.calls[0][0].options[0]).toBe(text);
+});

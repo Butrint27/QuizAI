@@ -1,4 +1,4 @@
-from datetime import UTC, datetime
+from datetime import UTC, datetime, timedelta
 from uuid import uuid4
 
 from fastapi import HTTPException
@@ -103,8 +103,6 @@ def create_quiz(session, user_id, payload):
 
 def publish(session, user_id, quiz_id, payload):
     quiz = owned_quiz(session, user_id, quiz_id, editable=True)
-    if payload.opens_at <= datetime.now(UTC):
-        raise HTTPException(422, "Schedule opening in the future.")
     questions = session.scalars(
         select(Question)
         .where(Question.quiz_id == quiz.id)
@@ -120,9 +118,17 @@ def publish(session, user_id, quiz_id, payload):
             409,
             "Approve the requested number of questions, each with four options and one correct answer.",
         )
-    quiz.opens_at = payload.opens_at
-    quiz.closes_at = payload.closes_at
-    quiz.published_at = datetime.now(UTC)
+    now = datetime.now(UTC)
+    opening = now if payload.schedule_mode == "immediate" else payload.opens_at
+    if payload.schedule_mode != "immediate" and opening <= now:
+        raise HTTPException(422, "Schedule opening in the future.")
+    quiz.opens_at = opening
+    quiz.closes_at = (
+        opening + timedelta(minutes=payload.duration_minutes)
+        if payload.duration_minutes is not None
+        else payload.closes_at
+    )
+    quiz.published_at = now
     quiz.status = "scheduled"
     session.add(
         AuditLog(

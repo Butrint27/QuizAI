@@ -599,3 +599,7 @@ Additional indexes:
 
 - `CREATE INDEX ix_student_answers_option ON student_answers (selected_option_id)`
 - `CREATE INDEX ix_student_answers_question ON student_answers (question_id)`
+
+## Applied teacher-ownership migration
+
+The third revision, 4b72c8d901ef (parent 1f65f78845a9), adds nullable creator ownership to academic_years/semesters/classes/subjects and per-creator year/subject name uniqueness while retaining legacy NULL-owner uniqueness. It was applied during the critical corrective audit; `alembic current` reports this revision at head and `alembic check` reports no drift. No existing rows are claimed, backfilled or deleted; the registry remains 20 tables. [Exact SQL](verification/teacher-functional/ownership-migration.sql), [rationale and acceptance status](teacher-functional-audit.md).

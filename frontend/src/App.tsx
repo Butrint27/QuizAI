@@ -10,6 +10,7 @@ import { AuthPage } from "./features/auth/AuthPage";
 import { DashboardPage } from "./features/dashboard/DashboardPage";
 import { AcademicsPage } from "./features/academics/AcademicsPage";
 import { CurriculumPage } from "./features/curriculum/CurriculumPage";
+import { QuizListPage } from "./features/quizzes/QuizListPage";
 import { CreateQuizPage } from "./features/quizzes/CreateQuizPage";
 import { ReviewQuizPage } from "./features/quizzes/ReviewQuizPage";
 import { AttemptPage } from "./features/attempts/AttemptPage";
@@ -18,7 +19,6 @@ const ResultsPage = lazy(() =>
     default: m.ResultsPage,
   })),
 );
-import { SystemPage } from "./features/system/SystemPage";
 const client = new QueryClient({
   defaultOptions: { queries: { retry: 1, refetchOnWindowFocus: true } },
 });
@@ -39,11 +39,10 @@ export default function App() {
             <Routes>
               <Route path="/login" element={<AuthPage />} />
               <Route path="/register" element={<AuthPage registering />} />
-              <Route path="/system" element={<SystemPage />} />
               <Route element={<Workspace />}>
                 <Route path="/dashboard" element={<DashboardPage />} />
                 <Route
-                  path="/academics"
+                  path="/academics/:section?"
                   element={
                     <TeacherOnly>
                       <AcademicsPage />
@@ -55,6 +54,22 @@ export default function App() {
                   element={
                     <TeacherOnly>
                       <CurriculumPage />
+                    </TeacherOnly>
+                  }
+                />
+                <Route
+                  path="/quizzes"
+                  element={
+                    <TeacherOnly>
+                      <QuizListPage />
+                    </TeacherOnly>
+                  }
+                />
+                <Route
+                  path="/assessments/live"
+                  element={
+                    <TeacherOnly>
+                      <QuizListPage live />
                     </TeacherOnly>
                   }
                 />

@@ -1,0 +1,99 @@
+[
+  {
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/academics/management",
+    "status": 200,
+    "shape": [
+      "years",
+      "semesters",
+      "classes",
+      "subjects",
+      "assignments",
+      "counts",
+      "setup"
+    ],
+    "error_body": null
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/academics/context",
+    "status": 200,
+    "shape": [
+      "assignments",
+      "enrollments"
+    ],
+    "error_body": null
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/academics/classes",
+    "status": 200,
+    "shape": "array",
+    "error_body": null
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/academics/subjects",
+    "status": 200,
+    "shape": "array",
+    "error_body": null
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/academics/periods",
+    "status": 200,
+    "shape": [
+      "years",
+      "semesters"
+    ],
+    "error_body": null
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/academics/students",
+    "status": 200,
+    "shape": [
+      "items",
+      "has_more"
+    ],
+    "error_body": null
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/quizzes",
+    "status": 200,
+    "shape": "array",
+    "error_body": null
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/results",
+    "status": 200,
+    "shape": "array",
+    "error_body": null
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/results/summary",
+    "status": 200,
+    "shape": [
+      "assessments",
+      "earned_points",
+      "max_points"
+    ],
+    "error_body": null
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/me",
+    "status": 200,
+    "shape": [
+      "id",
+      "first_name",
+      "last_name",
+      "email",
+      "role"
+    ],
+    "error_body": null
+  }
+]

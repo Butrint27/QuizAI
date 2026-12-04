@@ -131,17 +131,17 @@ export function AttemptPage() {
     );
   return (
     <>
+      <div className="assessment-timer-bar">
+        <div className="timer" role="timer" aria-label="Time remaining">
+          <Clock size={18} />
+          {remaining === null
+            ? "Synchronizing…"
+            : `${Math.floor(remaining / 60)}:${String(remaining % 60).padStart(2, "0")}`}
+        </div>
+      </div>
       <PageTitle
         title={a.title}
         description="Choose one answer per question. Each choice is saved to the server."
-        action={
-          <div className="timer" role="timer">
-            <Clock size={18} />
-            {remaining === null
-              ? "Synchronizing…"
-              : `${Math.floor(remaining / 60)}:${String(remaining % 60).padStart(2, "0")}`}
-          </div>
-        }
       />
       <ErrorMessage error={attempt.error || save.error || submit.error} />
       <div className="assessment-progress">

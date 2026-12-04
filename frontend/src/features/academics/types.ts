@@ -6,6 +6,8 @@ export type SchoolClass = {
 };
 export type Subject = { id: string; name: string };
 export type Assignment = {
+  academic_year_name?: string;
+  semester_name?: string;
   id: string;
   class_id: string;
   subject_id: string;

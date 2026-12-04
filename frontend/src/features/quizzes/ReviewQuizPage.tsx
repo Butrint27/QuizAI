@@ -1,3 +1,4 @@
+import { ScheduleForm } from "./ScheduleForm";
 import { GenerationProgress } from "./GenerationProgress";
 import type { GenerationJobStatus } from "./GenerationProgress";
 import { questionPayload } from "./payload";
@@ -156,7 +157,8 @@ export function ReviewQuizPage() {
       />
       {q.questions.length === 0 ? (
         <Empty>
-          No questions yet. Start the generation worker, then request questions.
+          No questions yet. Request English questions, then review and approve
+          them before scheduling.
         </Empty>
       ) : (
         q.questions.map((question) => (
@@ -191,46 +193,32 @@ export function ReviewQuizPage() {
         ))
       )}
       {!locked && (
-        <form
-          className="panel"
-          onSubmit={(e) => {
-            e.preventDefault();
-            const f = new FormData(e.currentTarget);
-            action.mutate({
-              path: `/quizzes/${id}/publish`,
-              body: {
-                opens_at: new Date(String(f.get("opens"))).toISOString(),
-                closes_at: new Date(String(f.get("closes"))).toISOString(),
-              },
-            });
-          }}
-        >
-          <h2>Review & schedule</h2>
-          <p className="muted">
-            Enter times in your browser timezone. Published questions and
-            schedules become immutable.
-          </p>
-          <div className="form-grid">
-            <label>
-              Opens at
-              <input name="opens" type="datetime-local" required />
-            </label>
-            <label>
-              Closes at
-              <input name="closes" type="datetime-local" required />
-            </label>
-          </div>
-          <button
-            className="primary"
-            disabled={
-              busy ||
-              q.questions.length !== q.question_count ||
-              q.questions.some((x) => !x.is_approved)
-            }
-          >
-            Publish assessment
-          </button>
-        </form>
+        <ScheduleForm
+          busy={busy}
+          prerequisites={[
+            ...(q.questions.some(
+              (question) =>
+                question.options.length !== 4 ||
+                question.options.filter((option) => option.is_correct)
+                  .length !== 1,
+            )
+              ? [
+                  "Each question needs four options and exactly one correct answer.",
+                ]
+              : []),
+            ...(q.questions.length !== q.question_count
+              ? [
+                  `Generate and review all ${q.question_count} requested questions before publishing.`,
+                ]
+              : []),
+            ...(q.questions.some((question) => !question.is_approved)
+              ? ["Approve every question before publishing."]
+              : []),
+          ]}
+          onPublish={(body) =>
+            action.mutate({ path: `/quizzes/${id}/publish`, body })
+          }
+        />
       )}
       {q.published_at && (
         <div className="panel">
@@ -261,7 +249,12 @@ export function ReviewQuizPage() {
             absent · {report.data.completion_rate}% completion
           </p>
           <p>Average accuracy {report.data.average_accuracy}%</p>
-          <div className="table-wrap">
+          <div
+            className="table-wrap"
+            role="region"
+            aria-label="Assessment rankings"
+            tabIndex={0}
+          >
             <table>
               <thead>
                 <tr>
@@ -309,7 +302,9 @@ export function ReviewQuizPage() {
               Reason
               <input name="reason" required maxLength={500} />
             </label>
-            <button disabled={busy}>Cancel assessment</button>
+            <button className="danger" disabled={busy}>
+              Cancel assessment
+            </button>
           </form>
         </details>
       )}

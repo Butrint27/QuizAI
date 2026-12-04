@@ -1,3 +1,5 @@
+import { GettingStarted } from "../academics/GettingStarted";
+import { useManagement } from "../academics/management";
 import { useState } from "react";
 import { formatDate } from "../../lib/dates";
 import { Link, useNavigate } from "react-router-dom";
@@ -19,6 +21,7 @@ export function DashboardPage() {
     teacher = user?.role === "teacher",
     navigate = useNavigate(),
     academics = useAcademics();
+  const management = useManagement(teacher);
   const quizzes = useQuery({
     queryKey: ["quizzes", user?.role],
     queryFn: () => request<Quiz[]>(teacher ? "/quizzes" : "/student/quizzes"),
@@ -50,20 +53,52 @@ export function DashboardPage() {
       <ErrorMessage
         error={quizzes.error || start.error || academics.context.error}
       />
+      {teacher && management.isError && (
+        <div>
+          <ErrorMessage
+            error={
+              new Error(
+                `Could not load workspace statistics. ${management.error.message}`,
+              )
+            }
+          />
+          <button
+            onClick={() => management.refetch()}
+            disabled={management.isFetching}
+          >
+            Retry workspace statistics
+          </button>
+        </div>
+      )}
+      {teacher && <GettingStarted />}
       <div className="cards stats">
         <article className="card">
           <GraduationCap />
-          <strong>{academics.classes.data?.length ?? "—"}</strong>
-          <p>{teacher ? "Assigned classes" : "Classes"}</p>
+          <strong>
+            {teacher
+              ? management.isError
+                ? "Unavailable"
+                : (management.data?.counts.classes ?? "—")
+              : (academics.classes.data?.length ?? "—")}
+          </strong>
+          <p>{teacher ? "Workspace classes" : "Classes"}</p>
         </article>
         <article className="card">
           <BookOpen />
-          <strong>{academics.subjects.data?.length ?? "—"}</strong>
+          <strong>
+            {teacher
+              ? management.isError
+                ? "Unavailable"
+                : (management.data?.counts.subjects ?? "—")
+              : (academics.subjects.data?.length ?? "—")}
+          </strong>
           <p>Subjects</p>
         </article>
         <article className="card">
           <ClipboardList />
-          <strong>{quizzes.data?.length ?? "—"}</strong>
+          <strong>
+            {quizzes.isError ? "Unavailable" : (quizzes.data?.length ?? "—")}
+          </strong>
           <p>
             {teacher
               ? "Assessments loaded"
@@ -97,16 +132,33 @@ export function DashboardPage() {
           </select>
         </label>
       )}
-      {quizzes.isLoading ? (
+      {quizzes.isError ? (
+        <button onClick={() => quizzes.refetch()}>Retry assessment list</button>
+      ) : quizzes.isLoading ? (
         <Loading />
       ) : !quizzes.data?.length ? (
         <Empty>
-          {teacher
-            ? "No assessments yet. Complete your academic setup and curriculum, then create your first quiz."
-            : "No assessments are available for your approved classes yet."}
+          {teacher ? (
+            <>
+              <p>
+                No assessments yet. Configure your teaching assignment and
+                completed curriculum, then create a quiz.
+              </p>
+              <Link className="secondary" to="/academics/assignments">
+                Configure teaching assignment
+              </Link>
+            </>
+          ) : (
+            "No assessments are available for your approved classes yet."
+          )}
         </Empty>
       ) : (
-        <div className="table-wrap">
+        <div
+          className="table-wrap"
+          role="region"
+          aria-label="Assessments"
+          tabIndex={0}
+        >
           <table>
             <thead>
               <tr>

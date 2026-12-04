@@ -1,0 +1,1886 @@
+[
+  {
+    "viewport": [
+      1920,
+      1080
+    ],
+    "documentWidth": 1920,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 1302,
+        "content": 1302
+      }
+    ],
+    "title": "Academic management",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "academic-years",
+    "requested": [
+      1920,
+      1080
+    ],
+    "navigationEscapeFocusVerified": false,
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1920,
+      1080
+    ],
+    "documentWidth": 1920,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 1302,
+        "content": 1302
+      }
+    ],
+    "title": "Academic management",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "academic-semesters",
+    "requested": [
+      1920,
+      1080
+    ],
+    "navigationEscapeFocusVerified": false,
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1920,
+      1080
+    ],
+    "documentWidth": 1920,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 1302,
+        "content": 1302
+      }
+    ],
+    "title": "Academic management",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "academic-classes",
+    "requested": [
+      1920,
+      1080
+    ],
+    "navigationEscapeFocusVerified": false,
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1920,
+      1080
+    ],
+    "documentWidth": 1920,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 1302,
+        "content": 1302
+      }
+    ],
+    "title": "Academic management",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "academic-subjects",
+    "requested": [
+      1920,
+      1080
+    ],
+    "navigationEscapeFocusVerified": false,
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1920,
+      1080
+    ],
+    "documentWidth": 1920,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 1302,
+        "content": 1302
+      }
+    ],
+    "title": "Academic management",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "academic-assignments",
+    "requested": [
+      1920,
+      1080
+    ],
+    "navigationEscapeFocusVerified": false,
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1920,
+      1080
+    ],
+    "documentWidth": 1908,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 1302,
+        "content": 1302
+      }
+    ],
+    "title": "Academic management",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "academic-students",
+    "requested": [
+      1920,
+      1080
+    ],
+    "navigationEscapeFocusVerified": false,
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1920,
+      1080
+    ],
+    "documentWidth": 1908,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Welcome back, Alexandria-Catherine Montgomery-Wellington.",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "new-teacher-dashboard",
+    "requested": [
+      1920,
+      1080
+    ],
+    "navigationEscapeFocusVerified": false,
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1920,
+      1080
+    ],
+    "documentWidth": 1908,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 1302,
+        "content": 1302
+      }
+    ],
+    "title": "My quizzes",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "my-quizzes",
+    "requested": [
+      1920,
+      1080
+    ],
+    "navigationEscapeFocusVerified": false,
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1920,
+      1080
+    ],
+    "documentWidth": 1920,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Live assessments",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "live-assessments",
+    "requested": [
+      1920,
+      1080
+    ],
+    "navigationEscapeFocusVerified": false,
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1440,
+      900
+    ],
+    "documentWidth": 1440,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 1110,
+        "content": 1110
+      }
+    ],
+    "title": "Academic management",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "academic-years",
+    "requested": [
+      1440,
+      900
+    ],
+    "navigationEscapeFocusVerified": false,
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1440,
+      900
+    ],
+    "documentWidth": 1428,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 1098,
+        "content": 1098
+      }
+    ],
+    "title": "Academic management",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "academic-semesters",
+    "requested": [
+      1440,
+      900
+    ],
+    "navigationEscapeFocusVerified": false,
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1440,
+      900
+    ],
+    "documentWidth": 1428,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 1098,
+        "content": 1098
+      }
+    ],
+    "title": "Academic management",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "academic-classes",
+    "requested": [
+      1440,
+      900
+    ],
+    "navigationEscapeFocusVerified": false,
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1440,
+      900
+    ],
+    "documentWidth": 1428,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 1098,
+        "content": 1098
+      }
+    ],
+    "title": "Academic management",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "academic-subjects",
+    "requested": [
+      1440,
+      900
+    ],
+    "navigationEscapeFocusVerified": false,
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1440,
+      900
+    ],
+    "documentWidth": 1428,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 1098,
+        "content": 1098
+      }
+    ],
+    "title": "Academic management",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "academic-assignments",
+    "requested": [
+      1440,
+      900
+    ],
+    "navigationEscapeFocusVerified": false,
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1440,
+      900
+    ],
+    "documentWidth": 1428,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 1098,
+        "content": 1098
+      }
+    ],
+    "title": "Academic management",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "academic-students",
+    "requested": [
+      1440,
+      900
+    ],
+    "navigationEscapeFocusVerified": false,
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1440,
+      900
+    ],
+    "documentWidth": 1428,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Welcome back, Alexandria-Catherine Montgomery-Wellington.",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "new-teacher-dashboard",
+    "requested": [
+      1440,
+      900
+    ],
+    "navigationEscapeFocusVerified": false,
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1440,
+      900
+    ],
+    "documentWidth": 1428,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 1098,
+        "content": 1098
+      }
+    ],
+    "title": "My quizzes",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "my-quizzes",
+    "requested": [
+      1440,
+      900
+    ],
+    "navigationEscapeFocusVerified": false,
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1440,
+      900
+    ],
+    "documentWidth": 1440,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Live assessments",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "live-assessments",
+    "requested": [
+      1440,
+      900
+    ],
+    "navigationEscapeFocusVerified": false,
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1366,
+      768
+    ],
+    "documentWidth": 1354,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 1028,
+        "content": 1028
+      }
+    ],
+    "title": "Academic management",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "academic-years",
+    "requested": [
+      1366,
+      768
+    ],
+    "navigationEscapeFocusVerified": false,
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1366,
+      768
+    ],
+    "documentWidth": 1354,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 1028,
+        "content": 1028
+      }
+    ],
+    "title": "Academic management",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "academic-semesters",
+    "requested": [
+      1366,
+      768
+    ],
+    "navigationEscapeFocusVerified": false,
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1366,
+      768
+    ],
+    "documentWidth": 1354,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 1028,
+        "content": 1028
+      }
+    ],
+    "title": "Academic management",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "academic-classes",
+    "requested": [
+      1366,
+      768
+    ],
+    "navigationEscapeFocusVerified": false,
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1366,
+      768
+    ],
+    "documentWidth": 1354,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 1028,
+        "content": 1028
+      }
+    ],
+    "title": "Academic management",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "academic-subjects",
+    "requested": [
+      1366,
+      768
+    ],
+    "navigationEscapeFocusVerified": false,
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1366,
+      768
+    ],
+    "documentWidth": 1354,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 1028,
+        "content": 1028
+      }
+    ],
+    "title": "Academic management",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "academic-assignments",
+    "requested": [
+      1366,
+      768
+    ],
+    "navigationEscapeFocusVerified": false,
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1366,
+      768
+    ],
+    "documentWidth": 1354,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 1028,
+        "content": 1028
+      }
+    ],
+    "title": "Academic management",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "academic-students",
+    "requested": [
+      1366,
+      768
+    ],
+    "navigationEscapeFocusVerified": false,
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1366,
+      768
+    ],
+    "documentWidth": 1354,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Welcome back, Alexandria-Catherine Montgomery-Wellington.",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "new-teacher-dashboard",
+    "requested": [
+      1366,
+      768
+    ],
+    "navigationEscapeFocusVerified": false,
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1366,
+      768
+    ],
+    "documentWidth": 1354,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 1028,
+        "content": 1028
+      }
+    ],
+    "title": "My quizzes",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "my-quizzes",
+    "requested": [
+      1366,
+      768
+    ],
+    "navigationEscapeFocusVerified": false,
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1366,
+      768
+    ],
+    "documentWidth": 1366,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Live assessments",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "live-assessments",
+    "requested": [
+      1366,
+      768
+    ],
+    "navigationEscapeFocusVerified": false,
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1280,
+      720
+    ],
+    "documentWidth": 1268,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 947,
+        "content": 947
+      }
+    ],
+    "title": "Academic management",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "academic-years",
+    "requested": [
+      1280,
+      720
+    ],
+    "navigationEscapeFocusVerified": false,
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1280,
+      720
+    ],
+    "documentWidth": 1268,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 947,
+        "content": 947
+      }
+    ],
+    "title": "Academic management",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "academic-semesters",
+    "requested": [
+      1280,
+      720
+    ],
+    "navigationEscapeFocusVerified": false,
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1280,
+      720
+    ],
+    "documentWidth": 1268,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 947,
+        "content": 947
+      }
+    ],
+    "title": "Academic management",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "academic-classes",
+    "requested": [
+      1280,
+      720
+    ],
+    "navigationEscapeFocusVerified": false,
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1280,
+      720
+    ],
+    "documentWidth": 1268,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 947,
+        "content": 947
+      }
+    ],
+    "title": "Academic management",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "academic-subjects",
+    "requested": [
+      1280,
+      720
+    ],
+    "navigationEscapeFocusVerified": false,
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1280,
+      720
+    ],
+    "documentWidth": 1268,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 947,
+        "content": 947
+      }
+    ],
+    "title": "Academic management",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "academic-assignments",
+    "requested": [
+      1280,
+      720
+    ],
+    "navigationEscapeFocusVerified": false,
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1280,
+      720
+    ],
+    "documentWidth": 1268,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 947,
+        "content": 947
+      }
+    ],
+    "title": "Academic management",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "academic-students",
+    "requested": [
+      1280,
+      720
+    ],
+    "navigationEscapeFocusVerified": false,
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1280,
+      720
+    ],
+    "documentWidth": 1268,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Welcome back, Alexandria-Catherine Montgomery-Wellington.",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "new-teacher-dashboard",
+    "requested": [
+      1280,
+      720
+    ],
+    "navigationEscapeFocusVerified": false,
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1280,
+      720
+    ],
+    "documentWidth": 1268,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 947,
+        "content": 947
+      }
+    ],
+    "title": "My quizzes",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "my-quizzes",
+    "requested": [
+      1280,
+      720
+    ],
+    "navigationEscapeFocusVerified": false,
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1280,
+      720
+    ],
+    "documentWidth": 1280,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Live assessments",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "live-assessments",
+    "requested": [
+      1280,
+      720
+    ],
+    "navigationEscapeFocusVerified": false,
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1024,
+      768
+    ],
+    "documentWidth": 1012,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 707,
+        "content": 707
+      }
+    ],
+    "title": "Academic management",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "academic-years",
+    "requested": [
+      1024,
+      768
+    ],
+    "navigationEscapeFocusVerified": false,
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1024,
+      768
+    ],
+    "documentWidth": 1012,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 707,
+        "content": 707
+      }
+    ],
+    "title": "Academic management",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "academic-semesters",
+    "requested": [
+      1024,
+      768
+    ],
+    "navigationEscapeFocusVerified": false,
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1024,
+      768
+    ],
+    "documentWidth": 1012,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 707,
+        "content": 707
+      }
+    ],
+    "title": "Academic management",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "academic-classes",
+    "requested": [
+      1024,
+      768
+    ],
+    "navigationEscapeFocusVerified": false,
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1024,
+      768
+    ],
+    "documentWidth": 1012,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 707,
+        "content": 707
+      }
+    ],
+    "title": "Academic management",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "academic-subjects",
+    "requested": [
+      1024,
+      768
+    ],
+    "navigationEscapeFocusVerified": false,
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1024,
+      768
+    ],
+    "documentWidth": 1012,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 707,
+        "content": 707
+      }
+    ],
+    "title": "Academic management",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "academic-assignments",
+    "requested": [
+      1024,
+      768
+    ],
+    "navigationEscapeFocusVerified": false,
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1024,
+      768
+    ],
+    "documentWidth": 1012,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 707,
+        "content": 707
+      }
+    ],
+    "title": "Academic management",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "academic-students",
+    "requested": [
+      1024,
+      768
+    ],
+    "navigationEscapeFocusVerified": false,
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1024,
+      768
+    ],
+    "documentWidth": 1012,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Welcome back, Alexandria-Catherine Montgomery-Wellington.",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "new-teacher-dashboard",
+    "requested": [
+      1024,
+      768
+    ],
+    "navigationEscapeFocusVerified": false,
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1024,
+      768
+    ],
+    "documentWidth": 1012,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 707,
+        "content": 707
+      }
+    ],
+    "title": "My quizzes",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "my-quizzes",
+    "requested": [
+      1024,
+      768
+    ],
+    "navigationEscapeFocusVerified": false,
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1024,
+      768
+    ],
+    "documentWidth": 1012,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 707,
+        "content": 707
+      }
+    ],
+    "title": "Live assessments",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "live-assessments",
+    "requested": [
+      1024,
+      768
+    ],
+    "navigationEscapeFocusVerified": false,
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      768,
+      1024
+    ],
+    "documentWidth": 756,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 513,
+        "content": 672
+      }
+    ],
+    "title": "Academic management",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "academic-years",
+    "requested": [
+      768,
+      1024
+    ],
+    "navigationEscapeFocusVerified": false,
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      768,
+      1024
+    ],
+    "documentWidth": 756,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 513,
+        "content": 672
+      }
+    ],
+    "title": "Academic management",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "academic-semesters",
+    "requested": [
+      768,
+      1024
+    ],
+    "navigationEscapeFocusVerified": false,
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      768,
+      1024
+    ],
+    "documentWidth": 756,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 513,
+        "content": 672
+      }
+    ],
+    "title": "Academic management",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "academic-classes",
+    "requested": [
+      768,
+      1024
+    ],
+    "navigationEscapeFocusVerified": false,
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      768,
+      1024
+    ],
+    "documentWidth": 756,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 513,
+        "content": 672
+      }
+    ],
+    "title": "Academic management",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "academic-subjects",
+    "requested": [
+      768,
+      1024
+    ],
+    "navigationEscapeFocusVerified": false,
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      768,
+      1024
+    ],
+    "documentWidth": 756,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 513,
+        "content": 672
+      }
+    ],
+    "title": "Academic management",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "academic-assignments",
+    "requested": [
+      768,
+      1024
+    ],
+    "navigationEscapeFocusVerified": false,
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      768,
+      1024
+    ],
+    "documentWidth": 756,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 513,
+        "content": 692
+      }
+    ],
+    "title": "Academic management",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "academic-students",
+    "requested": [
+      768,
+      1024
+    ],
+    "navigationEscapeFocusVerified": false,
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      768,
+      1024
+    ],
+    "documentWidth": 756,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Welcome back, Alexandria-Catherine Montgomery-Wellington.",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "new-teacher-dashboard",
+    "requested": [
+      768,
+      1024
+    ],
+    "navigationEscapeFocusVerified": false,
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      768,
+      1024
+    ],
+    "documentWidth": 756,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 513,
+        "content": 672
+      }
+    ],
+    "title": "My quizzes",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "my-quizzes",
+    "requested": [
+      768,
+      1024
+    ],
+    "navigationEscapeFocusVerified": false,
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      768,
+      1024
+    ],
+    "documentWidth": 756,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 513,
+        "content": 672
+      }
+    ],
+    "title": "Live assessments",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "live-assessments",
+    "requested": [
+      768,
+      1024
+    ],
+    "navigationEscapeFocusVerified": false,
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      390,
+      844
+    ],
+    "documentWidth": 378,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 344,
+        "content": 672
+      }
+    ],
+    "title": "Academic management",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "academic-years",
+    "requested": [
+      390,
+      844
+    ],
+    "navigationEscapeFocusVerified": true,
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      390,
+      844
+    ],
+    "documentWidth": 378,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 344,
+        "content": 672
+      }
+    ],
+    "title": "Academic management",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "academic-semesters",
+    "requested": [
+      390,
+      844
+    ],
+    "navigationEscapeFocusVerified": true,
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      390,
+      844
+    ],
+    "documentWidth": 378,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 344,
+        "content": 672
+      }
+    ],
+    "title": "Academic management",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "academic-classes",
+    "requested": [
+      390,
+      844
+    ],
+    "navigationEscapeFocusVerified": true,
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      390,
+      844
+    ],
+    "documentWidth": 378,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 344,
+        "content": 672
+      }
+    ],
+    "title": "Academic management",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "academic-subjects",
+    "requested": [
+      390,
+      844
+    ],
+    "navigationEscapeFocusVerified": true,
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      390,
+      844
+    ],
+    "documentWidth": 378,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 344,
+        "content": 672
+      }
+    ],
+    "title": "Academic management",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "academic-assignments",
+    "requested": [
+      390,
+      844
+    ],
+    "navigationEscapeFocusVerified": true,
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      390,
+      844
+    ],
+    "documentWidth": 378,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 344,
+        "content": 692
+      }
+    ],
+    "title": "Academic management",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "academic-students",
+    "requested": [
+      390,
+      844
+    ],
+    "navigationEscapeFocusVerified": true,
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      390,
+      844
+    ],
+    "documentWidth": 378,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Welcome back, Alexandria-Catherine Montgomery-Wellington.",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "new-teacher-dashboard",
+    "requested": [
+      390,
+      844
+    ],
+    "navigationEscapeFocusVerified": true,
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      390,
+      844
+    ],
+    "documentWidth": 378,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 344,
+        "content": 672
+      }
+    ],
+    "title": "My quizzes",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "my-quizzes",
+    "requested": [
+      390,
+      844
+    ],
+    "navigationEscapeFocusVerified": true,
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      390,
+      844
+    ],
+    "documentWidth": 378,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 344,
+        "content": 672
+      }
+    ],
+    "title": "Live assessments",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "live-assessments",
+    "requested": [
+      390,
+      844
+    ],
+    "navigationEscapeFocusVerified": true,
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      320,
+      568
+    ],
+    "documentWidth": 308,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 274,
+        "content": 672
+      }
+    ],
+    "title": "Academic management",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "academic-years",
+    "requested": [
+      320,
+      568
+    ],
+    "navigationEscapeFocusVerified": true,
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      320,
+      568
+    ],
+    "documentWidth": 308,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 274,
+        "content": 672
+      }
+    ],
+    "title": "Academic management",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "academic-semesters",
+    "requested": [
+      320,
+      568
+    ],
+    "navigationEscapeFocusVerified": true,
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      320,
+      568
+    ],
+    "documentWidth": 308,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 274,
+        "content": 672
+      }
+    ],
+    "title": "Academic management",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "academic-classes",
+    "requested": [
+      320,
+      568
+    ],
+    "navigationEscapeFocusVerified": true,
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      320,
+      568
+    ],
+    "documentWidth": 308,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 274,
+        "content": 672
+      }
+    ],
+    "title": "Academic management",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "academic-subjects",
+    "requested": [
+      320,
+      568
+    ],
+    "navigationEscapeFocusVerified": true,
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      320,
+      568
+    ],
+    "documentWidth": 308,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 274,
+        "content": 672
+      }
+    ],
+    "title": "Academic management",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "academic-assignments",
+    "requested": [
+      320,
+      568
+    ],
+    "navigationEscapeFocusVerified": true,
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      320,
+      568
+    ],
+    "documentWidth": 308,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 274,
+        "content": 692
+      }
+    ],
+    "title": "Academic management",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "academic-students",
+    "requested": [
+      320,
+      568
+    ],
+    "navigationEscapeFocusVerified": true,
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      320,
+      568
+    ],
+    "documentWidth": 308,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Welcome back, Alexandria-Catherine Montgomery-Wellington.",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "new-teacher-dashboard",
+    "requested": [
+      320,
+      568
+    ],
+    "navigationEscapeFocusVerified": true,
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      320,
+      568
+    ],
+    "documentWidth": 308,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 274,
+        "content": 672
+      }
+    ],
+    "title": "My quizzes",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "my-quizzes",
+    "requested": [
+      320,
+      568
+    ],
+    "navigationEscapeFocusVerified": true,
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      320,
+      568
+    ],
+    "documentWidth": 308,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 274,
+        "content": 672
+      }
+    ],
+    "title": "Live assessments",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "live-assessments",
+    "requested": [
+      320,
+      568
+    ],
+    "navigationEscapeFocusVerified": true,
+    "tableActionsReachable": true
+  }
+]

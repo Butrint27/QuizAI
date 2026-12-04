@@ -71,3 +71,15 @@ No API exposes configuration passwords, JWT signing keys or password hashes. No 
 ## Runtime and recovery additions
 
 POST /api/v1/ai/jobs/{job_id}/retry resumes a failed unchanged draft from validated saved batches. Teacher job status includes completed_questions, requested_questions and a safe last_batch_error. Quiz detail includes its selected scope snapshots and question chapter_id/topic_id. Question PUT optionally accepts a selected chapter/topic pair to correct an unpublished draft; arbitrary/unselected scope is rejected. Published edits remain forbidden. The updated machine-readable contract is in openapi.json.
+
+## Teacher academic management
+
+Teacher-only GET /api/v1/academics/management returns permitted resources, edit permissions, counts and real setup flags. POST /academics/years, /semesters, /classes, /subjects and /assignments creates teacher-scoped records; PUT on each collection/{resource_id} edits permitted records. POST /academics/{kind}/{resource_id}/archive performs guarded deactivation without deleting history. Assignment teacher identity is authenticated server-side, never a writable owner/teacher field. Dates and parent-year associations are validated; duplicate conflicts return a safe 409.
+
+GET /academics/students supports q, class_id and offset, applying active teaching-class authorization before search/pagination; its response is {items, has_more}. Existing enrollment decision/transfer endpoints remain. Registration class discovery includes academic_year_name and only active year/class/assignment eligibility. No student data is exposed by that public metadata list.
+
+These routes are registered in the current running API; ownership migration `4b72c8d901ef` is applied. The mandatory graphical fresh-teacher workflow passed. See [critical functional audit](critical-functional-audit.md) for the actual running/source contract comparison, response evidence and optional operations not exercised live.
+
+## Scheduling modes
+
+Publishing also supports `schedule_mode: "immediate"` with integer `duration_minutes` (1–1440); the backend sets authoritative opening/publication time and computes closing. For `schedule_mode: "scheduled"`, provide timezone-aware `opens_at` and `duration_minutes`; closing is calculated. Existing future `opens_at`/`closes_at` requests remain compatible. Mixing a duration and closing timestamp, or sending client timestamps for immediate mode, returns 422. Question approval, immutable publication and common student deadlines are unchanged. See [scheduling contract and browser evidence](scheduling.md).

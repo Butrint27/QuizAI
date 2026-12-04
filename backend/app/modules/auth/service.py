@@ -9,7 +9,12 @@ from sqlalchemy.orm import Session
 
 from app.core.config import Settings
 from app.core.security import csrf_digest, hash_password, issue_token, verify_password
-from app.modules.academics.models import Enrollment, SchoolClass
+from app.modules.academics.models import (
+    AcademicYear,
+    Enrollment,
+    SchoolClass,
+    TeachingAssignment,
+)
 from app.modules.audit.models import AuditLog
 from app.modules.auth.schemas import LoginInput, RegisterInput
 from app.modules.users.models import AuthSession, User
@@ -18,8 +23,18 @@ from app.modules.users.repository import find_by_email
 
 def register(session: Session, payload: RegisterInput) -> User:
     school_class = session.scalar(
-        select(SchoolClass).where(
-            SchoolClass.id == payload.class_id, SchoolClass.is_active.is_(True)
+        select(SchoolClass)
+        .join(AcademicYear)
+        .where(
+            SchoolClass.id == payload.class_id,
+            SchoolClass.is_active.is_(True),
+            AcademicYear.is_active.is_(True),
+            select(TeachingAssignment.id)
+            .where(
+                TeachingAssignment.class_id == SchoolClass.id,
+                TeachingAssignment.is_active.is_(True),
+            )
+            .exists(),
         )
     )
     if school_class is None:

@@ -1,4 +1,5 @@
 import { formatDate } from "../../lib/dates";
+import { Link, useSearchParams } from "react-router-dom";
 import { useState } from "react";
 import { useQuery } from "@tanstack/react-query";
 import {
@@ -35,6 +36,8 @@ type Row = {
   rank?: number;
 };
 export function ResultsPage() {
+  const [searchParams, setSearchParams] = useSearchParams();
+  const studentId = searchParams.get("student_id") ?? "";
   const { user } = useAuth(),
     academic = useAcademics(),
     [classId, setClassId] = useState(""),
@@ -44,18 +47,19 @@ export function ResultsPage() {
     [error, setError] = useState<unknown>(null),
     [exporting, setExporting] = useState(false);
   const filters = new URLSearchParams();
+  if (studentId) filters.set("student_id", studentId);
   if (classId) filters.set("class_id", classId);
   if (subjectId) filters.set("subject_id", subjectId);
   const query = `?${filters}`;
   const results = useQuery({
-    queryKey: ["results", classId, subjectId, sort, offset],
+    queryKey: ["results", classId, subjectId, studentId, sort, offset],
     queryFn: () =>
       request<Row[]>(
         `/results${query}&sort=${sort}&offset=${offset}&limit=100`,
       ),
   });
   const summary = useQuery({
-    queryKey: ["results-summary", classId, subjectId],
+    queryKey: ["results-summary", classId, subjectId, studentId],
     queryFn: () =>
       request<{
         assessments: number;
@@ -74,13 +78,11 @@ export function ResultsPage() {
       setExporting(false);
     }
   };
-  const chart = results.data
-    ?.slice(0, 10)
-    .map((r) => ({
-      name: r.assessment,
-      points: Number(r.earned_points),
-      maximum: Number(r.max_points),
-    }));
+  const chart = results.data?.slice(0, 10).map((r) => ({
+    name: r.assessment,
+    points: Number(r.earned_points),
+    maximum: Number(r.max_points),
+  }));
   return (
     <>
       <PageTitle
@@ -99,6 +101,14 @@ export function ResultsPage() {
           ) : undefined
         }
       />
+      {studentId && (
+        <p className="notice">
+          Showing this student's released academic results.{" "}
+          <button onClick={() => setSearchParams({})}>
+            Show all authorized students
+          </button>
+        </p>
+      )}
       <ErrorMessage error={results.error || summary.error || error} />
       <div className="panel inline-form filters">
         <label>
@@ -177,10 +187,25 @@ export function ResultsPage() {
         <Empty>
           No released results match these filters. Scores remain hidden until
           the assessment closes and the finalization worker completes.
+          {user?.role === "teacher" && (
+            <div className="actions">
+              <Link className="secondary" to="/quizzes">
+                View my quizzes
+              </Link>
+              <Link className="secondary" to="/academics/assignments">
+                Configure teaching assignments
+              </Link>
+            </div>
+          )}
         </Empty>
       ) : (
         <>
-          <div className="table-wrap">
+          <div
+            className="table-wrap"
+            role="region"
+            aria-label="Released results"
+            tabIndex={0}
+          >
             <table>
               <thead>
                 <tr>

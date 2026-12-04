@@ -1,0 +1,22 @@
+[
+  {
+    "pid": 299936,
+    "cwd": "/home/butrint/Documents/GitHub/QuizAI/frontend",
+    "command": "node /home/butrint/Documents/GitHub/QuizAI/frontend/node_modules/.bin/vite"
+  },
+  {
+    "pid": 300619,
+    "cwd": "/home/butrint/Documents/GitHub/QuizAI/backend",
+    "command": "python -m app.workers.generation"
+  },
+  {
+    "pid": 300894,
+    "cwd": "/home/butrint/Documents/GitHub/QuizAI/backend",
+    "command": "python -m app.workers.finalization"
+  },
+  {
+    "pid": 338291,
+    "cwd": "/home/butrint/Documents/GitHub/QuizAI/backend",
+    "command": "/home/butrint/Documents/GitHub/QuizAI/backend/.venv/bin/python -m uvicorn app.main:app --host 127.0.0.1 --port 8000"
+  }
+]

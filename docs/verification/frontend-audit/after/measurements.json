@@ -1,0 +1,4802 @@
+[
+  {
+    "viewport": [
+      1920,
+      1080
+    ],
+    "documentWidth": 1920,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Less preparation.\nMore possibility.",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "login",
+    "requested": [
+      1920,
+      1080
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1920,
+      1080
+    ],
+    "documentWidth": 1920,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Less preparation.\nMore possibility.",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "registration",
+    "requested": [
+      1920,
+      1080
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1920,
+      1080
+    ],
+    "documentWidth": 1908,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 1302,
+        "content": 1302
+      }
+    ],
+    "title": "Welcome back, Alexandria-Catherine Montgomery-Wellington.",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "teacher-dashboard",
+    "requested": [
+      1920,
+      1080
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1920,
+      1080
+    ],
+    "documentWidth": 1908,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 1302,
+        "content": 1302
+      }
+    ],
+    "title": "Welcome back, Alexandria-Catherine Montgomery-Wellington.",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "student-dashboard",
+    "requested": [
+      1920,
+      1080
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1920,
+      1080
+    ],
+    "documentWidth": 1908,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 1302,
+        "content": 1302
+      }
+    ],
+    "title": "Classes & students",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "academics",
+    "requested": [
+      1920,
+      1080
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1920,
+      1080
+    ],
+    "documentWidth": 1920,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Curriculum",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "curriculum",
+    "requested": [
+      1920,
+      1080
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1920,
+      1080
+    ],
+    "documentWidth": 1920,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Create an AI quiz",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "create",
+    "requested": [
+      1920,
+      1080
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1920,
+      1080
+    ],
+    "documentWidth": 1908,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "European History and International Relations: Causes, Consequences and Historical Perspectives \u2014 A Comparative Assessment of World War I and World War II",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "review",
+    "requested": [
+      1920,
+      1080
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1920,
+      1080
+    ],
+    "documentWidth": 1908,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 1302,
+        "content": 1302
+      }
+    ],
+    "title": "Assessment results",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "teacher-results",
+    "requested": [
+      1920,
+      1080
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1920,
+      1080
+    ],
+    "documentWidth": 1920,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "European History and International Relations: Causes, Consequences and Historical Perspectives \u2014 A Comparative Assessment of World War I and World War II",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "assessment",
+    "requested": [
+      1920,
+      1080
+    ],
+    "tableActionsReachable": true,
+    "timerVisibleAfterScroll": true
+  },
+  {
+    "viewport": [
+      1920,
+      1080
+    ],
+    "documentWidth": 1920,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "European History and International Relations: Causes, Consequences and Historical Perspectives \u2014 A Comparative Assessment of World War I and World War II",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "assessment-dialog",
+    "requested": [
+      1920,
+      1080
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1920,
+      1080
+    ],
+    "documentWidth": 1920,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Quiz submitted!",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "submission-waiting",
+    "requested": [
+      1920,
+      1080
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1920,
+      1080
+    ],
+    "documentWidth": 1920,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Your assessment results",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "submission-released",
+    "requested": [
+      1920,
+      1080
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1920,
+      1080
+    ],
+    "documentWidth": 1920,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Welcome back, Alexandria-Catherine Montgomery-Wellington.",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "empty",
+    "requested": [
+      1920,
+      1080
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1920,
+      1080
+    ],
+    "documentWidth": 1920,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Welcome back, Alexandria-Catherine Montgomery-Wellington.",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "error",
+    "requested": [
+      1920,
+      1080
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1920,
+      1080
+    ],
+    "documentWidth": 1920,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Welcome back, Alexandria-Catherine Montgomery-Wellington.",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "loading",
+    "requested": [
+      1920,
+      1080
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1920,
+      1080
+    ],
+    "documentWidth": 1908,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "European History and International Relations: Causes, Consequences and Historical Perspectives \u2014 A Comparative Assessment of World War I and World War II",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "schedule",
+    "requested": [
+      1920,
+      1080
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1920,
+      1080
+    ],
+    "documentWidth": 1908,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "European History and International Relations: Causes, Consequences and Historical Perspectives \u2014 A Comparative Assessment of World War I and World War II",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "review-actions",
+    "requested": [
+      1920,
+      1080
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1920,
+      1080
+    ],
+    "documentWidth": 1920,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Curriculum",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "curriculum-edit",
+    "requested": [
+      1920,
+      1080
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1920,
+      1080
+    ],
+    "documentWidth": 1920,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Less preparation.\nMore possibility.",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "registration-validation",
+    "requested": [
+      1920,
+      1080
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1440,
+      900
+    ],
+    "documentWidth": 1440,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Less preparation.\nMore possibility.",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "login",
+    "requested": [
+      1440,
+      900
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1440,
+      900
+    ],
+    "documentWidth": 1440,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Less preparation.\nMore possibility.",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "registration",
+    "requested": [
+      1440,
+      900
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1440,
+      900
+    ],
+    "documentWidth": 1428,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 1098,
+        "content": 1098
+      }
+    ],
+    "title": "Welcome back, Alexandria-Catherine Montgomery-Wellington.",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "teacher-dashboard",
+    "requested": [
+      1440,
+      900
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1440,
+      900
+    ],
+    "documentWidth": 1428,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 1098,
+        "content": 1098
+      }
+    ],
+    "title": "Welcome back, Alexandria-Catherine Montgomery-Wellington.",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "student-dashboard",
+    "requested": [
+      1440,
+      900
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1440,
+      900
+    ],
+    "documentWidth": 1428,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 1098,
+        "content": 1098
+      }
+    ],
+    "title": "Classes & students",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "academics",
+    "requested": [
+      1440,
+      900
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1440,
+      900
+    ],
+    "documentWidth": 1428,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Curriculum",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "curriculum",
+    "requested": [
+      1440,
+      900
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1440,
+      900
+    ],
+    "documentWidth": 1440,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Create an AI quiz",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "create",
+    "requested": [
+      1440,
+      900
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1440,
+      900
+    ],
+    "documentWidth": 1428,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "European History and International Relations: Causes, Consequences and Historical Perspectives \u2014 A Comparative Assessment of World War I and World War II",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "review",
+    "requested": [
+      1440,
+      900
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1440,
+      900
+    ],
+    "documentWidth": 1428,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 1098,
+        "content": 1098
+      }
+    ],
+    "title": "Assessment results",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "teacher-results",
+    "requested": [
+      1440,
+      900
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1440,
+      900
+    ],
+    "documentWidth": 1428,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "European History and International Relations: Causes, Consequences and Historical Perspectives \u2014 A Comparative Assessment of World War I and World War II",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "assessment",
+    "requested": [
+      1440,
+      900
+    ],
+    "tableActionsReachable": true,
+    "timerVisibleAfterScroll": true
+  },
+  {
+    "viewport": [
+      1440,
+      900
+    ],
+    "documentWidth": 1428,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "European History and International Relations: Causes, Consequences and Historical Perspectives \u2014 A Comparative Assessment of World War I and World War II",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "assessment-dialog",
+    "requested": [
+      1440,
+      900
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1440,
+      900
+    ],
+    "documentWidth": 1440,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Quiz submitted!",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "submission-waiting",
+    "requested": [
+      1440,
+      900
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1440,
+      900
+    ],
+    "documentWidth": 1440,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Your assessment results",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "submission-released",
+    "requested": [
+      1440,
+      900
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1440,
+      900
+    ],
+    "documentWidth": 1440,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Welcome back, Alexandria-Catherine Montgomery-Wellington.",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "empty",
+    "requested": [
+      1440,
+      900
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1440,
+      900
+    ],
+    "documentWidth": 1440,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Welcome back, Alexandria-Catherine Montgomery-Wellington.",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "error",
+    "requested": [
+      1440,
+      900
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1440,
+      900
+    ],
+    "documentWidth": 1440,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Welcome back, Alexandria-Catherine Montgomery-Wellington.",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "loading",
+    "requested": [
+      1440,
+      900
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1440,
+      900
+    ],
+    "documentWidth": 1428,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "European History and International Relations: Causes, Consequences and Historical Perspectives \u2014 A Comparative Assessment of World War I and World War II",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "schedule",
+    "requested": [
+      1440,
+      900
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1440,
+      900
+    ],
+    "documentWidth": 1428,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "European History and International Relations: Causes, Consequences and Historical Perspectives \u2014 A Comparative Assessment of World War I and World War II",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "review-actions",
+    "requested": [
+      1440,
+      900
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1440,
+      900
+    ],
+    "documentWidth": 1428,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Curriculum",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "curriculum-edit",
+    "requested": [
+      1440,
+      900
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1440,
+      900
+    ],
+    "documentWidth": 1440,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Less preparation.\nMore possibility.",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "registration-validation",
+    "requested": [
+      1440,
+      900
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1366,
+      768
+    ],
+    "documentWidth": 1366,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Less preparation.\nMore possibility.",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "login",
+    "requested": [
+      1366,
+      768
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1366,
+      768
+    ],
+    "documentWidth": 1354,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Less preparation.\nMore possibility.",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "registration",
+    "requested": [
+      1366,
+      768
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1366,
+      768
+    ],
+    "documentWidth": 1354,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 1028,
+        "content": 1028
+      }
+    ],
+    "title": "Welcome back, Alexandria-Catherine Montgomery-Wellington.",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "teacher-dashboard",
+    "requested": [
+      1366,
+      768
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1366,
+      768
+    ],
+    "documentWidth": 1354,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 1028,
+        "content": 1028
+      }
+    ],
+    "title": "Welcome back, Alexandria-Catherine Montgomery-Wellington.",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "student-dashboard",
+    "requested": [
+      1366,
+      768
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1366,
+      768
+    ],
+    "documentWidth": 1354,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 1028,
+        "content": 1028
+      }
+    ],
+    "title": "Classes & students",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "academics",
+    "requested": [
+      1366,
+      768
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1366,
+      768
+    ],
+    "documentWidth": 1354,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Curriculum",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "curriculum",
+    "requested": [
+      1366,
+      768
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1366,
+      768
+    ],
+    "documentWidth": 1354,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Create an AI quiz",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "create",
+    "requested": [
+      1366,
+      768
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1366,
+      768
+    ],
+    "documentWidth": 1354,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "European History and International Relations: Causes, Consequences and Historical Perspectives \u2014 A Comparative Assessment of World War I and World War II",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "review",
+    "requested": [
+      1366,
+      768
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1366,
+      768
+    ],
+    "documentWidth": 1354,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 1028,
+        "content": 1028
+      }
+    ],
+    "title": "Assessment results",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "teacher-results",
+    "requested": [
+      1366,
+      768
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1366,
+      768
+    ],
+    "documentWidth": 1354,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "European History and International Relations: Causes, Consequences and Historical Perspectives \u2014 A Comparative Assessment of World War I and World War II",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "assessment",
+    "requested": [
+      1366,
+      768
+    ],
+    "tableActionsReachable": true,
+    "timerVisibleAfterScroll": true
+  },
+  {
+    "viewport": [
+      1366,
+      768
+    ],
+    "documentWidth": 1354,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "European History and International Relations: Causes, Consequences and Historical Perspectives \u2014 A Comparative Assessment of World War I and World War II",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "assessment-dialog",
+    "requested": [
+      1366,
+      768
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1366,
+      768
+    ],
+    "documentWidth": 1366,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Quiz submitted!",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "submission-waiting",
+    "requested": [
+      1366,
+      768
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1366,
+      768
+    ],
+    "documentWidth": 1366,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Your assessment results",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "submission-released",
+    "requested": [
+      1366,
+      768
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1366,
+      768
+    ],
+    "documentWidth": 1366,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Welcome back, Alexandria-Catherine Montgomery-Wellington.",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "empty",
+    "requested": [
+      1366,
+      768
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1366,
+      768
+    ],
+    "documentWidth": 1366,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Welcome back, Alexandria-Catherine Montgomery-Wellington.",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "error",
+    "requested": [
+      1366,
+      768
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1366,
+      768
+    ],
+    "documentWidth": 1366,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Welcome back, Alexandria-Catherine Montgomery-Wellington.",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "loading",
+    "requested": [
+      1366,
+      768
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1366,
+      768
+    ],
+    "documentWidth": 1354,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "European History and International Relations: Causes, Consequences and Historical Perspectives \u2014 A Comparative Assessment of World War I and World War II",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "schedule",
+    "requested": [
+      1366,
+      768
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1366,
+      768
+    ],
+    "documentWidth": 1354,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "European History and International Relations: Causes, Consequences and Historical Perspectives \u2014 A Comparative Assessment of World War I and World War II",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "review-actions",
+    "requested": [
+      1366,
+      768
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1366,
+      768
+    ],
+    "documentWidth": 1354,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Curriculum",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "curriculum-edit",
+    "requested": [
+      1366,
+      768
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1366,
+      768
+    ],
+    "documentWidth": 1354,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Less preparation.\nMore possibility.",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "registration-validation",
+    "requested": [
+      1366,
+      768
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1280,
+      720
+    ],
+    "documentWidth": 1280,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Less preparation.\nMore possibility.",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "login",
+    "requested": [
+      1280,
+      720
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1280,
+      720
+    ],
+    "documentWidth": 1268,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Less preparation.\nMore possibility.",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "registration",
+    "requested": [
+      1280,
+      720
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1280,
+      720
+    ],
+    "documentWidth": 1268,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 947,
+        "content": 947
+      }
+    ],
+    "title": "Welcome back, Alexandria-Catherine Montgomery-Wellington.",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "teacher-dashboard",
+    "requested": [
+      1280,
+      720
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1280,
+      720
+    ],
+    "documentWidth": 1268,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 947,
+        "content": 947
+      }
+    ],
+    "title": "Welcome back, Alexandria-Catherine Montgomery-Wellington.",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "student-dashboard",
+    "requested": [
+      1280,
+      720
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1280,
+      720
+    ],
+    "documentWidth": 1268,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 947,
+        "content": 947
+      }
+    ],
+    "title": "Classes & students",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "academics",
+    "requested": [
+      1280,
+      720
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1280,
+      720
+    ],
+    "documentWidth": 1268,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Curriculum",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "curriculum",
+    "requested": [
+      1280,
+      720
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1280,
+      720
+    ],
+    "documentWidth": 1268,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Create an AI quiz",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "create",
+    "requested": [
+      1280,
+      720
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1280,
+      720
+    ],
+    "documentWidth": 1268,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "European History and International Relations: Causes, Consequences and Historical Perspectives \u2014 A Comparative Assessment of World War I and World War II",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "review",
+    "requested": [
+      1280,
+      720
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1280,
+      720
+    ],
+    "documentWidth": 1268,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 947,
+        "content": 947
+      }
+    ],
+    "title": "Assessment results",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "teacher-results",
+    "requested": [
+      1280,
+      720
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1280,
+      720
+    ],
+    "documentWidth": 1268,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "European History and International Relations: Causes, Consequences and Historical Perspectives \u2014 A Comparative Assessment of World War I and World War II",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "assessment",
+    "requested": [
+      1280,
+      720
+    ],
+    "tableActionsReachable": true,
+    "timerVisibleAfterScroll": true
+  },
+  {
+    "viewport": [
+      1280,
+      720
+    ],
+    "documentWidth": 1268,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "European History and International Relations: Causes, Consequences and Historical Perspectives \u2014 A Comparative Assessment of World War I and World War II",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "assessment-dialog",
+    "requested": [
+      1280,
+      720
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1280,
+      720
+    ],
+    "documentWidth": 1280,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Quiz submitted!",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "submission-waiting",
+    "requested": [
+      1280,
+      720
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1280,
+      720
+    ],
+    "documentWidth": 1280,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Your assessment results",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "submission-released",
+    "requested": [
+      1280,
+      720
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1280,
+      720
+    ],
+    "documentWidth": 1280,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Welcome back, Alexandria-Catherine Montgomery-Wellington.",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "empty",
+    "requested": [
+      1280,
+      720
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1280,
+      720
+    ],
+    "documentWidth": 1280,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Welcome back, Alexandria-Catherine Montgomery-Wellington.",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "error",
+    "requested": [
+      1280,
+      720
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1280,
+      720
+    ],
+    "documentWidth": 1280,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Welcome back, Alexandria-Catherine Montgomery-Wellington.",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "loading",
+    "requested": [
+      1280,
+      720
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1280,
+      720
+    ],
+    "documentWidth": 1268,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "European History and International Relations: Causes, Consequences and Historical Perspectives \u2014 A Comparative Assessment of World War I and World War II",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "schedule",
+    "requested": [
+      1280,
+      720
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1280,
+      720
+    ],
+    "documentWidth": 1268,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "European History and International Relations: Causes, Consequences and Historical Perspectives \u2014 A Comparative Assessment of World War I and World War II",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "review-actions",
+    "requested": [
+      1280,
+      720
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1280,
+      720
+    ],
+    "documentWidth": 1268,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Curriculum",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "curriculum-edit",
+    "requested": [
+      1280,
+      720
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1280,
+      720
+    ],
+    "documentWidth": 1268,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Less preparation.\nMore possibility.",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "registration-validation",
+    "requested": [
+      1280,
+      720
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1024,
+      768
+    ],
+    "documentWidth": 1024,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Less preparation.\nMore possibility.",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "login",
+    "requested": [
+      1024,
+      768
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1024,
+      768
+    ],
+    "documentWidth": 1012,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Less preparation.\nMore possibility.",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "registration",
+    "requested": [
+      1024,
+      768
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1024,
+      768
+    ],
+    "documentWidth": 1012,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 707,
+        "content": 724
+      }
+    ],
+    "title": "Welcome back, Alexandria-Catherine Montgomery-Wellington.",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "teacher-dashboard",
+    "requested": [
+      1024,
+      768
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1024,
+      768
+    ],
+    "documentWidth": 1012,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 707,
+        "content": 724
+      }
+    ],
+    "title": "Welcome back, Alexandria-Catherine Montgomery-Wellington.",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "student-dashboard",
+    "requested": [
+      1024,
+      768
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1024,
+      768
+    ],
+    "documentWidth": 1012,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 707,
+        "content": 707
+      }
+    ],
+    "title": "Classes & students",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "academics",
+    "requested": [
+      1024,
+      768
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1024,
+      768
+    ],
+    "documentWidth": 1012,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Curriculum",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "curriculum",
+    "requested": [
+      1024,
+      768
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1024,
+      768
+    ],
+    "documentWidth": 1012,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Create an AI quiz",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "create",
+    "requested": [
+      1024,
+      768
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1024,
+      768
+    ],
+    "documentWidth": 1012,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "European History and International Relations: Causes, Consequences and Historical Perspectives \u2014 A Comparative Assessment of World War I and World War II",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "review",
+    "requested": [
+      1024,
+      768
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1024,
+      768
+    ],
+    "documentWidth": 1012,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 707,
+        "content": 849
+      }
+    ],
+    "title": "Assessment results",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "teacher-results",
+    "requested": [
+      1024,
+      768
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1024,
+      768
+    ],
+    "documentWidth": 1012,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "European History and International Relations: Causes, Consequences and Historical Perspectives \u2014 A Comparative Assessment of World War I and World War II",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "assessment",
+    "requested": [
+      1024,
+      768
+    ],
+    "tableActionsReachable": true,
+    "timerVisibleAfterScroll": true
+  },
+  {
+    "viewport": [
+      1024,
+      768
+    ],
+    "documentWidth": 1012,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "European History and International Relations: Causes, Consequences and Historical Perspectives \u2014 A Comparative Assessment of World War I and World War II",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "assessment-dialog",
+    "requested": [
+      1024,
+      768
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1024,
+      768
+    ],
+    "documentWidth": 1024,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Quiz submitted!",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "submission-waiting",
+    "requested": [
+      1024,
+      768
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1024,
+      768
+    ],
+    "documentWidth": 1024,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Your assessment results",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "submission-released",
+    "requested": [
+      1024,
+      768
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1024,
+      768
+    ],
+    "documentWidth": 1012,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Welcome back, Alexandria-Catherine Montgomery-Wellington.",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "empty",
+    "requested": [
+      1024,
+      768
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1024,
+      768
+    ],
+    "documentWidth": 1012,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Welcome back, Alexandria-Catherine Montgomery-Wellington.",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "error",
+    "requested": [
+      1024,
+      768
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1024,
+      768
+    ],
+    "documentWidth": 1024,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Welcome back, Alexandria-Catherine Montgomery-Wellington.",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "loading",
+    "requested": [
+      1024,
+      768
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1024,
+      768
+    ],
+    "documentWidth": 1012,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "European History and International Relations: Causes, Consequences and Historical Perspectives \u2014 A Comparative Assessment of World War I and World War II",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "schedule",
+    "requested": [
+      1024,
+      768
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1024,
+      768
+    ],
+    "documentWidth": 1012,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "European History and International Relations: Causes, Consequences and Historical Perspectives \u2014 A Comparative Assessment of World War I and World War II",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "review-actions",
+    "requested": [
+      1024,
+      768
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1024,
+      768
+    ],
+    "documentWidth": 1012,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Curriculum",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "curriculum-edit",
+    "requested": [
+      1024,
+      768
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1024,
+      768
+    ],
+    "documentWidth": 1012,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Less preparation.\nMore possibility.",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "registration-validation",
+    "requested": [
+      1024,
+      768
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      768,
+      1024
+    ],
+    "documentWidth": 768,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Less preparation.\nMore possibility.",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "login",
+    "requested": [
+      768,
+      1024
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      768,
+      1024
+    ],
+    "documentWidth": 768,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Less preparation.\nMore possibility.",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "registration",
+    "requested": [
+      768,
+      1024
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      768,
+      1024
+    ],
+    "documentWidth": 756,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 513,
+        "content": 723
+      }
+    ],
+    "title": "Welcome back, Alexandria-Catherine Montgomery-Wellington.",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "teacher-dashboard",
+    "requested": [
+      768,
+      1024
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      768,
+      1024
+    ],
+    "documentWidth": 756,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 513,
+        "content": 723
+      }
+    ],
+    "title": "Welcome back, Alexandria-Catherine Montgomery-Wellington.",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "student-dashboard",
+    "requested": [
+      768,
+      1024
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      768,
+      1024
+    ],
+    "documentWidth": 756,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 513,
+        "content": 692
+      }
+    ],
+    "title": "Classes & students",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "academics",
+    "requested": [
+      768,
+      1024
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      768,
+      1024
+    ],
+    "documentWidth": 756,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Curriculum",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "curriculum",
+    "requested": [
+      768,
+      1024
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      768,
+      1024
+    ],
+    "documentWidth": 756,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Create an AI quiz",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "create",
+    "requested": [
+      768,
+      1024
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      768,
+      1024
+    ],
+    "documentWidth": 756,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "European History and International Relations: Causes, Consequences and Historical Perspectives \u2014 A Comparative Assessment of World War I and World War II",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "review",
+    "requested": [
+      768,
+      1024
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      768,
+      1024
+    ],
+    "documentWidth": 756,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 513,
+        "content": 848
+      }
+    ],
+    "title": "Assessment results",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "teacher-results",
+    "requested": [
+      768,
+      1024
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      768,
+      1024
+    ],
+    "documentWidth": 756,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "European History and International Relations: Causes, Consequences and Historical Perspectives \u2014 A Comparative Assessment of World War I and World War II",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "assessment",
+    "requested": [
+      768,
+      1024
+    ],
+    "tableActionsReachable": true,
+    "timerVisibleAfterScroll": true
+  },
+  {
+    "viewport": [
+      768,
+      1024
+    ],
+    "documentWidth": 756,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "European History and International Relations: Causes, Consequences and Historical Perspectives \u2014 A Comparative Assessment of World War I and World War II",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "assessment-dialog",
+    "requested": [
+      768,
+      1024
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      768,
+      1024
+    ],
+    "documentWidth": 768,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Quiz submitted!",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "submission-waiting",
+    "requested": [
+      768,
+      1024
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      768,
+      1024
+    ],
+    "documentWidth": 768,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Your assessment results",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "submission-released",
+    "requested": [
+      768,
+      1024
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      768,
+      1024
+    ],
+    "documentWidth": 768,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Welcome back, Alexandria-Catherine Montgomery-Wellington.",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "empty",
+    "requested": [
+      768,
+      1024
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      768,
+      1024
+    ],
+    "documentWidth": 768,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Welcome back, Alexandria-Catherine Montgomery-Wellington.",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "error",
+    "requested": [
+      768,
+      1024
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      768,
+      1024
+    ],
+    "documentWidth": 768,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Welcome back, Alexandria-Catherine Montgomery-Wellington.",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "loading",
+    "requested": [
+      768,
+      1024
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      768,
+      1024
+    ],
+    "documentWidth": 756,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "European History and International Relations: Causes, Consequences and Historical Perspectives \u2014 A Comparative Assessment of World War I and World War II",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "schedule",
+    "requested": [
+      768,
+      1024
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      768,
+      1024
+    ],
+    "documentWidth": 756,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "European History and International Relations: Causes, Consequences and Historical Perspectives \u2014 A Comparative Assessment of World War I and World War II",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "review-actions",
+    "requested": [
+      768,
+      1024
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      768,
+      1024
+    ],
+    "documentWidth": 756,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Curriculum",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "curriculum-edit",
+    "requested": [
+      768,
+      1024
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      768,
+      1024
+    ],
+    "documentWidth": 768,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Less preparation.\nMore possibility.",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "registration-validation",
+    "requested": [
+      768,
+      1024
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      390,
+      844
+    ],
+    "documentWidth": 390,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Less preparation.More possibility.",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "login",
+    "requested": [
+      390,
+      844
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      390,
+      844
+    ],
+    "documentWidth": 378,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Less preparation.More possibility.",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "registration",
+    "requested": [
+      390,
+      844
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      390,
+      844
+    ],
+    "documentWidth": 378,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 344,
+        "content": 692
+      }
+    ],
+    "title": "Classes & students",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "academics",
+    "requested": [
+      390,
+      844
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      390,
+      844
+    ],
+    "documentWidth": 378,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Curriculum",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "curriculum",
+    "requested": [
+      390,
+      844
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      390,
+      844
+    ],
+    "documentWidth": 378,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Create an AI quiz",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "create",
+    "requested": [
+      390,
+      844
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      390,
+      844
+    ],
+    "documentWidth": 378,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "European History and International Relations: Causes, Consequences and Historical Perspectives \u2014 A Comparative Assessment of World War I and World War II",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "review",
+    "requested": [
+      390,
+      844
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      390,
+      844
+    ],
+    "documentWidth": 378,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 344,
+        "content": 848
+      }
+    ],
+    "title": "Assessment results",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "teacher-results",
+    "requested": [
+      390,
+      844
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      390,
+      844
+    ],
+    "documentWidth": 378,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "European History and International Relations: Causes, Consequences and Historical Perspectives \u2014 A Comparative Assessment of World War I and World War II",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "assessment",
+    "requested": [
+      390,
+      844
+    ],
+    "tableActionsReachable": true,
+    "timerVisibleAfterScroll": true
+  },
+  {
+    "viewport": [
+      390,
+      844
+    ],
+    "documentWidth": 378,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "European History and International Relations: Causes, Consequences and Historical Perspectives \u2014 A Comparative Assessment of World War I and World War II",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "assessment-dialog",
+    "requested": [
+      390,
+      844
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      390,
+      844
+    ],
+    "documentWidth": 378,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Welcome back, Alexandria-Catherine Montgomery-Wellington.",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "error",
+    "requested": [
+      390,
+      844
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      390,
+      844
+    ],
+    "documentWidth": 378,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "European History and International Relations: Causes, Consequences and Historical Perspectives \u2014 A Comparative Assessment of World War I and World War II",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "schedule",
+    "requested": [
+      390,
+      844
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      390,
+      844
+    ],
+    "documentWidth": 378,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "European History and International Relations: Causes, Consequences and Historical Perspectives \u2014 A Comparative Assessment of World War I and World War II",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "review-actions",
+    "requested": [
+      390,
+      844
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      390,
+      844
+    ],
+    "documentWidth": 378,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Curriculum",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "curriculum-edit",
+    "requested": [
+      390,
+      844
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      390,
+      844
+    ],
+    "documentWidth": 378,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Less preparation.More possibility.",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "registration-validation",
+    "requested": [
+      390,
+      844
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      320,
+      568
+    ],
+    "documentWidth": 320,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Less preparation.More possibility.",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "login",
+    "requested": [
+      320,
+      568
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      320,
+      568
+    ],
+    "documentWidth": 308,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Less preparation.More possibility.",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "registration",
+    "requested": [
+      320,
+      568
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      320,
+      568
+    ],
+    "documentWidth": 308,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 274,
+        "content": 692
+      }
+    ],
+    "title": "Classes & students",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "academics",
+    "requested": [
+      320,
+      568
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      320,
+      568
+    ],
+    "documentWidth": 308,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Curriculum",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "curriculum",
+    "requested": [
+      320,
+      568
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      320,
+      568
+    ],
+    "documentWidth": 308,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Create an AI quiz",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "create",
+    "requested": [
+      320,
+      568
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      320,
+      568
+    ],
+    "documentWidth": 308,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "European History and International Relations: Causes, Consequences and Historical Perspectives \u2014 A Comparative Assessment of World War I and World War II",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "review",
+    "requested": [
+      320,
+      568
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      320,
+      568
+    ],
+    "documentWidth": 308,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 274,
+        "content": 848
+      }
+    ],
+    "title": "Assessment results",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "teacher-results",
+    "requested": [
+      320,
+      568
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      320,
+      568
+    ],
+    "documentWidth": 308,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "European History and International Relations: Causes, Consequences and Historical Perspectives \u2014 A Comparative Assessment of World War I and World War II",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "assessment",
+    "requested": [
+      320,
+      568
+    ],
+    "tableActionsReachable": true,
+    "timerVisibleAfterScroll": true
+  },
+  {
+    "viewport": [
+      320,
+      568
+    ],
+    "documentWidth": 308,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "European History and International Relations: Causes, Consequences and Historical Perspectives \u2014 A Comparative Assessment of World War I and World War II",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "assessment-dialog",
+    "requested": [
+      320,
+      568
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      320,
+      568
+    ],
+    "documentWidth": 308,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Welcome back, Alexandria-Catherine Montgomery-Wellington.",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "error",
+    "requested": [
+      320,
+      568
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      320,
+      568
+    ],
+    "documentWidth": 308,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "European History and International Relations: Causes, Consequences and Historical Perspectives \u2014 A Comparative Assessment of World War I and World War II",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "schedule",
+    "requested": [
+      320,
+      568
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      320,
+      568
+    ],
+    "documentWidth": 308,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "European History and International Relations: Causes, Consequences and Historical Perspectives \u2014 A Comparative Assessment of World War I and World War II",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "review-actions",
+    "requested": [
+      320,
+      568
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      320,
+      568
+    ],
+    "documentWidth": 308,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Curriculum",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "curriculum-edit",
+    "requested": [
+      320,
+      568
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      320,
+      568
+    ],
+    "documentWidth": 308,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Less preparation.More possibility.",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "registration-validation",
+    "requested": [
+      320,
+      568
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1920,
+      1080
+    ],
+    "documentWidth": 1908,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 1302,
+        "content": 1302
+      }
+    ],
+    "title": "My academic history",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "student-history",
+    "requested": [
+      1920,
+      1080
+    ],
+    "chartFitsViewport": true,
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1920,
+      1080
+    ],
+    "documentWidth": 1908,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "European History and International Relations: Causes, Consequences and Historical Perspectives \u2014 A Comparative Assessment of World War I and World War II",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "generation",
+    "requested": [
+      1920,
+      1080
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1920,
+      1080
+    ],
+    "documentWidth": 1908,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "European History and International Relations: Causes, Consequences and Historical Perspectives \u2014 A Comparative Assessment of World War I and World War II",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "generation-failed",
+    "requested": [
+      1920,
+      1080
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1920,
+      1080
+    ],
+    "documentWidth": 1908,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "European History and International Relations: Causes, Consequences and Historical Perspectives \u2014 A Comparative Assessment of World War I and World War II",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "monitor",
+    "requested": [
+      1920,
+      1080
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1920,
+      1080
+    ],
+    "documentWidth": 1908,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 1252,
+        "content": 1252
+      }
+    ],
+    "title": "European History and International Relations: Causes, Consequences and Historical Perspectives \u2014 A Comparative Assessment of World War I and World War II",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "closed-review",
+    "requested": [
+      1920,
+      1080
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1920,
+      1080
+    ],
+    "documentWidth": 1920,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "My profile",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "profile",
+    "requested": [
+      1920,
+      1080
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1920,
+      1080
+    ],
+    "documentWidth": 1920,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "My profile",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "student-profile",
+    "requested": [
+      1920,
+      1080
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1440,
+      900
+    ],
+    "documentWidth": 1428,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 1098,
+        "content": 1098
+      }
+    ],
+    "title": "My academic history",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "student-history",
+    "requested": [
+      1440,
+      900
+    ],
+    "chartFitsViewport": true,
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1440,
+      900
+    ],
+    "documentWidth": 1428,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "European History and International Relations: Causes, Consequences and Historical Perspectives \u2014 A Comparative Assessment of World War I and World War II",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "generation",
+    "requested": [
+      1440,
+      900
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1440,
+      900
+    ],
+    "documentWidth": 1428,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "European History and International Relations: Causes, Consequences and Historical Perspectives \u2014 A Comparative Assessment of World War I and World War II",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "generation-failed",
+    "requested": [
+      1440,
+      900
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1440,
+      900
+    ],
+    "documentWidth": 1428,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "European History and International Relations: Causes, Consequences and Historical Perspectives \u2014 A Comparative Assessment of World War I and World War II",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "monitor",
+    "requested": [
+      1440,
+      900
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1440,
+      900
+    ],
+    "documentWidth": 1428,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 1048,
+        "content": 1048
+      }
+    ],
+    "title": "European History and International Relations: Causes, Consequences and Historical Perspectives \u2014 A Comparative Assessment of World War I and World War II",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "closed-review",
+    "requested": [
+      1440,
+      900
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1440,
+      900
+    ],
+    "documentWidth": 1440,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "My profile",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "profile",
+    "requested": [
+      1440,
+      900
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1440,
+      900
+    ],
+    "documentWidth": 1440,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "My profile",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "student-profile",
+    "requested": [
+      1440,
+      900
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1366,
+      768
+    ],
+    "documentWidth": 1354,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 1028,
+        "content": 1028
+      }
+    ],
+    "title": "My academic history",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "student-history",
+    "requested": [
+      1366,
+      768
+    ],
+    "chartFitsViewport": true,
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1366,
+      768
+    ],
+    "documentWidth": 1354,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "European History and International Relations: Causes, Consequences and Historical Perspectives \u2014 A Comparative Assessment of World War I and World War II",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "generation",
+    "requested": [
+      1366,
+      768
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1366,
+      768
+    ],
+    "documentWidth": 1354,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "European History and International Relations: Causes, Consequences and Historical Perspectives \u2014 A Comparative Assessment of World War I and World War II",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "generation-failed",
+    "requested": [
+      1366,
+      768
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1366,
+      768
+    ],
+    "documentWidth": 1354,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "European History and International Relations: Causes, Consequences and Historical Perspectives \u2014 A Comparative Assessment of World War I and World War II",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "monitor",
+    "requested": [
+      1366,
+      768
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1366,
+      768
+    ],
+    "documentWidth": 1354,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 978,
+        "content": 978
+      }
+    ],
+    "title": "European History and International Relations: Causes, Consequences and Historical Perspectives \u2014 A Comparative Assessment of World War I and World War II",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "closed-review",
+    "requested": [
+      1366,
+      768
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1366,
+      768
+    ],
+    "documentWidth": 1354,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "My profile",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "profile",
+    "requested": [
+      1366,
+      768
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1366,
+      768
+    ],
+    "documentWidth": 1354,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "My profile",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "student-profile",
+    "requested": [
+      1366,
+      768
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1280,
+      720
+    ],
+    "documentWidth": 1268,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 947,
+        "content": 947
+      }
+    ],
+    "title": "My academic history",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "student-history",
+    "requested": [
+      1280,
+      720
+    ],
+    "chartFitsViewport": true,
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1280,
+      720
+    ],
+    "documentWidth": 1268,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "European History and International Relations: Causes, Consequences and Historical Perspectives \u2014 A Comparative Assessment of World War I and World War II",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "generation",
+    "requested": [
+      1280,
+      720
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1280,
+      720
+    ],
+    "documentWidth": 1268,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "European History and International Relations: Causes, Consequences and Historical Perspectives \u2014 A Comparative Assessment of World War I and World War II",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "generation-failed",
+    "requested": [
+      1280,
+      720
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1280,
+      720
+    ],
+    "documentWidth": 1268,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "European History and International Relations: Causes, Consequences and Historical Perspectives \u2014 A Comparative Assessment of World War I and World War II",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "monitor",
+    "requested": [
+      1280,
+      720
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1280,
+      720
+    ],
+    "documentWidth": 1268,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 897,
+        "content": 897
+      }
+    ],
+    "title": "European History and International Relations: Causes, Consequences and Historical Perspectives \u2014 A Comparative Assessment of World War I and World War II",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "closed-review",
+    "requested": [
+      1280,
+      720
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1280,
+      720
+    ],
+    "documentWidth": 1268,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "My profile",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "profile",
+    "requested": [
+      1280,
+      720
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1280,
+      720
+    ],
+    "documentWidth": 1268,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "My profile",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "student-profile",
+    "requested": [
+      1280,
+      720
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1024,
+      768
+    ],
+    "documentWidth": 1012,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 707,
+        "content": 721
+      }
+    ],
+    "title": "My academic history",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "student-history",
+    "requested": [
+      1024,
+      768
+    ],
+    "chartFitsViewport": true,
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1024,
+      768
+    ],
+    "documentWidth": 1012,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "European History and International Relations: Causes, Consequences and Historical Perspectives \u2014 A Comparative Assessment of World War I and World War II",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "generation",
+    "requested": [
+      1024,
+      768
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1024,
+      768
+    ],
+    "documentWidth": 1012,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "European History and International Relations: Causes, Consequences and Historical Perspectives \u2014 A Comparative Assessment of World War I and World War II",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "generation-failed",
+    "requested": [
+      1024,
+      768
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1024,
+      768
+    ],
+    "documentWidth": 1012,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "European History and International Relations: Causes, Consequences and Historical Perspectives \u2014 A Comparative Assessment of World War I and World War II",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "monitor",
+    "requested": [
+      1024,
+      768
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1024,
+      768
+    ],
+    "documentWidth": 1012,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 657,
+        "content": 673
+      }
+    ],
+    "title": "European History and International Relations: Causes, Consequences and Historical Perspectives \u2014 A Comparative Assessment of World War I and World War II",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "closed-review",
+    "requested": [
+      1024,
+      768
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1024,
+      768
+    ],
+    "documentWidth": 1012,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "My profile",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "profile",
+    "requested": [
+      1024,
+      768
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      1024,
+      768
+    ],
+    "documentWidth": 1012,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "My profile",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "student-profile",
+    "requested": [
+      1024,
+      768
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      768,
+      1024
+    ],
+    "documentWidth": 756,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 513,
+        "content": 720
+      }
+    ],
+    "title": "My academic history",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "student-history",
+    "requested": [
+      768,
+      1024
+    ],
+    "chartFitsViewport": true,
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      768,
+      1024
+    ],
+    "documentWidth": 756,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "European History and International Relations: Causes, Consequences and Historical Perspectives \u2014 A Comparative Assessment of World War I and World War II",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "generation",
+    "requested": [
+      768,
+      1024
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      768,
+      1024
+    ],
+    "documentWidth": 756,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "European History and International Relations: Causes, Consequences and Historical Perspectives \u2014 A Comparative Assessment of World War I and World War II",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "generation-failed",
+    "requested": [
+      768,
+      1024
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      768,
+      1024
+    ],
+    "documentWidth": 756,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "European History and International Relations: Causes, Consequences and Historical Perspectives \u2014 A Comparative Assessment of World War I and World War II",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "monitor",
+    "requested": [
+      768,
+      1024
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      768,
+      1024
+    ],
+    "documentWidth": 756,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 463,
+        "content": 672
+      }
+    ],
+    "title": "European History and International Relations: Causes, Consequences and Historical Perspectives \u2014 A Comparative Assessment of World War I and World War II",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "closed-review",
+    "requested": [
+      768,
+      1024
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      768,
+      1024
+    ],
+    "documentWidth": 768,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "My profile",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "profile",
+    "requested": [
+      768,
+      1024
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      768,
+      1024
+    ],
+    "documentWidth": 768,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "My profile",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "student-profile",
+    "requested": [
+      768,
+      1024
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      390,
+      844
+    ],
+    "documentWidth": 378,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 344,
+        "content": 720
+      }
+    ],
+    "title": "My academic history",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "student-history",
+    "requested": [
+      390,
+      844
+    ],
+    "chartFitsViewport": true,
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      390,
+      844
+    ],
+    "documentWidth": 378,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "European History and International Relations: Causes, Consequences and Historical Perspectives \u2014 A Comparative Assessment of World War I and World War II",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "generation",
+    "requested": [
+      390,
+      844
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      390,
+      844
+    ],
+    "documentWidth": 378,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "European History and International Relations: Causes, Consequences and Historical Perspectives \u2014 A Comparative Assessment of World War I and World War II",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "generation-failed",
+    "requested": [
+      390,
+      844
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      390,
+      844
+    ],
+    "documentWidth": 378,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "European History and International Relations: Causes, Consequences and Historical Perspectives \u2014 A Comparative Assessment of World War I and World War II",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "monitor",
+    "requested": [
+      390,
+      844
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      390,
+      844
+    ],
+    "documentWidth": 378,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 310,
+        "content": 672
+      }
+    ],
+    "title": "European History and International Relations: Causes, Consequences and Historical Perspectives \u2014 A Comparative Assessment of World War I and World War II",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "closed-review",
+    "requested": [
+      390,
+      844
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      390,
+      844
+    ],
+    "documentWidth": 378,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "My profile",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "profile",
+    "requested": [
+      390,
+      844
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      390,
+      844
+    ],
+    "documentWidth": 378,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "My profile",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "student-profile",
+    "requested": [
+      390,
+      844
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      320,
+      568
+    ],
+    "documentWidth": 308,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 274,
+        "content": 720
+      }
+    ],
+    "title": "My academic history",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "student-history",
+    "requested": [
+      320,
+      568
+    ],
+    "chartFitsViewport": true,
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      320,
+      568
+    ],
+    "documentWidth": 308,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "European History and International Relations: Causes, Consequences and Historical Perspectives \u2014 A Comparative Assessment of World War I and World War II",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "generation",
+    "requested": [
+      320,
+      568
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      320,
+      568
+    ],
+    "documentWidth": 308,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "European History and International Relations: Causes, Consequences and Historical Perspectives \u2014 A Comparative Assessment of World War I and World War II",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "generation-failed",
+    "requested": [
+      320,
+      568
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      320,
+      568
+    ],
+    "documentWidth": 308,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "European History and International Relations: Causes, Consequences and Historical Perspectives \u2014 A Comparative Assessment of World War I and World War II",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "monitor",
+    "requested": [
+      320,
+      568
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      320,
+      568
+    ],
+    "documentWidth": 308,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 240,
+        "content": 672
+      }
+    ],
+    "title": "European History and International Relations: Causes, Consequences and Historical Perspectives \u2014 A Comparative Assessment of World War I and World War II",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "closed-review",
+    "requested": [
+      320,
+      568
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      320,
+      568
+    ],
+    "documentWidth": 308,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "My profile",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "profile",
+    "requested": [
+      320,
+      568
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      320,
+      568
+    ],
+    "documentWidth": 308,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "My profile",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "student-profile",
+    "requested": [
+      320,
+      568
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      390,
+      844
+    ],
+    "documentWidth": 378,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Welcome back, Alexandria-Catherine Montgomery-Wellington.",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "empty",
+    "requested": [
+      390,
+      844
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      390,
+      844
+    ],
+    "documentWidth": 378,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Welcome back, Alexandria-Catherine Montgomery-Wellington.",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "loading",
+    "requested": [
+      390,
+      844
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      320,
+      568
+    ],
+    "documentWidth": 308,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Welcome back, Alexandria-Catherine Montgomery-Wellington.",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "empty",
+    "requested": [
+      320,
+      568
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      320,
+      568
+    ],
+    "documentWidth": 308,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Welcome back, Alexandria-Catherine Montgomery-Wellington.",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "loading",
+    "requested": [
+      320,
+      568
+    ],
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      390,
+      844
+    ],
+    "documentWidth": 378,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 344,
+        "content": 723
+      }
+    ],
+    "title": "Welcome back, Alexandria-Catherine Montgomery-Wellington.",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "teacher-dashboard",
+    "requested": [
+      390,
+      844
+    ],
+    "navigationEscapeFocusVerified": true,
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      390,
+      844
+    ],
+    "documentWidth": 378,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 344,
+        "content": 723
+      }
+    ],
+    "title": "Welcome back, Alexandria-Catherine Montgomery-Wellington.",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "student-dashboard",
+    "requested": [
+      390,
+      844
+    ],
+    "navigationEscapeFocusVerified": true,
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      320,
+      568
+    ],
+    "documentWidth": 308,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 274,
+        "content": 723
+      }
+    ],
+    "title": "Welcome back, Alexandria-Catherine Montgomery-Wellington.",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "teacher-dashboard",
+    "requested": [
+      320,
+      568
+    ],
+    "navigationEscapeFocusVerified": true,
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      320,
+      568
+    ],
+    "documentWidth": 308,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [
+      {
+        "width": 274,
+        "content": 723
+      }
+    ],
+    "title": "Welcome back, Alexandria-Catherine Montgomery-Wellington.",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "student-dashboard",
+    "requested": [
+      320,
+      568
+    ],
+    "navigationEscapeFocusVerified": true,
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      390,
+      844
+    ],
+    "documentWidth": 390,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Quiz submitted!",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "submission-waiting",
+    "requested": [
+      390,
+      844
+    ],
+    "navigationEscapeFocusVerified": true,
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      390,
+      844
+    ],
+    "documentWidth": 390,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Your assessment results",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "submission-released",
+    "requested": [
+      390,
+      844
+    ],
+    "navigationEscapeFocusVerified": true,
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      320,
+      568
+    ],
+    "documentWidth": 308,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Quiz submitted!",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "submission-waiting",
+    "requested": [
+      320,
+      568
+    ],
+    "navigationEscapeFocusVerified": true,
+    "tableActionsReachable": true
+  },
+  {
+    "viewport": [
+      320,
+      568
+    ],
+    "documentWidth": 308,
+    "overflow": false,
+    "narrowButtons": [],
+    "outside": [],
+    "tableScrollers": [],
+    "title": "Your assessment results",
+    "errors": [],
+    "warnings": [],
+    "unhandled": [],
+    "scenario": "submission-released",
+    "requested": [
+      320,
+      568
+    ],
+    "navigationEscapeFocusVerified": true,
+    "tableActionsReachable": true
+  }
+]

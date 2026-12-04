@@ -1,3 +1,5 @@
+import { nextPosition } from "./position";
+import { Link } from "react-router-dom";
 import { useState } from "react";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import {
@@ -34,7 +36,11 @@ export function CurriculumPage() {
       method?: string;
       body: unknown;
     }) => request(path, method, body),
-    onSuccess: () => cache.invalidateQueries({ queryKey: ["curriculum"] }),
+    onSuccess: () =>
+      Promise.all([
+        cache.invalidateQueries({ queryKey: ["curriculum"] }),
+        cache.invalidateQueries({ queryKey: ["academic-management"] }),
+      ]),
   });
   return (
     <>
@@ -61,13 +67,21 @@ export function CurriculumPage() {
                 academics.subjects.data?.find((s) => s.id === a.subject_id)
                   ?.name
               }
+              {a.academic_year_name ? ` · ${a.academic_year_name}` : ""}
+              {a.semester_name ? ` · ${a.semester_name}` : ""}
             </option>
           ))}
         </select>
       </label>
       {!assignment ? (
         <Empty>
-          No teaching assignments. Import your academic setup first.
+          <p>
+            No teaching assignments yet. Create one to configure your
+            curriculum.
+          </p>
+          <Link className="primary" to="/academics/assignments">
+            Create teaching assignment
+          </Link>
         </Empty>
       ) : (
         <>
@@ -75,7 +89,8 @@ export function CurriculumPage() {
             className="panel inline-form"
             onSubmit={(e) => {
               e.preventDefault();
-              const f = new FormData(e.currentTarget);
+              const form = e.currentTarget;
+              const f = new FormData(form);
               change.mutate(
                 {
                   path: "/curriculum/chapters",
@@ -85,7 +100,7 @@ export function CurriculumPage() {
                     position: Number(f.get("position")),
                   },
                 },
-                { onSuccess: () => e.currentTarget?.reset() },
+                { onSuccess: () => form.reset() },
               );
             }}
           >
@@ -105,7 +120,7 @@ export function CurriculumPage() {
                 type="number"
                 min="0"
                 required
-                defaultValue={curriculum.data?.chapters.length ?? 0}
+                defaultValue={nextPosition(curriculum.data?.chapters ?? [])}
               />
             </label>
             <button className="primary" disabled={change.isPending}>
@@ -128,8 +143,8 @@ export function CurriculumPage() {
                   )
                 }
                 busy={change.isPending}
-                onChange={(path, method, body) =>
-                  change.mutate({ path, method, body })
+                onChange={(path, method, body, onSuccess) =>
+                  change.mutate({ path, method, body }, { onSuccess })
                 }
                 classId={assignment.class_id}
                 subjectId={assignment.subject_id}
@@ -152,7 +167,12 @@ function ChapterCard({
   chapter: Chapter;
   completed: (topic: string | null) => boolean;
   busy: boolean;
-  onChange: (path: string, method: string, body: unknown) => void;
+  onChange: (
+    path: string,
+    method: string,
+    body: unknown,
+    onSuccess?: () => void,
+  ) => void;
   classId: string;
   subjectId: string;
 }) {
@@ -275,11 +295,17 @@ function ChapterCard({
         className="inline-form"
         onSubmit={(e) => {
           e.preventDefault();
-          const f = new FormData(e.currentTarget);
-          onChange(`/curriculum/chapters/${chapter.id}/topics`, "POST", {
-            title: f.get("title"),
-            position: Number(f.get("position")),
-          });
+          const form = e.currentTarget;
+          const f = new FormData(form);
+          onChange(
+            `/curriculum/chapters/${chapter.id}/topics`,
+            "POST",
+            {
+              title: f.get("title"),
+              position: Number(f.get("position")),
+            },
+            () => form.reset(),
+          );
         }}
       >
         <label>
@@ -293,7 +319,7 @@ function ChapterCard({
             type="number"
             min="0"
             required
-            defaultValue={chapter.topics.length}
+            defaultValue={nextPosition(chapter.topics)}
           />
         </label>
         <button disabled={busy}>Add topic</button>

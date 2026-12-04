@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { useNavigate } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 import { useMutation, useQuery } from "@tanstack/react-query";
 import { Sparkles } from "lucide-react";
 import { ErrorMessage, Empty, PageTitle } from "../../components/ui/Feedback";
@@ -46,7 +46,13 @@ export function CreateQuizPage() {
       />
       {!assignment ? (
         <Empty>
-          No teaching assignments are configured. Complete academic setup first.
+          <p>
+            No teaching assignments yet. Create your first teaching assignment
+            to begin configuring curriculum and assessments.
+          </p>
+          <Link className="primary" to="/academics/assignments">
+            Create teaching assignment
+          </Link>
         </Empty>
       ) : (
         <form
@@ -104,7 +110,7 @@ export function CreateQuizPage() {
                       academics.subjects.data?.find(
                         (s) => s.id === a.subject_id,
                       )?.name
-                    }
+                    }{a.academic_year_name ? ` · ${a.academic_year_name}` : ""}{a.semester_name ? ` · ${a.semester_name}` : ""}
                   </option>
                 ))}
               </select>
@@ -115,7 +121,13 @@ export function CreateQuizPage() {
             </p>
             {!curriculum.data?.chapters.length ? (
               <Empty>
-                Add curriculum and mark it completed to create an assessment.
+                <p>
+                  Add curriculum and mark topics completed to create an
+                  assessment.
+                </p>
+                <Link className="secondary" to="/curriculum">
+                  Configure curriculum
+                </Link>
               </Empty>
             ) : (
               curriculum.data.chapters.map((c) => {
@@ -193,7 +205,6 @@ export function CreateQuizPage() {
               Language
               <select name="language">
                 <option value="en">English</option>
-                <option value="sq">Albanian</option>
               </select>
             </label>
             <label>

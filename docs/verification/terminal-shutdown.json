@@ -1,0 +1,42 @@
+{
+  "status": "PASS",
+  "results": [
+    {
+      "server": "backend",
+      "cycle": 1,
+      "port": 8000,
+      "ctrl_c": "PASS",
+      "process_exited": true,
+      "port_free": true,
+      "remaining_child_pids": []
+    },
+    {
+      "server": "frontend",
+      "cycle": 1,
+      "port": 5173,
+      "ctrl_c": "PASS",
+      "process_exited": true,
+      "port_free": true,
+      "remaining_child_pids": []
+    },
+    {
+      "server": "backend",
+      "cycle": 2,
+      "port": 8000,
+      "ctrl_c": "PASS",
+      "process_exited": true,
+      "port_free": true,
+      "remaining_child_pids": []
+    },
+    {
+      "server": "frontend",
+      "cycle": 2,
+      "port": 5173,
+      "ctrl_c": "PASS",
+      "process_exited": true,
+      "port_free": true,
+      "remaining_child_pids": []
+    }
+  ],
+  "servers_left_running": false
+}

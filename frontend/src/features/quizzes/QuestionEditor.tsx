@@ -83,7 +83,8 @@ export function QuestionEditor({
             {question.options.map((o, i) => (
               <label key={o.id}>
                 Option {String.fromCharCode(65 + i)}
-                <input
+                <textarea
+                  rows={3}
                   name={`option${i}`}
                   required
                   defaultValue={o.text}
@@ -148,7 +149,7 @@ export function QuestionEditor({
               <button type="button" onClick={() => onMove(1)}>
                 Move down
               </button>
-              <button type="button" onClick={onDelete}>
+              <button className="danger" type="button" onClick={onDelete}>
                 Delete
               </button>
             </div>

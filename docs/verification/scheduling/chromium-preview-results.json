@@ -1,0 +1,9 @@
+{
+  "native_date_picker": "PASS",
+  "approval_prerequisites": "PASS",
+  "immediate_estimated_summary": "PASS",
+  "dst_gap_rejected": "PASS",
+  "midnight_and_offset_summary": "PASS",
+  "mobile_overflow": "PASS",
+  "test_timezone": "America/New_York"
+}

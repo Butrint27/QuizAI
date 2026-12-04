@@ -67,24 +67,32 @@ def configure(payload: Configuration):
 
         academic_year = get_or_add(
             AcademicYear,
-            {"name": year.name},
+            {"name": year.name, "created_by_id": None},
             {"starts_on": year.starts_on, "ends_on": year.ends_on},
         )
         semester = get_or_add(
             Semester,
-            {"academic_year_id": academic_year.id, "name": term.name},
+            {
+                "academic_year_id": academic_year.id,
+                "name": term.name,
+                "created_by_id": None,
+            },
             {"starts_on": term.starts_on, "ends_on": term.ends_on},
         )
         classes = {
             c.name: get_or_add(
                 SchoolClass,
-                {"academic_year_id": academic_year.id, "name": c.name},
+                {
+                    "academic_year_id": academic_year.id,
+                    "name": c.name,
+                    "created_by_id": None,
+                },
                 {"grade_level": c.grade_level},
             )
             for c in payload.classes
         }
         subjects = {
-            name: get_or_add(Subject, {"name": name}, {})
+            name: get_or_add(Subject, {"name": name, "created_by_id": None}, {})
             for name in payload.subjects
             if 0 < len(name) <= 100
         }

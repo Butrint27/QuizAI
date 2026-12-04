@@ -1,0 +1,50 @@
+[
+  {
+    "browser": "firefox",
+    "mode": "immediate",
+    "quiz_id": "6f3cbe39-6345-4be1-88e7-8088448fb594",
+    "attempt_id": "6ce93d28-0dc9-41d7-b793-b0f4925e0379",
+    "started_at": "2026-12-04T09:38:29.929754+00:00",
+    "deadline_at": "2026-12-04T09:39:16.243743+00:00",
+    "original_closes_at": "2026-12-04T09:39:16.243743+00:00",
+    "time_available_on_late_entry_seconds": 46.313989,
+    "attempt_status": "finalized",
+    "released_result_status": "released"
+  },
+  {
+    "browser": "firefox",
+    "mode": "scheduled",
+    "quiz_id": "6a62cd71-a623-4d9e-b4db-9f6a3f00fab2",
+    "attempt_id": "d6aaa923-9040-480b-a62e-ad4c1da62801",
+    "started_at": "2026-12-04T09:39:22.526830+00:00",
+    "deadline_at": "2026-12-04T09:40:00+00:00",
+    "original_closes_at": "2026-12-04T09:40:00+00:00",
+    "time_available_on_late_entry_seconds": 37.47317,
+    "attempt_status": "finalized",
+    "released_result_status": "released"
+  },
+  {
+    "browser": "chromium",
+    "mode": "immediate",
+    "quiz_id": "ab134a15-a0d3-46ab-9f25-ca48b4037ace",
+    "attempt_id": "2fc0fd9d-d89d-4b7a-9fe1-93a18affb804",
+    "started_at": "2026-12-04T09:38:43.420048+00:00",
+    "deadline_at": "2026-12-04T09:39:30.701209+00:00",
+    "original_closes_at": "2026-12-04T09:39:30.701209+00:00",
+    "time_available_on_late_entry_seconds": 47.281161,
+    "attempt_status": "finalized",
+    "released_result_status": "released"
+  },
+  {
+    "browser": "chromium",
+    "mode": "scheduled",
+    "quiz_id": "f1e70512-eabc-4a08-a513-535936daea19",
+    "attempt_id": "37b110d6-54e6-4f06-b892-f69325f0ef75",
+    "started_at": "2026-12-04T09:39:36.734803+00:00",
+    "deadline_at": "2026-12-04T09:40:00+00:00",
+    "original_closes_at": "2026-12-04T09:40:00+00:00",
+    "time_available_on_late_entry_seconds": 23.265197,
+    "attempt_status": "finalized",
+    "released_result_status": "released"
+  }
+]

@@ -1,4 +1,4 @@
-from datetime import datetime
+from datetime import datetime, timedelta
 from decimal import Decimal
 from typing import Literal
 from uuid import UUID
@@ -45,14 +45,39 @@ class QuestionInput(BaseModel):
 
 
 class ScheduleInput(BaseModel):
-    opens_at: datetime
-    closes_at: datetime
+    model_config = ConfigDict(extra="forbid")
+    schedule_mode: Literal["immediate", "scheduled"] = "scheduled"
+    duration_minutes: int | None = Field(default=None, ge=1, le=1440, strict=True)
+    opens_at: datetime | None = None
+    closes_at: datetime | None = None
 
     @model_validator(mode="after")
     def schedule(self):
+        if self.schedule_mode == "immediate":
+            if (
+                self.duration_minutes is None
+                or self.opens_at is not None
+                or self.closes_at is not None
+            ):
+                raise ValueError(
+                    "Immediate publishing requires a duration and no client timestamps."
+                )
+            return self
+        if self.opens_at is None or self.opens_at.utcoffset() is None:
+            raise ValueError("Provide a timezone-aware opening time.")
+        if self.duration_minutes is not None:
+            if self.closes_at is not None:
+                raise ValueError("Provide a duration or a closing time, not both.")
+            try:
+                self.opens_at + timedelta(minutes=self.duration_minutes)
+            except OverflowError:
+                raise ValueError(
+                    "The closing time exceeds the supported date range."
+                ) from None
+            return self
         if (
-            self.opens_at.tzinfo is None
-            or self.closes_at.tzinfo is None
+            self.closes_at is None
+            or self.closes_at.utcoffset() is None
             or self.closes_at <= self.opens_at
         ):
             raise ValueError(

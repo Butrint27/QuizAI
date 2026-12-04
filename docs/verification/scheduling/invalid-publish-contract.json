@@ -1,0 +1,245 @@
+{
+  "cases": [
+    {
+      "case": "missing duration",
+      "method": "POST",
+      "endpoint": "/api/v1/quizzes/9835066c-ebbd-457b-aa28-9d2aa68bb830/publish",
+      "request": {
+        "schedule_mode": "immediate"
+      },
+      "expected_status": 422,
+      "actual_status": 422,
+      "response": {
+        "detail": [
+          {
+            "loc": [
+              "body"
+            ],
+            "msg": "Invalid value.",
+            "type": "value_error"
+          }
+        ]
+      }
+    },
+    {
+      "case": "zero duration",
+      "method": "POST",
+      "endpoint": "/api/v1/quizzes/9835066c-ebbd-457b-aa28-9d2aa68bb830/publish",
+      "request": {
+        "schedule_mode": "immediate",
+        "duration_minutes": 0
+      },
+      "expected_status": 422,
+      "actual_status": 422,
+      "response": {
+        "detail": [
+          {
+            "loc": [
+              "body",
+              "duration_minutes"
+            ],
+            "msg": "Invalid value.",
+            "type": "greater_than_equal"
+          }
+        ]
+      }
+    },
+    {
+      "case": "fractional duration",
+      "method": "POST",
+      "endpoint": "/api/v1/quizzes/9835066c-ebbd-457b-aa28-9d2aa68bb830/publish",
+      "request": {
+        "schedule_mode": "immediate",
+        "duration_minutes": 1.5
+      },
+      "expected_status": 422,
+      "actual_status": 422,
+      "response": {
+        "detail": [
+          {
+            "loc": [
+              "body",
+              "duration_minutes"
+            ],
+            "msg": "Invalid value.",
+            "type": "int_type"
+          }
+        ]
+      }
+    },
+    {
+      "case": "excessive duration",
+      "method": "POST",
+      "endpoint": "/api/v1/quizzes/9835066c-ebbd-457b-aa28-9d2aa68bb830/publish",
+      "request": {
+        "schedule_mode": "immediate",
+        "duration_minutes": 1441
+      },
+      "expected_status": 422,
+      "actual_status": 422,
+      "response": {
+        "detail": [
+          {
+            "loc": [
+              "body",
+              "duration_minutes"
+            ],
+            "msg": "Invalid value.",
+            "type": "less_than_equal"
+          }
+        ]
+      }
+    },
+    {
+      "case": "client-controlled immediate opening",
+      "method": "POST",
+      "endpoint": "/api/v1/quizzes/9835066c-ebbd-457b-aa28-9d2aa68bb830/publish",
+      "request": {
+        "schedule_mode": "immediate",
+        "duration_minutes": 1,
+        "opens_at": "2030-01-01T10:00:00Z"
+      },
+      "expected_status": 422,
+      "actual_status": 422,
+      "response": {
+        "detail": [
+          {
+            "loc": [
+              "body"
+            ],
+            "msg": "Invalid value.",
+            "type": "value_error"
+          }
+        ]
+      }
+    },
+    {
+      "case": "timezone missing",
+      "method": "POST",
+      "endpoint": "/api/v1/quizzes/9835066c-ebbd-457b-aa28-9d2aa68bb830/publish",
+      "request": {
+        "duration_minutes": 1,
+        "opens_at": "2030-01-01T10:00:00"
+      },
+      "expected_status": 422,
+      "actual_status": 422,
+      "response": {
+        "detail": [
+          {
+            "loc": [
+              "body"
+            ],
+            "msg": "Invalid value.",
+            "type": "value_error"
+          }
+        ]
+      }
+    },
+    {
+      "case": "invalid hour",
+      "method": "POST",
+      "endpoint": "/api/v1/quizzes/9835066c-ebbd-457b-aa28-9d2aa68bb830/publish",
+      "request": {
+        "duration_minutes": 1,
+        "opens_at": "2030-01-01T25:00:00Z"
+      },
+      "expected_status": 422,
+      "actual_status": 422,
+      "response": {
+        "detail": [
+          {
+            "loc": [
+              "body",
+              "opens_at"
+            ],
+            "msg": "Invalid value.",
+            "type": "datetime_from_date_parsing"
+          }
+        ]
+      }
+    },
+    {
+      "case": "invalid date",
+      "method": "POST",
+      "endpoint": "/api/v1/quizzes/9835066c-ebbd-457b-aa28-9d2aa68bb830/publish",
+      "request": {
+        "duration_minutes": 1,
+        "opens_at": "2030-02-30T10:00:00Z"
+      },
+      "expected_status": 422,
+      "actual_status": 422,
+      "response": {
+        "detail": [
+          {
+            "loc": [
+              "body",
+              "opens_at"
+            ],
+            "msg": "Invalid value.",
+            "type": "datetime_from_date_parsing"
+          }
+        ]
+      }
+    },
+    {
+      "case": "ambiguous duration/closing",
+      "method": "POST",
+      "endpoint": "/api/v1/quizzes/9835066c-ebbd-457b-aa28-9d2aa68bb830/publish",
+      "request": {
+        "duration_minutes": 1,
+        "opens_at": "2030-01-01T10:00:00Z",
+        "closes_at": "2030-01-01T11:00:00Z"
+      },
+      "expected_status": 422,
+      "actual_status": 422,
+      "response": {
+        "detail": [
+          {
+            "loc": [
+              "body"
+            ],
+            "msg": "Invalid value.",
+            "type": "value_error"
+          }
+        ]
+      }
+    },
+    {
+      "case": "past opening",
+      "method": "POST",
+      "endpoint": "/api/v1/quizzes/9835066c-ebbd-457b-aa28-9d2aa68bb830/publish",
+      "request": {
+        "duration_minutes": 1,
+        "opens_at": "2000-01-01T10:00:00Z"
+      },
+      "expected_status": 422,
+      "actual_status": 422,
+      "response": {
+        "detail": "Schedule opening in the future."
+      }
+    },
+    {
+      "case": "closing overflow",
+      "method": "POST",
+      "endpoint": "/api/v1/quizzes/9835066c-ebbd-457b-aa28-9d2aa68bb830/publish",
+      "request": {
+        "duration_minutes": 20,
+        "opens_at": "9999-12-31T23:59:00Z"
+      },
+      "expected_status": 422,
+      "actual_status": 422,
+      "response": {
+        "detail": [
+          {
+            "loc": [
+              "body"
+            ],
+            "msg": "Invalid value.",
+            "type": "value_error"
+          }
+        ]
+      }
+    }
+  ],
+  "unpublished_after_all_requests": true
+}

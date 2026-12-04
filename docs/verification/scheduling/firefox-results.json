@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "browser": "firefox",
+  "results": [
+    {
+      "quiz_id": "6f3cbe39-6345-4be1-88e7-8088448fb594",
+      "mode": "immediate",
+      "opens_at": "2026-12-04T09:38:16.243743+00:00",
+      "closes_at": "2026-12-04T09:39:16.243743+00:00",
+      "published_at": "2026-12-04T09:38:16.243743+00:00",
+      "timezone": "America/New_York",
+      "midnight_and_offset_summary": "PASS",
+      "invalid_duration_and_incomplete_date": "PASS",
+      "attempt_id": "6ce93d28-0dc9-41d7-b793-b0f4925e0379",
+      "late_entry_shared_deadline": "PASS",
+      "automatic_closure_and_release": "PASS"
+    },
+    {
+      "quiz_id": "6a62cd71-a623-4d9e-b4db-9f6a3f00fab2",
+      "mode": "scheduled",
+      "opens_at": "2026-12-04T09:39:00+00:00",
+      "closes_at": "2026-12-04T09:40:00+00:00",
+      "published_at": "2026-12-04T09:38:18.534337+00:00",
+      "timezone": "America/New_York",
+      "midnight_and_offset_summary": "PASS",
+      "invalid_duration_and_incomplete_date": "PASS",
+      "attempt_id": "d6aaa923-9040-480b-a62e-ad4c1da62801",
+      "late_entry_shared_deadline": "PASS",
+      "automatic_closure_and_release": "PASS"
+    }
+  ]
+}

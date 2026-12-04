@@ -1,0 +1,17 @@
+{
+  "api_ready": {
+    "status": "ready"
+  },
+  "running_schedule_schema_matches_saved_openapi": true,
+  "ports": {
+    "api": 8000,
+    "frontend": 5173
+  },
+  "default_model_changed": false,
+  "schema_migration_added": false,
+  "existing_workers": {
+    "generation_pid": 300619,
+    "finalization_pid": 300894,
+    "restarted": false
+  }
+}

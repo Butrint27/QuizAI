@@ -1,0 +1,8 @@
+{
+  "before_management_registered": false,
+  "after_management_registered": true,
+  "current_source_and_running_paths_equal": true,
+  "ready": {
+    "status": "ready"
+  }
+}

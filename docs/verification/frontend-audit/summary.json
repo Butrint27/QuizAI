@@ -1,0 +1,65 @@
+{
+  "rendered_scenarios": 27,
+  "viewport_sizes": [
+    [
+      320,
+      568
+    ],
+    [
+      390,
+      844
+    ],
+    [
+      768,
+      1024
+    ],
+    [
+      1024,
+      768
+    ],
+    [
+      1280,
+      720
+    ],
+    [
+      1366,
+      768
+    ],
+    [
+      1440,
+      900
+    ],
+    [
+      1920,
+      1080
+    ]
+  ],
+  "final_page_state_measurements": 216,
+  "viewport_mismatches": 0,
+  "page_width_overflows": 0,
+  "out_of_bounds_containers": 0,
+  "captured_console_errors": 0,
+  "captured_console_warnings": 0,
+  "unmapped_fixture_requests": 0,
+  "button_height_failures": 0,
+  "table_end_column_checks_passed": true,
+  "sticky_timer_checks": 8,
+  "sticky_timer_checks_passed": true,
+  "chart_fit_checks": 8,
+  "chart_fit_checks_passed": true,
+  "native_mobile_escape_focus_checks_passed": 8,
+  "backend_unit_tests": {
+    "passed": 121,
+    "failed": 0,
+    "skipped": 0
+  },
+  "frontend_unit_tests": {
+    "passed": 25,
+    "failed": 0,
+    "skipped": 0
+  },
+  "typecheck": "passed",
+  "frontend_lint": "passed",
+  "production_build": "passed",
+  "api_mode": "isolated browser fixtures; no academic writes or real inference"
+}

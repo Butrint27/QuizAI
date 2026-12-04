@@ -25,9 +25,14 @@ export function AuthPage({ registering = false }: { registering?: boolean }) {
   const classes = useQuery({
     queryKey: ["registration-classes"],
     queryFn: () =>
-      request<{ id: string; name: string; grade_level: number }[]>(
-        "/auth/classes",
-      ),
+      request<
+        {
+          id: string;
+          name: string;
+          grade_level: number;
+          academic_year_name?: string;
+        }[]
+      >("/auth/classes"),
     enabled: registering,
   });
   if (auth.user) return <Navigate to="/dashboard" replace />;
@@ -157,6 +162,9 @@ export function AuthPage({ registering = false }: { registering?: boolean }) {
                       {classes.data?.map((c) => (
                         <option key={c.id} value={c.id}>
                           {c.name} · Grade {c.grade_level}
+                          {c.academic_year_name
+                            ? ` · ${c.academic_year_name}`
+                            : ""}
                         </option>
                       ))}
                     </select>
@@ -195,9 +203,6 @@ export function AuthPage({ registering = false }: { registering?: boolean }) {
               {registering ? "Sign in" : "Register as a student"}
             </Link>
           </p>
-          <Link className="muted" to="/system">
-            Check local service status
-          </Link>
         </div>
       </div>
     </div>

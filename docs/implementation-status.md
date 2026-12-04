@@ -1,5 +1,12 @@
 # Current implementation and runtime status
 
+**Scheduling update (2026-12-04):** Immediate/server-timed and future scheduling, minute-only 24-hour controls, preset/custom duration and calculated close are verified in Firefox and Chromium. Four actual late-entry/automatic-close scenarios passed; 170 backend / 61 frontend tests, lint, type checking and production build pass. See [scheduling.md](scheduling.md) for actual evidence and limits. Earlier reports below retain their historical scope.
+
+**Current critical verification:** Ownership migration `4b72c8d901ef` is applied; schema drift checks pass. The full 32-step graphical fresh-teacher workflow and existing fictional-teacher browser checks passed against real services. 152 backend / 55 frontend tests, lint, type checking and production build pass. See [critical-functional-audit.md](critical-functional-audit.md) for the stale-process root cause, actual screenshots, API matrix and optional branches explicitly not verified live.
+
+The earlier status below is historical evidence, not acceptance of the corrected new-teacher workflow.
+
+
 
 **Final scope/readiness update:** English only; Albanian is postponed. The final isolated rerun passed **121 backend tests and 11 frontend tests**, without integration/build/lint/browser/inference execution. See [final-readiness.md](final-readiness.md) for current offline findings, limits and four-process startup commands. Earlier runtime results below are historical evidence.
 

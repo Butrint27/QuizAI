@@ -23,8 +23,17 @@ from app.db.base import Base, Identity, Timestamps
 class AcademicYear(Identity, Timestamps, Base):
     __tablename__ = "academic_years"
     __table_args__ = (
-        UniqueConstraint("name"),
+        UniqueConstraint("created_by_id", "name"),
+        Index(
+            "uq_academic_years_legacy_name",
+            "name",
+            unique=True,
+            postgresql_where=text("created_by_id IS NULL"),
+        ),
         CheckConstraint("ends_on > starts_on", name="date_range"),
+    )
+    created_by_id: Mapped[UUID | None] = mapped_column(
+        ForeignKey("users.id", ondelete="RESTRICT"), index=True
     )
     name: Mapped[str] = mapped_column(String(50))
     starts_on: Mapped[date] = mapped_column(Date)
@@ -45,6 +54,9 @@ class Semester(Identity, Timestamps, Base):
         UniqueConstraint("id", "academic_year_id"),
         CheckConstraint("ends_on > starts_on", name="date_range"),
     )
+    created_by_id: Mapped[UUID | None] = mapped_column(
+        ForeignKey("users.id", ondelete="RESTRICT"), index=True
+    )
     academic_year_id: Mapped[UUID] = mapped_column(
         ForeignKey("academic_years.id", ondelete="RESTRICT")
     )
@@ -62,6 +74,9 @@ class SchoolClass(Identity, Timestamps, Base):
         UniqueConstraint("id", "academic_year_id"),
         CheckConstraint("grade_level BETWEEN 9 AND 12", name="grade_level"),
     )
+    created_by_id: Mapped[UUID | None] = mapped_column(
+        ForeignKey("users.id", ondelete="RESTRICT"), index=True
+    )
     academic_year_id: Mapped[UUID] = mapped_column(
         ForeignKey("academic_years.id", ondelete="RESTRICT")
     )
@@ -76,7 +91,18 @@ class SchoolClass(Identity, Timestamps, Base):
 
 class Subject(Identity, Timestamps, Base):
     __tablename__ = "subjects"
-    __table_args__ = (UniqueConstraint("name"),)
+    __table_args__ = (
+        UniqueConstraint("created_by_id", "name"),
+        Index(
+            "uq_subjects_legacy_name",
+            "name",
+            unique=True,
+            postgresql_where=text("created_by_id IS NULL"),
+        ),
+    )
+    created_by_id: Mapped[UUID | None] = mapped_column(
+        ForeignKey("users.id", ondelete="RESTRICT"), index=True
+    )
     name: Mapped[str] = mapped_column(String(100))
     description: Mapped[str | None] = mapped_column(Text)
     is_active: Mapped[bool] = mapped_column(Boolean, server_default=text("true"))

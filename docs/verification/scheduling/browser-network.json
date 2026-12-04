@@ -1,0 +1,1188 @@
+[
+  {
+    "phase": "chromium_teacher_scheduling",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/me",
+    "status": 401,
+    "source": "native Chromium Playwright response event"
+  },
+  {
+    "phase": "chromium_teacher_scheduling",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/me",
+    "status": 401,
+    "source": "native Chromium Playwright response event"
+  },
+  {
+    "phase": "chromium_teacher_scheduling",
+    "method": "POST",
+    "url": "http://localhost:8000/api/v1/auth/login",
+    "status": 200,
+    "source": "native Chromium Playwright response event"
+  },
+  {
+    "phase": "chromium_teacher_scheduling",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/me",
+    "status": 200,
+    "source": "native Chromium Playwright response event"
+  },
+  {
+    "phase": "chromium_teacher_scheduling",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/me",
+    "status": 200,
+    "source": "native Chromium Playwright response event"
+  },
+  {
+    "phase": "chromium_teacher_scheduling",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/ai/quizzes/ab134a15-a0d3-46ab-9f25-ca48b4037ace/jobs",
+    "status": 200,
+    "source": "native Chromium Playwright response event"
+  },
+  {
+    "phase": "chromium_teacher_scheduling",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/quizzes/ab134a15-a0d3-46ab-9f25-ca48b4037ace",
+    "status": 200,
+    "source": "native Chromium Playwright response event"
+  },
+  {
+    "phase": "chromium_teacher_scheduling",
+    "method": "POST",
+    "url": "http://localhost:8000/api/v1/quizzes/ab134a15-a0d3-46ab-9f25-ca48b4037ace/publish",
+    "status": 200,
+    "source": "native Chromium Playwright response event"
+  },
+  {
+    "phase": "chromium_teacher_scheduling",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/quizzes/ab134a15-a0d3-46ab-9f25-ca48b4037ace",
+    "status": 200,
+    "source": "native Chromium Playwright response event"
+  },
+  {
+    "phase": "chromium_teacher_scheduling",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/ai/quizzes/ab134a15-a0d3-46ab-9f25-ca48b4037ace/jobs",
+    "status": 200,
+    "source": "native Chromium Playwright response event"
+  },
+  {
+    "phase": "chromium_teacher_scheduling",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/quizzes/ab134a15-a0d3-46ab-9f25-ca48b4037ace/monitor",
+    "status": 200,
+    "source": "native Chromium Playwright response event"
+  },
+  {
+    "phase": "chromium_teacher_scheduling",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/quizzes/ab134a15-a0d3-46ab-9f25-ca48b4037ace",
+    "status": 200,
+    "source": "native Chromium Playwright response event"
+  },
+  {
+    "phase": "chromium_teacher_scheduling",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/me",
+    "status": 200,
+    "source": "native Chromium Playwright response event"
+  },
+  {
+    "phase": "chromium_teacher_scheduling",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/me",
+    "status": 200,
+    "source": "native Chromium Playwright response event"
+  },
+  {
+    "phase": "chromium_teacher_scheduling",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/ai/quizzes/f1e70512-eabc-4a08-a513-535936daea19/jobs",
+    "status": 200,
+    "source": "native Chromium Playwright response event"
+  },
+  {
+    "phase": "chromium_teacher_scheduling",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/quizzes/f1e70512-eabc-4a08-a513-535936daea19",
+    "status": 200,
+    "source": "native Chromium Playwright response event"
+  },
+  {
+    "phase": "chromium_teacher_scheduling",
+    "method": "POST",
+    "url": "http://localhost:8000/api/v1/quizzes/f1e70512-eabc-4a08-a513-535936daea19/publish",
+    "status": 200,
+    "source": "native Chromium Playwright response event"
+  },
+  {
+    "phase": "chromium_teacher_scheduling",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/ai/quizzes/f1e70512-eabc-4a08-a513-535936daea19/jobs",
+    "status": 200,
+    "source": "native Chromium Playwright response event"
+  },
+  {
+    "phase": "chromium_teacher_scheduling",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/quizzes/f1e70512-eabc-4a08-a513-535936daea19",
+    "status": 200,
+    "source": "native Chromium Playwright response event"
+  },
+  {
+    "phase": "chromium_teacher_scheduling",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/quizzes/f1e70512-eabc-4a08-a513-535936daea19/monitor",
+    "status": 200,
+    "source": "native Chromium Playwright response event"
+  },
+  {
+    "phase": "chromium_teacher_scheduling",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/quizzes/f1e70512-eabc-4a08-a513-535936daea19",
+    "status": 200,
+    "source": "native Chromium Playwright response event"
+  },
+  {
+    "phase": "chromium_late_entry_closure",
+    "method": "POST",
+    "url": "http://localhost:8000/api/v1/auth/logout",
+    "status": 204,
+    "source": "native Chromium Playwright response event"
+  },
+  {
+    "phase": "chromium_late_entry_closure",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/me",
+    "status": 401,
+    "source": "native Chromium Playwright response event"
+  },
+  {
+    "phase": "chromium_late_entry_closure",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/me",
+    "status": 401,
+    "source": "native Chromium Playwright response event"
+  },
+  {
+    "phase": "chromium_late_entry_closure",
+    "method": "POST",
+    "url": "http://localhost:8000/api/v1/auth/login",
+    "status": 200,
+    "source": "native Chromium Playwright response event"
+  },
+  {
+    "phase": "chromium_late_entry_closure",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/academics/classes",
+    "status": 200,
+    "source": "native Chromium Playwright response event"
+  },
+  {
+    "phase": "chromium_late_entry_closure",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/academics/subjects",
+    "status": 200,
+    "source": "native Chromium Playwright response event"
+  },
+  {
+    "phase": "chromium_late_entry_closure",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/academics/context",
+    "status": 200,
+    "source": "native Chromium Playwright response event"
+  },
+  {
+    "phase": "chromium_late_entry_closure",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/quizzes",
+    "status": 200,
+    "source": "native Chromium Playwright response event"
+  },
+  {
+    "phase": "chromium_late_entry_closure",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/me",
+    "status": 200,
+    "source": "native Chromium Playwright response event"
+  },
+  {
+    "phase": "chromium_late_entry_closure",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/me",
+    "status": 200,
+    "source": "native Chromium Playwright response event"
+  },
+  {
+    "phase": "chromium_late_entry_closure",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/academics/context",
+    "status": 200,
+    "source": "native Chromium Playwright response event"
+  },
+  {
+    "phase": "chromium_late_entry_closure",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/academics/subjects",
+    "status": 200,
+    "source": "native Chromium Playwright response event"
+  },
+  {
+    "phase": "chromium_late_entry_closure",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/quizzes",
+    "status": 200,
+    "source": "native Chromium Playwright response event"
+  },
+  {
+    "phase": "chromium_late_entry_closure",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/academics/classes",
+    "status": 200,
+    "source": "native Chromium Playwright response event"
+  },
+  {
+    "phase": "chromium_late_entry_closure",
+    "method": "POST",
+    "url": "http://localhost:8000/api/v1/quizzes/ab134a15-a0d3-46ab-9f25-ca48b4037ace/attempts",
+    "status": 200,
+    "source": "native Chromium Playwright response event"
+  },
+  {
+    "phase": "chromium_late_entry_closure",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/attempts/2fc0fd9d-d89d-4b7a-9fe1-93a18affb804",
+    "status": 200,
+    "source": "native Chromium Playwright response event"
+  },
+  {
+    "phase": "chromium_late_entry_closure",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/attempts/2fc0fd9d-d89d-4b7a-9fe1-93a18affb804/result",
+    "status": 200,
+    "source": "native Chromium Playwright response event"
+  },
+  {
+    "phase": "chromium_late_entry_closure",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/attempts/2fc0fd9d-d89d-4b7a-9fe1-93a18affb804",
+    "status": 200,
+    "source": "native Chromium Playwright response event"
+  },
+  {
+    "phase": "chromium_late_entry_closure",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/attempts/2fc0fd9d-d89d-4b7a-9fe1-93a18affb804",
+    "status": 200,
+    "source": "native Chromium Playwright response event"
+  },
+  {
+    "phase": "chromium_late_entry_closure",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/attempts/2fc0fd9d-d89d-4b7a-9fe1-93a18affb804",
+    "status": 200,
+    "source": "native Chromium Playwright response event"
+  },
+  {
+    "phase": "chromium_late_entry_closure",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/attempts/2fc0fd9d-d89d-4b7a-9fe1-93a18affb804",
+    "status": 200,
+    "source": "native Chromium Playwright response event"
+  },
+  {
+    "phase": "chromium_late_entry_closure",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/attempts/2fc0fd9d-d89d-4b7a-9fe1-93a18affb804/result",
+    "status": 200,
+    "source": "native Chromium Playwright response event"
+  },
+  {
+    "phase": "chromium_late_entry_closure",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/me",
+    "status": 200,
+    "source": "native Chromium Playwright response event"
+  },
+  {
+    "phase": "chromium_late_entry_closure",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/me",
+    "status": 200,
+    "source": "native Chromium Playwright response event"
+  },
+  {
+    "phase": "chromium_late_entry_closure",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/academics/subjects",
+    "status": 200,
+    "source": "native Chromium Playwright response event"
+  },
+  {
+    "phase": "chromium_late_entry_closure",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/academics/classes",
+    "status": 200,
+    "source": "native Chromium Playwright response event"
+  },
+  {
+    "phase": "chromium_late_entry_closure",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/academics/context",
+    "status": 200,
+    "source": "native Chromium Playwright response event"
+  },
+  {
+    "phase": "chromium_late_entry_closure",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/quizzes",
+    "status": 200,
+    "source": "native Chromium Playwright response event"
+  },
+  {
+    "phase": "chromium_late_entry_closure",
+    "method": "POST",
+    "url": "http://localhost:8000/api/v1/quizzes/f1e70512-eabc-4a08-a513-535936daea19/attempts",
+    "status": 200,
+    "source": "native Chromium Playwright response event"
+  },
+  {
+    "phase": "chromium_late_entry_closure",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/attempts/37b110d6-54e6-4f06-b892-f69325f0ef75",
+    "status": 200,
+    "source": "native Chromium Playwright response event"
+  },
+  {
+    "phase": "chromium_late_entry_closure",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/attempts/37b110d6-54e6-4f06-b892-f69325f0ef75/result",
+    "status": 200,
+    "source": "native Chromium Playwright response event"
+  },
+  {
+    "phase": "chromium_late_entry_closure",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/attempts/37b110d6-54e6-4f06-b892-f69325f0ef75",
+    "status": 200,
+    "source": "native Chromium Playwright response event"
+  },
+  {
+    "phase": "chromium_late_entry_closure",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/attempts/37b110d6-54e6-4f06-b892-f69325f0ef75",
+    "status": 200,
+    "source": "native Chromium Playwright response event"
+  },
+  {
+    "phase": "chromium_late_entry_closure",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/attempts/37b110d6-54e6-4f06-b892-f69325f0ef75/result",
+    "status": 200,
+    "source": "native Chromium Playwright response event"
+  },
+  {
+    "phase": "chromium_late_entry_closure",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/attempts/37b110d6-54e6-4f06-b892-f69325f0ef75/result",
+    "status": 200,
+    "source": "native Chromium Playwright response event"
+  },
+  {
+    "phase": "firefox_teacher_scheduling",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/me",
+    "status": 401,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "firefox_teacher_scheduling",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/me",
+    "status": 401,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "firefox_teacher_scheduling",
+    "method": "OPTIONS",
+    "url": "http://localhost:8000/api/v1/auth/login",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "firefox_teacher_scheduling",
+    "method": "POST",
+    "url": "http://localhost:8000/api/v1/auth/login",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "firefox_teacher_scheduling",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/me",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "firefox_teacher_scheduling",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/me",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "firefox_teacher_scheduling",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/ai/quizzes/6f3cbe39-6345-4be1-88e7-8088448fb594/jobs",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "firefox_teacher_scheduling",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/quizzes/6f3cbe39-6345-4be1-88e7-8088448fb594",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "firefox_teacher_scheduling",
+    "method": "OPTIONS",
+    "url": "http://localhost:8000/api/v1/quizzes/6f3cbe39-6345-4be1-88e7-8088448fb594/publish",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "firefox_teacher_scheduling",
+    "method": "POST",
+    "url": "http://localhost:8000/api/v1/quizzes/6f3cbe39-6345-4be1-88e7-8088448fb594/publish",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "firefox_teacher_scheduling",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/quizzes/6f3cbe39-6345-4be1-88e7-8088448fb594",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "firefox_teacher_scheduling",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/ai/quizzes/6f3cbe39-6345-4be1-88e7-8088448fb594/jobs",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "firefox_teacher_scheduling",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/quizzes/6f3cbe39-6345-4be1-88e7-8088448fb594/monitor",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "firefox_teacher_scheduling",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/quizzes/6f3cbe39-6345-4be1-88e7-8088448fb594",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "firefox_teacher_scheduling",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/me",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "firefox_teacher_scheduling",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/me",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "firefox_teacher_scheduling",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/quizzes/6a62cd71-a623-4d9e-b4db-9f6a3f00fab2",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "firefox_teacher_scheduling",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/ai/quizzes/6a62cd71-a623-4d9e-b4db-9f6a3f00fab2/jobs",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "firefox_teacher_scheduling",
+    "method": "OPTIONS",
+    "url": "http://localhost:8000/api/v1/quizzes/6a62cd71-a623-4d9e-b4db-9f6a3f00fab2/publish",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "firefox_teacher_scheduling",
+    "method": "POST",
+    "url": "http://localhost:8000/api/v1/quizzes/6a62cd71-a623-4d9e-b4db-9f6a3f00fab2/publish",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "firefox_teacher_scheduling",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/ai/quizzes/6a62cd71-a623-4d9e-b4db-9f6a3f00fab2/jobs",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "firefox_teacher_scheduling",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/quizzes/6a62cd71-a623-4d9e-b4db-9f6a3f00fab2",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "firefox_teacher_scheduling",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/quizzes/6a62cd71-a623-4d9e-b4db-9f6a3f00fab2/monitor",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "firefox_teacher_scheduling",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/quizzes/6a62cd71-a623-4d9e-b4db-9f6a3f00fab2",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "firefox_late_entry_closure",
+    "method": "OPTIONS",
+    "url": "http://localhost:8000/api/v1/auth/logout",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "firefox_late_entry_closure",
+    "method": "POST",
+    "url": "http://localhost:8000/api/v1/auth/logout",
+    "status": 204,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "firefox_late_entry_closure",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/me",
+    "status": 401,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "firefox_late_entry_closure",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/me",
+    "status": 401,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "firefox_late_entry_closure",
+    "method": "POST",
+    "url": "http://localhost:8000/api/v1/auth/login",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "firefox_late_entry_closure",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/academics/subjects",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "firefox_late_entry_closure",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/academics/context",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "firefox_late_entry_closure",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/quizzes",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "firefox_late_entry_closure",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/academics/classes",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "firefox_late_entry_closure",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/me",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "firefox_late_entry_closure",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/me",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "firefox_late_entry_closure",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/academics/classes",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "firefox_late_entry_closure",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/academics/subjects",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "firefox_late_entry_closure",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/academics/context",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "firefox_late_entry_closure",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/quizzes",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "firefox_late_entry_closure",
+    "method": "OPTIONS",
+    "url": "http://localhost:8000/api/v1/quizzes/6f3cbe39-6345-4be1-88e7-8088448fb594/attempts",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "firefox_late_entry_closure",
+    "method": "POST",
+    "url": "http://localhost:8000/api/v1/quizzes/6f3cbe39-6345-4be1-88e7-8088448fb594/attempts",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "firefox_late_entry_closure",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/attempts/6ce93d28-0dc9-41d7-b793-b0f4925e0379",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "firefox_late_entry_closure",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/attempts/6ce93d28-0dc9-41d7-b793-b0f4925e0379/result",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "firefox_late_entry_closure",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/attempts/6ce93d28-0dc9-41d7-b793-b0f4925e0379",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "firefox_late_entry_closure",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/attempts/6ce93d28-0dc9-41d7-b793-b0f4925e0379",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "firefox_late_entry_closure",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/attempts/6ce93d28-0dc9-41d7-b793-b0f4925e0379",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "firefox_late_entry_closure",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/attempts/6ce93d28-0dc9-41d7-b793-b0f4925e0379",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "firefox_late_entry_closure",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/attempts/6ce93d28-0dc9-41d7-b793-b0f4925e0379/result",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "firefox_late_entry_closure",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/attempts/6ce93d28-0dc9-41d7-b793-b0f4925e0379/result",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "firefox_late_entry_closure",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/me",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "firefox_late_entry_closure",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/me",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "firefox_late_entry_closure",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/academics/classes",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "firefox_late_entry_closure",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/student/quizzes",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "firefox_late_entry_closure",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/academics/context",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "firefox_late_entry_closure",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/academics/subjects",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "firefox_late_entry_closure",
+    "method": "OPTIONS",
+    "url": "http://localhost:8000/api/v1/quizzes/6a62cd71-a623-4d9e-b4db-9f6a3f00fab2/attempts",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "firefox_late_entry_closure",
+    "method": "POST",
+    "url": "http://localhost:8000/api/v1/quizzes/6a62cd71-a623-4d9e-b4db-9f6a3f00fab2/attempts",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "firefox_late_entry_closure",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/attempts/d6aaa923-9040-480b-a62e-ad4c1da62801",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "firefox_late_entry_closure",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/attempts/d6aaa923-9040-480b-a62e-ad4c1da62801/result",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "firefox_late_entry_closure",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/attempts/d6aaa923-9040-480b-a62e-ad4c1da62801",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "firefox_late_entry_closure",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/attempts/d6aaa923-9040-480b-a62e-ad4c1da62801",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "console_level": "error",
+    "text": "Firefox can\u2019t establish a connection to the server at ws://localhost:5173/.",
+    "source": "blob:http://localhost:5173/6da8c1ed-a204-4e0b-9137-b63364ce0f7e"
+  },
+  {
+    "console_level": "error",
+    "text": "Firefox can\u2019t establish a connection to the server at ws://localhost:5173/.",
+    "source": "blob:http://localhost:5173/6da8c1ed-a204-4e0b-9137-b63364ce0f7e"
+  },
+  {
+    "console_level": "error",
+    "text": "Firefox can\u2019t establish a connection to the server at ws://localhost:5173/.",
+    "source": "blob:http://localhost:5173/6da8c1ed-a204-4e0b-9137-b63364ce0f7e"
+  },
+  {
+    "console_level": "error",
+    "text": "Firefox can\u2019t establish a connection to the server at ws://localhost:5173/.",
+    "source": "blob:http://localhost:5173/6da8c1ed-a204-4e0b-9137-b63364ce0f7e"
+  },
+  {
+    "console_level": "error",
+    "text": "Firefox can\u2019t establish a connection to the server at ws://localhost:5173/.",
+    "source": "blob:http://localhost:5173/6da8c1ed-a204-4e0b-9137-b63364ce0f7e"
+  },
+  {
+    "console_level": "error",
+    "text": "Firefox can\u2019t establish a connection to the server at ws://localhost:5173/.",
+    "source": "blob:http://localhost:5173/6da8c1ed-a204-4e0b-9137-b63364ce0f7e"
+  },
+  {
+    "console_level": "error",
+    "text": "Firefox can\u2019t establish a connection to the server at ws://localhost:5173/.",
+    "source": "blob:http://localhost:5173/6da8c1ed-a204-4e0b-9137-b63364ce0f7e"
+  },
+  {
+    "phase": "firefox_late_entry_closure",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/attempts/d6aaa923-9040-480b-a62e-ad4c1da62801",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "console_level": "error",
+    "text": "Firefox can\u2019t establish a connection to the server at ws://localhost:5173/.",
+    "source": "blob:http://localhost:5173/6da8c1ed-a204-4e0b-9137-b63364ce0f7e"
+  },
+  {
+    "phase": "firefox_late_entry_closure",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/attempts/d6aaa923-9040-480b-a62e-ad4c1da62801/result",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "console_level": "error",
+    "text": "Firefox can\u2019t establish a connection to the server at ws://localhost:5173/.",
+    "source": "blob:http://localhost:5173/6da8c1ed-a204-4e0b-9137-b63364ce0f7e"
+  },
+  {
+    "phase": "firefox_late_entry_closure",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/attempts/d6aaa923-9040-480b-a62e-ad4c1da62801/result",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "chromium_teacher_scheduling",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/me",
+    "status": 401,
+    "source": "native Chromium Playwright response event"
+  },
+  {
+    "phase": "chromium_teacher_scheduling",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/me",
+    "status": 401,
+    "source": "native Chromium Playwright response event"
+  },
+  {
+    "phase": "chromium_teacher_scheduling",
+    "method": "POST",
+    "url": "http://localhost:8000/api/v1/auth/login",
+    "status": 200,
+    "source": "native Chromium Playwright response event"
+  },
+  {
+    "phase": "chromium_teacher_scheduling",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/me",
+    "status": 200,
+    "source": "native Chromium Playwright response event"
+  },
+  {
+    "phase": "chromium_teacher_scheduling",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/me",
+    "status": 200,
+    "source": "native Chromium Playwright response event"
+  },
+  {
+    "phase": "chromium_teacher_scheduling",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/ai/quizzes/33dafb83-6249-4c90-8c34-814f3d002738/jobs",
+    "status": 200,
+    "source": "native Chromium Playwright response event"
+  },
+  {
+    "phase": "chromium_teacher_scheduling",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/quizzes/33dafb83-6249-4c90-8c34-814f3d002738",
+    "status": 200,
+    "source": "native Chromium Playwright response event"
+  },
+  {
+    "phase": "firefox_teacher_scheduling",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/me",
+    "status": 401,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "firefox_teacher_scheduling",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/me",
+    "status": 401,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "firefox_teacher_scheduling",
+    "method": "OPTIONS",
+    "url": "http://localhost:8000/api/v1/auth/login",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "firefox_teacher_scheduling",
+    "method": "POST",
+    "url": "http://localhost:8000/api/v1/auth/login",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "firefox_teacher_scheduling",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/me",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "firefox_teacher_scheduling",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/me",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "firefox_teacher_scheduling",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/quizzes/9835066c-ebbd-457b-aa28-9d2aa68bb830",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "firefox_teacher_scheduling",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/ai/quizzes/9835066c-ebbd-457b-aa28-9d2aa68bb830/jobs",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "chromium_teacher_scheduling",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/me",
+    "status": 401,
+    "source": "native Chromium Playwright response event"
+  },
+  {
+    "phase": "chromium_teacher_scheduling",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/me",
+    "status": 401,
+    "source": "native Chromium Playwright response event"
+  },
+  {
+    "phase": "chromium_teacher_scheduling",
+    "method": "POST",
+    "url": "http://localhost:8000/api/v1/auth/login",
+    "status": 200,
+    "source": "native Chromium Playwright response event"
+  },
+  {
+    "phase": "chromium_teacher_scheduling",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/me",
+    "status": 200,
+    "source": "native Chromium Playwright response event"
+  },
+  {
+    "phase": "chromium_teacher_scheduling",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/me",
+    "status": 200,
+    "source": "native Chromium Playwright response event"
+  },
+  {
+    "phase": "chromium_teacher_scheduling",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/ai/quizzes/33dafb83-6249-4c90-8c34-814f3d002738/jobs",
+    "status": 200,
+    "source": "native Chromium Playwright response event"
+  },
+  {
+    "phase": "chromium_teacher_scheduling",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/quizzes/33dafb83-6249-4c90-8c34-814f3d002738",
+    "status": 200,
+    "source": "native Chromium Playwright response event"
+  },
+  {
+    "phase": "chromium_teacher_scheduling",
+    "method": "PUT",
+    "url": "http://localhost:8000/api/v1/quizzes/33dafb83-6249-4c90-8c34-814f3d002738/questions/a92bfef4-a86d-4d93-8a1a-8ff9c7a28b62",
+    "status": 200,
+    "source": "native Chromium Playwright response event"
+  },
+  {
+    "phase": "chromium_teacher_scheduling",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/quizzes/33dafb83-6249-4c90-8c34-814f3d002738",
+    "status": 200,
+    "source": "native Chromium Playwright response event"
+  },
+  {
+    "phase": "chromium_teacher_scheduling",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/ai/quizzes/33dafb83-6249-4c90-8c34-814f3d002738/jobs",
+    "status": 200,
+    "source": "native Chromium Playwright response event"
+  },
+  {
+    "phase": "chromium_teacher_scheduling",
+    "method": "PUT",
+    "url": "http://localhost:8000/api/v1/quizzes/33dafb83-6249-4c90-8c34-814f3d002738/questions/a92bfef4-a86d-4d93-8a1a-8ff9c7a28b62",
+    "status": 200,
+    "source": "native Chromium Playwright response event"
+  },
+  {
+    "phase": "chromium_teacher_scheduling",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/quizzes/33dafb83-6249-4c90-8c34-814f3d002738",
+    "status": 200,
+    "source": "native Chromium Playwright response event"
+  },
+  {
+    "phase": "chromium_teacher_scheduling",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/ai/quizzes/33dafb83-6249-4c90-8c34-814f3d002738/jobs",
+    "status": 200,
+    "source": "native Chromium Playwright response event"
+  },
+  {
+    "phase": "firefox_teacher_scheduling",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/me",
+    "status": 401,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "firefox_teacher_scheduling",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/me",
+    "status": 401,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "firefox_teacher_scheduling",
+    "method": "OPTIONS",
+    "url": "http://localhost:8000/api/v1/auth/login",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "firefox_teacher_scheduling",
+    "method": "POST",
+    "url": "http://localhost:8000/api/v1/auth/login",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "firefox_teacher_scheduling",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/me",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "firefox_teacher_scheduling",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/auth/me",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "firefox_teacher_scheduling",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/quizzes/9835066c-ebbd-457b-aa28-9d2aa68bb830",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "firefox_teacher_scheduling",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/ai/quizzes/9835066c-ebbd-457b-aa28-9d2aa68bb830/jobs",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "firefox_teacher_scheduling",
+    "method": "OPTIONS",
+    "url": "http://localhost:8000/api/v1/quizzes/9835066c-ebbd-457b-aa28-9d2aa68bb830/questions/00aaa3cc-83b5-4306-99aa-d8037881814f",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "firefox_teacher_scheduling",
+    "method": "PUT",
+    "url": "http://localhost:8000/api/v1/quizzes/9835066c-ebbd-457b-aa28-9d2aa68bb830/questions/00aaa3cc-83b5-4306-99aa-d8037881814f",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "firefox_teacher_scheduling",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/ai/quizzes/9835066c-ebbd-457b-aa28-9d2aa68bb830/jobs",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "firefox_teacher_scheduling",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/quizzes/9835066c-ebbd-457b-aa28-9d2aa68bb830",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "firefox_teacher_scheduling",
+    "method": "PUT",
+    "url": "http://localhost:8000/api/v1/quizzes/9835066c-ebbd-457b-aa28-9d2aa68bb830/questions/00aaa3cc-83b5-4306-99aa-d8037881814f",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "firefox_teacher_scheduling",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/ai/quizzes/9835066c-ebbd-457b-aa28-9d2aa68bb830/jobs",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  },
+  {
+    "phase": "firefox_teacher_scheduling",
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/quizzes/9835066c-ebbd-457b-aa28-9d2aa68bb830",
+    "status": 200,
+    "source": "native Firefox HTTP observer"
+  }
+]

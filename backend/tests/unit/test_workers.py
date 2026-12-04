@@ -2,10 +2,10 @@ from contextlib import contextmanager
 from datetime import UTC, datetime, timedelta
 from decimal import Decimal
 from unittest.mock import MagicMock, patch
+from uuid import uuid4
 
 import pytest
 from sqlalchemy.dialects import postgresql
-from uuid import uuid4
 
 from app.modules.ai.models import GenerationJob
 from app.modules.attempts.models import Attempt, StudentAnswer
@@ -129,9 +129,15 @@ def test_no_database_transaction_during_ollama_call(settings):
 def test_claim_recovers_work_with_bounded_retries_and_a_lease(settings, retries):
     session = MagicMock()
     job = GenerationJob(
-        id=uuid4(), quiz_id=uuid4(), status="running", worker_id="old-worker",
-        draft_revision=7, retry_count=retries, configuration={"count": 1},
-        model_name="local", lease_expires_at=datetime.now(UTC)-timedelta(seconds=1),
+        id=uuid4(),
+        quiz_id=uuid4(),
+        status="running",
+        worker_id="old-worker",
+        draft_revision=7,
+        retry_count=retries,
+        configuration={"count": 1},
+        model_name="local",
+        lease_expires_at=datetime.now(UTC) - timedelta(seconds=1),
     )
     session.scalar.return_value = job
     before = datetime.now(UTC)
@@ -153,11 +159,13 @@ def test_inference_lock_is_released_after_processing_error():
     engine = MagicMock()
     engine.connect.return_value.execution_options.return_value.__enter__.return_value = connection
     connection.scalar.return_value = True
-    with patch("app.workers.generation.get_engine", return_value=engine):
-        with pytest.raises(RuntimeError, match="interrupted"):
-            with generation.inference_slot() as acquired:
-                assert acquired
-                raise RuntimeError("interrupted")
+    with (
+        patch("app.workers.generation.get_engine", return_value=engine),
+        pytest.raises(RuntimeError, match="interrupted"),
+        generation.inference_slot() as acquired,
+    ):
+        assert acquired
+        raise RuntimeError("interrupted")
     engine.connect.return_value.execution_options.assert_called_once_with(
         isolation_level="AUTOCOMMIT"
     )

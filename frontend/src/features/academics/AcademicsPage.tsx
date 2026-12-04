@@ -1,5 +1,6 @@
-import { useState } from "react";
-import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
+import { useEffect, useRef, useState } from "react";
+import { NavLink, Link, useParams, useSearchParams } from "react-router-dom";
+import { useMutation, useQueryClient } from "@tanstack/react-query";
 import {
   ErrorMessage,
   Empty,
@@ -7,155 +8,468 @@ import {
   PageTitle,
 } from "../../components/ui/Feedback";
 import { request } from "../../lib/client";
-import { useAcademics } from "./hooks";
-import type { Enrollment } from "./types";
+import { useAuth } from "../../context/auth";
+import { StudentsPage } from "./StudentsPage";
+import {
+  academicPayload,
+  refreshAcademics,
+  sections,
+  singular,
+  useManagement,
+} from "./management";
+import type { AcademicRecord, Management, Section } from "./management";
+
 export function AcademicsPage() {
-  const [offset, setOffset] = useState(0);
-  const { classes, subjects, context } = useAcademics(),
-    cache = useQueryClient();
-  const enrollments = useQuery({
-    queryKey: ["enrollments", offset],
-    queryFn: () =>
-      request<Enrollment[]>(`/academics/enrollments?offset=${offset}`),
-  });
-  const decision = useMutation({
-    mutationFn: ({ id, approve }: { id: string; approve: boolean }) =>
-      request(`/academics/enrollments/${id}/decision`, "POST", { approve }),
-    onSuccess: () => cache.invalidateQueries({ queryKey: ["enrollments"] }),
-  });
-  const transfer = useMutation({
-    mutationFn: ({ id, target }: { id: string; target: string }) =>
-      request(`/academics/enrollments/${id}/transfer`, "POST", {
-        target_class_id: target,
-      }),
-    onSuccess: () => cache.invalidateQueries({ queryKey: ["enrollments"] }),
-  });
+  const { section = "years" } = useParams();
+  const query = useManagement();
+  const [params] = useSearchParams();
   return (
     <>
       <PageTitle
-        title="Classes & students"
-        description="Your teaching assignments and student enrollment requests."
+        title="Academic management"
+        description="Configure your academic workspace, then manage curriculum and assessments."
       />
-      <ErrorMessage
-        error={
-          classes.error ||
-          subjects.error ||
-          context.error ||
-          enrollments.error ||
-          decision.error ||
-          transfer.error
-        }
-      />
-      {classes.isLoading ? (
-        <Loading />
-      ) : classes.data?.length === 0 ? (
+      <nav className="management-tabs" aria-label="Academic management">
+        {sections.map(([key, title]) => (
+          <NavLink
+            key={key}
+            to={`/academics/${key}${params.toString() ? `?${params}` : ""}`}
+            className={({ isActive }) =>
+              `secondary ${isActive || section === key ? "selected" : ""}`
+            }
+          >
+            {title}
+          </NavLink>
+        ))}
+      </nav>
+      {!sections.some(([key]) => key === section) ? (
         <Empty>
-          No teaching assignments yet. Create your teacher account and import
-          your academic configuration using the documented setup commands.
+          Unknown academic management section. Choose a section above.
+        </Empty>
+      ) : query.isError ? (
+        <div>
+          <ErrorMessage
+            error={
+              new Error(
+                `Could not load academic management data. ${query.error.message}`,
+              )
+            }
+          />
+          <button onClick={() => query.refetch()} disabled={query.isFetching}>
+            Retry academic data
+          </button>
+        </div>
+      ) : query.isLoading ? (
+        <Loading />
+      ) : section === "students" ? (
+        <StudentsPage />
+      ) : query.data ? (
+        <ResourceWorkspace
+          key={section}
+          section={section as Section}
+          data={query.data}
+        />
+      ) : null}
+    </>
+  );
+}
+
+function ResourceWorkspace({
+  section,
+  data,
+}: {
+  section: Section;
+  data: Management;
+}) {
+  const cache = useQueryClient(),
+    { user } = useAuth();
+  const [params, setParams] = useSearchParams();
+  const [editing, setEditing] = useState<AcademicRecord | null>(null);
+  const formRef = useRef<HTMLFormElement>(null);
+  useEffect(() => {
+    if (editing)
+      formRef.current
+        ?.querySelector<HTMLElement>("input, select, textarea")
+        ?.focus();
+  }, [editing]);
+  const [notice, setNotice] = useState("");
+  const [formKey, setFormKey] = useState(0);
+  const [validation, setValidation] = useState<unknown>(null);
+  const year =
+    editing?.academic_year_id ??
+    params.get("year") ??
+    data.years.find((y) => y.is_active)?.id ??
+    "";
+  const years = data.years.filter((y) => y.is_active || y.id === year);
+  const terms = data.semesters.filter(
+    (s) => s.academic_year_id === year && s.is_active,
+  );
+  const classes = data.classes.filter(
+    (c) => c.academic_year_id === year && c.is_active,
+  );
+  const subjects = data.subjects.filter((s) => s.is_active);
+  const save = useMutation({
+    mutationFn: ({ body, id }: { body: unknown; id?: string }) =>
+      request<AcademicRecord>(
+        `/academics/${section}${id ? `/${id}` : ""}`,
+        id ? "PUT" : "POST",
+        body,
+      ),
+    onSuccess: async (record, variables) => {
+      await refreshAcademics(cache);
+      setNotice(
+        `${singular[section]} ${variables.id ? "updated" : "created"}.`,
+      );
+      setEditing(null);
+      setFormKey((value) => value + 1);
+      setValidation(null);
+      if (section === "years") setParams({ year: record.id });
+    },
+  });
+  const archive = useMutation({
+    mutationFn: (id: string) =>
+      request(`/academics/${section}/${id}/archive`, "POST"),
+    onSuccess: async () => {
+      await refreshAcademics(cache);
+      setNotice(
+        `${singular[section]} archived. Historical records remain available.`,
+      );
+    },
+  });
+  const busy = save.isPending || archive.isPending;
+  const needsYear = ["semesters", "classes", "assignments"].includes(section);
+  const missing = [
+    ...(needsYear && !years.length
+      ? [["years", "Create an academic year"]]
+      : []),
+    ...(section === "assignments" && !terms.length
+      ? [["semesters", "Create a semester in the selected year"]]
+      : []),
+    ...(section === "assignments" && !classes.length
+      ? [["classes", "Create a class in the selected year"]]
+      : []),
+    ...(section === "assignments" && !subjects.length
+      ? [["subjects", "Create a subject"]]
+      : []),
+  ];
+  const rows = data[section].filter(
+    (r) => !needsYear || !year || r.academic_year_id === year,
+  );
+  const name = (kind: Section, id?: string) =>
+    data[kind].find((r) => r.id === id)?.name ?? "Unavailable";
+  return (
+    <>
+      {notice && (
+        <p role="status" className="notice">
+          {notice}
+        </p>
+      )}
+      <ErrorMessage error={validation || save.error || archive.error} />
+      {needsYear && (
+        <label>
+          Academic year
+          <select
+            aria-label="Academic year"
+            value={year}
+            disabled={!!editing}
+            onChange={(e) => {
+              setEditing(null);
+              setParams({ year: e.target.value });
+            }}
+          >
+            <option value="" disabled>
+              Select academic year
+            </option>
+            {years.map((y) => (
+              <option key={y.id} value={y.id}>
+                {y.name}
+              </option>
+            ))}
+          </select>
+        </label>
+      )}
+      {missing.length ? (
+        <Empty>
+          <p>
+            Complete these prerequisites to manage{" "}
+            {sections.find(([key]) => key === section)?.[1].toLowerCase()}:
+          </p>
+          <div className="actions">
+            {missing.map(([key, label]) => (
+              <Link
+                className="secondary"
+                key={key}
+                to={`/academics/${key}${year ? `?year=${year}` : ""}`}
+              >
+                {label}
+              </Link>
+            ))}
+          </div>
         </Empty>
       ) : (
-        <div className="cards">
-          {classes.data?.map((c) => (
-            <article className="card" key={c.id}>
-              <h2>{c.name}</h2>
-              <p>Grade {c.grade_level}</p>
-              <p>
-                {context.data?.assignments
-                  .filter((a) => a.class_id === c.id)
-                  .map(
-                    (a) =>
-                      subjects.data?.find((s) => s.id === a.subject_id)?.name,
-                  )
-                  .join(" · ")}
-              </p>
-            </article>
-          ))}
-        </div>
+        <form
+          ref={formRef}
+          key={`${editing?.id ?? "new"}:${year}:${formKey}`}
+          className="panel"
+          aria-label={`${editing ? "Edit" : "Create"} ${singular[section]}`}
+          onSubmit={(e) => {
+            e.preventDefault();
+            const form = e.currentTarget;
+            const fields = new FormData(form);
+            if (
+              ["years", "semesters"].includes(section) &&
+              String(fields.get("ends_on")) <= String(fields.get("starts_on"))
+            ) {
+              setValidation(new Error("End date must follow start date."));
+              return;
+            }
+            save.mutate(
+              { body: academicPayload(section, fields, year), id: editing?.id },
+              { onSuccess: () => form.reset() },
+            );
+          }}
+        >
+          <h2>
+            {editing ? "Edit" : "Create"} {singular[section]}
+          </h2>
+          <p className="muted">
+            {section === "assignments"
+              ? "Associate your class and subject with the selected semester. Teacher access is limited to this permitted workspace."
+              : "Names must be unique within their academic context. Existing history is preserved."}
+          </p>
+          {section !== "assignments" && (
+            <label>
+              Name
+              <input
+                name="name"
+                required
+                maxLength={section === "subjects" ? 100 : 50}
+                defaultValue={editing?.name}
+              />
+            </label>
+          )}
+          {["years", "semesters"].includes(section) && (
+            <div className="form-grid">
+              <label>
+                Start date
+                <input
+                  name="starts_on"
+                  type="date"
+                  required
+                  defaultValue={editing?.starts_on}
+                />
+              </label>
+              <label>
+                End date
+                <input
+                  name="ends_on"
+                  type="date"
+                  required
+                  defaultValue={editing?.ends_on}
+                />
+              </label>
+            </div>
+          )}
+          {section === "classes" && (
+            <label>
+              Grade level
+              <input
+                name="grade_level"
+                type="number"
+                min="9"
+                max="12"
+                required
+                defaultValue={editing?.grade_level ?? 10}
+              />
+            </label>
+          )}
+          {section === "subjects" && (
+            <label>
+              Description
+              <textarea
+                name="description"
+                maxLength={4000}
+                defaultValue={editing?.description ?? ""}
+              />
+            </label>
+          )}
+          {section === "assignments" && (
+            <>
+              <div className="form-grid">
+                <label>
+                  Semester
+                  <select
+                    key={`semester:${year}:${editing?.id}`}
+                    name="semester_id"
+                    required
+                    defaultValue={editing?.semester_id ?? ""}
+                  >
+                    <option value="" disabled>
+                      Select semester
+                    </option>
+                    {terms.map((r) => (
+                      <option key={r.id} value={r.id}>
+                        {r.name}
+                      </option>
+                    ))}
+                  </select>
+                </label>
+                <label>
+                  Class
+                  <select
+                    key={`class:${year}:${editing?.id}`}
+                    name="class_id"
+                    required
+                    defaultValue={editing?.class_id ?? ""}
+                  >
+                    <option value="" disabled>
+                      Select class
+                    </option>
+                    {classes.map((r) => (
+                      <option key={r.id} value={r.id}>
+                        {r.name}
+                      </option>
+                    ))}
+                  </select>
+                </label>
+                <label>
+                  Subject
+                  <select
+                    name="subject_id"
+                    required
+                    defaultValue={editing?.subject_id ?? ""}
+                  >
+                    <option value="" disabled>
+                      Select subject
+                    </option>
+                    {subjects.map((r) => (
+                      <option key={r.id} value={r.id}>
+                        {r.name}
+                      </option>
+                    ))}
+                  </select>
+                </label>
+                <label>
+                  Teacher
+                  <input
+                    value={`${user?.first_name ?? ""} ${user?.last_name ?? ""} (you)`}
+                    readOnly
+                  />
+                </label>
+              </div>
+            </>
+          )}
+          <label className="checkbox">
+            <input
+              name="is_active"
+              type="checkbox"
+              defaultChecked={editing?.is_active ?? true}
+            />
+            Active
+          </label>
+          <div className="actions">
+            <button className="primary" disabled={busy}>
+              {busy
+                ? "Saving…"
+                : editing
+                  ? "Save changes"
+                  : `Create ${singular[section]}`}
+            </button>
+            {editing && (
+              <button type="button" onClick={() => setEditing(null)}>
+                Cancel editing
+              </button>
+            )}
+          </div>
+        </form>
       )}
-      <h2 className="subheading">Student enrollments</h2>
-      {enrollments.data?.length === 0 ? (
-        <Empty>No student requests yet.</Empty>
+      {!rows.length ? (
+        <Empty>
+          No {sections.find(([key]) => key === section)?.[1].toLowerCase()} yet.
+          Use the form above to get started.
+        </Empty>
       ) : (
-        <div className="table-wrap">
+        <div
+          className="table-wrap"
+          role="region"
+          aria-label={sections.find(([key]) => key === section)?.[1]}
+          tabIndex={0}
+        >
           <table>
             <thead>
               <tr>
-                <th>Student</th>
-                <th>Class</th>
+                <th>
+                  {section === "assignments" ? "Class / subject" : "Name"}
+                </th>
+                <th>Details</th>
                 <th>Status</th>
-                <th>Review</th>
+                <th>Actions</th>
               </tr>
             </thead>
             <tbody>
-              {enrollments.data?.map((e) => (
-                <tr key={e.id}>
+              {rows.map((r) => (
+                <tr key={r.id}>
                   <td>
-                    {e.student?.first_name} {e.student?.last_name}
-                    <small>{e.student?.email}</small>
-                  </td>
-                  <td>
-                    {classes.data?.find((c) => c.id === e.class_id)?.name}
-                  </td>
-                  <td>
-                    <span className="status-badge">{e.status}</span>
-                  </td>
-                  <td>
-                    {e.status === "pending" && (
-                      <div className="actions">
-                        <button
-                          disabled={decision.isPending}
-                          onClick={() =>
-                            decision.mutate({ id: e.id, approve: true })
-                          }
-                        >
-                          Approve
-                        </button>
-                        <button
-                          disabled={decision.isPending}
-                          onClick={() =>
-                            decision.mutate({ id: e.id, approve: false })
-                          }
-                        >
-                          Reject
-                        </button>
-                      </div>
+                    {section === "assignments" ? (
+                      <>
+                        {name("classes", r.class_id)}
+                        <small>{name("subjects", r.subject_id)}</small>
+                      </>
+                    ) : (
+                      r.name
                     )}
-                    {e.status === "approved" && (
-                      <form
-                        className="inline-form"
-                        onSubmit={(event) => {
-                          event.preventDefault();
-                          const target = String(
-                            new FormData(event.currentTarget).get("target"),
-                          );
-                          if (
-                            window.confirm(
-                              "Transfer this student while preserving their academic history?",
-                            )
-                          )
-                            transfer.mutate({ id: e.id, target });
-                        }}
-                      >
-                        <label>
-                          Transfer to
-                          <select name="target" required defaultValue="">
-                            <option value="" disabled>
-                              Select another class
-                            </option>
-                            {classes.data
-                              ?.filter((c) => c.id !== e.class_id)
-                              .map((c) => (
-                                <option value={c.id} key={c.id}>
-                                  {c.name}
-                                </option>
-                              ))}
-                          </select>
-                        </label>
-                        <button disabled={transfer.isPending}>
-                          Transfer student
-                        </button>
-                      </form>
+                  </td>
+                  <td>
+                    {section === "assignments"
+                      ? name("semesters", r.semester_id)
+                      : section === "classes"
+                        ? `Grade ${r.grade_level}`
+                        : r.starts_on
+                          ? `${r.starts_on} – ${r.ends_on}`
+                          : r.description || "—"}
+                  </td>
+                  <td>
+                    {r.is_active ? "Active" : "Archived"}
+                    {!r.can_edit && (
+                      <small>Shared legacy record · read only</small>
                     )}
+                  </td>
+                  <td>
+                    <div className="actions">
+                      {r.can_edit && (
+                        <>
+                          <button
+                            disabled={busy}
+                            onClick={() => {
+                              setEditing(r);
+                              setNotice("");
+                            }}
+                          >
+                            Edit {singular[section]}
+                          </button>
+                          {r.is_active && (
+                            <button
+                              disabled={busy}
+                              onClick={() => {
+                                if (
+                                  window.confirm(
+                                    `Archive this ${singular[section]}? Historical records will be preserved.`,
+                                  )
+                                )
+                                  archive.mutate(r.id);
+                              }}
+                            >
+                              Archive
+                            </button>
+                          )}
+                        </>
+                      )}
+                      {section === "classes" && (
+                        <Link to={`/academics/students?class=${r.id}`}>
+                          View members
+                        </Link>
+                      )}
+                    </div>
                   </td>
                 </tr>
               ))}
@@ -163,20 +477,6 @@ export function AcademicsPage() {
           </table>
         </div>
       )}
-      <div className="actions">
-        <button
-          disabled={offset === 0}
-          onClick={() => setOffset(Math.max(0, offset - 100))}
-        >
-          Previous students
-        </button>
-        <button
-          disabled={!enrollments.data || enrollments.data.length < 100}
-          onClick={() => setOffset(offset + 100)}
-        >
-          Next students
-        </button>
-      </div>
     </>
   );
 }

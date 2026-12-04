@@ -1,0 +1,11 @@
+QuizAI Connection Diagnostics
+[PASS] Application configuration
+[PASS] JWT signing configuration
+[PASS] PostgreSQL connectivity
+[PASS] PostgreSQL authentication
+[PASS] quizai database identity
+[PASS] SELECT 1 query
+[PASS] Alembic migration revision
+[PASS] Database schema verification
+[PASS] Ollama connectivity
+[PASS] Configured Ollama model

@@ -1,0 +1,60 @@
+[
+  {
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/ai/status",
+    "status": 200,
+    "response_shape": [
+      "ollama",
+      "model",
+      "model_available"
+    ],
+    "source": "read-only direct API contract diagnosis"
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/system/status",
+    "status": 200,
+    "response_shape": [
+      "database",
+      "ollama",
+      "model",
+      "model_available",
+      "assessment_workflows"
+    ],
+    "source": "read-only direct API contract diagnosis"
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/academics/periods",
+    "status": 200,
+    "response_shape": [
+      "years",
+      "semesters"
+    ],
+    "source": "read-only direct API contract diagnosis"
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/academics/enrollments",
+    "status": 200,
+    "response_shape": "array",
+    "source": "read-only direct API contract diagnosis"
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:8000/api/v1/quizzes/217ca895-6d97-4e87-949f-5855b1c9b3a9/report",
+    "status": 200,
+    "response_shape": [
+      "status",
+      "eligible",
+      "participants",
+      "absent",
+      "completion_rate",
+      "average_accuracy",
+      "lowest_accuracy",
+      "highest_accuracy",
+      "rankings"
+    ],
+    "source": "read-only direct API contract diagnosis"
+  }
+]

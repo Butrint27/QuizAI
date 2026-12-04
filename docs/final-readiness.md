@@ -1,4 +1,9 @@
+> Current corrective evidence: [critical functional audit](critical-functional-audit.md). Its real graphical acceptance and 152/55 test results supersede the earlier scope below.
+
 # Final startup readiness review — 2026-12-03
+
+> Historical unit-only readiness review. The subsequent [critical teacher functional audit](teacher-functional-audit.md) identified missing graphical academic setup, implemented corrections, and now requires the ownership migration plus fresh-teacher live acceptance. This earlier report does not certify that workflow.
+
 
 ## Readiness decision
 

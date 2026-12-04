@@ -1,0 +1,11 @@
+{
+  "text": "Which country was the first to invade Poland on September 1, 1939, marking the start of World War II?",
+  "explanation": "Germany invaded Poland on September 1, 1939. The invasion led to the declaration of war by France and the United Kingdom on September 3.",
+  "options": [
+    "Germany",
+    "France",
+    "Soviet Union",
+    "United Kingdom"
+  ],
+  "correct_index": 0
+}
